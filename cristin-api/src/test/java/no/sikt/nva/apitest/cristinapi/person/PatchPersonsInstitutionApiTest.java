@@ -10,10 +10,6 @@ import static java.net.HttpURLConnection.HTTP_UNSUPPORTED_TYPE;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinJsonRequest;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinRequest;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.PERSON_INSTITUTION_PATH;
-import static java.net.HttpURLConnection.HTTP_UNSUPPORTED_TYPE;
-import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinJsonRequest;
-import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinRequest;
-import static no.sikt.nva.apitest.cristinapi.CristinPaths.PERSON_INSTITUTION_PATH;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import io.qameta.allure.Description;
