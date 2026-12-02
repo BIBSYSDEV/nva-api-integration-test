@@ -17,6 +17,7 @@ import static no.sikt.nva.apitest.base.Polling.pollUntil;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
 import static no.sikt.nva.apitest.base.SettledCondition.settledWhen;
+import static org.assertj.core.api.Assertions.assertThat;
 
 import io.qameta.allure.Description;
 import io.restassured.response.Response;
@@ -69,6 +70,7 @@ class FetchApprovalSourceTest extends IntegrationTestBase {
   @Description
   void shouldReturnNotModifiedWhenEntityTagMatchesLatestSnapshot() {
     var entityTag = awaitSource().header(ETAG_HEADER);
+    assertThat(entityTag).isNotBlank();
 
     givenAuthenticatedJsonRequestAsClient(UIB_CLIENT_SECRET)
         .header(IF_NONE_MATCH_HEADER, entityTag)
