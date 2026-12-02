@@ -37,13 +37,15 @@ matches none of them is forbidden. The source must also resolve, since the API f
 snapshot it and to render the approval page. Both policies therefore register the API root of the
 environment (`https://<api domain>/`) without authentication, and the tests use known Cristin
 organizations such as UiB and UiS as sources. The UiB policy registers the clinical trial fixture
-bucket as a second source, for the tests that need an approval the search index accepts.
+bucket as a second source, for the tests that need an approval with a source mapping.
 
 ## Where the clinical trial comes from
 
-Indexing accepts clinical trial sources only, so an approval created from anything else is never
-searchable and a query can never find it. CTIS has no stable test environment, so the tests serve
-a captured trial document instead of fetching one from CTIS.
+A source config may name the mapping its sources are framed with. A source without one is indexed
+with fallback data only, a title and no persons or organizations, and gets a `BasicSourceView`.
+The only mapping is `ctis-clinical-trial`, so finding an approval by person or organization, and
+getting a `ClinicalTrialView`, takes a clinical trial source. CTIS has no stable test environment,
+so the tests serve a captured trial document instead of fetching one from CTIS.
 
 It is served from `approval-source-fixtures-<account-id>`, created by
 `test_data/create_fixture_bucket.py` in
@@ -59,7 +61,9 @@ a shape invented here would prove nothing about the real one.
 The bucket is not under the API root, so `create_approval_policies.py` registers it as a second
 source config on the UiB policy. Its base uri is written as `{fixtureBucketUrl}` in
 `identifier_policies.json` and resolved at seed time, the same way `{apiUrl}` is, since the bucket
-name carries the account id of the environment being seeded.
+name carries the account id of the environment being seeded. That source config names the
+`ctis-clinical-trial` mapping, while the API root configs name none, so the Cristin organization
+sources stay unmapped.
 
 ## Running
 
