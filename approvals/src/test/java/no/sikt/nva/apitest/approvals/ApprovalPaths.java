@@ -14,6 +14,7 @@ public final class ApprovalPaths {
   public static final String CURRENT_ONTOLOGY_PATH = ONTOLOGY_PATH + "/1.0.0";
   public static final String APPROVAL_PATH = BASE_PATH + "/{approvalId}";
   public static final String CHANGES_PATH = APPROVAL_PATH + "/change";
+  public static final String VIEW_PATH = APPROVAL_PATH + "/view";
   public static final String EVENTS_PATH = BASE_PATH + "/events";
 
   private ApprovalPaths() {}
