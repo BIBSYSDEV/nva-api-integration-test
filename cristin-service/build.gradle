@@ -15,5 +15,5 @@ dependencies {
 }
 
 tasks.withType(Test).configureEach {
-    systemProperty 'allure.label.module', 'Cristin Proxy'
+    systemProperty 'allure.label.module', 'Cristin Service'
 }

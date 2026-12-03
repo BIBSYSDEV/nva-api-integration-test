@@ -1,13 +1,14 @@
-# Cristin proxy tests
+# Cristin service tests
 
-Tests for the endpoints under `/cristin/` in NVA's API, NVA's proxy in front of Cristin. The tests
+Tests for the endpoints under `/cristin/` in NVA's API, served by
+[nva-cristin-service](https://github.com/BIBSYSDEV/nva-cristin-service) in front of Cristin. The tests
 of Cristin's own API are in `cristin-api`. The two are kept apart because the `cristin-api` tests
 point RestAssured's global base URI at Cristin's API, while these tests use NVA's API, which
 `IntegrationTestBase` sets.
 
 ## Person lookup by national identity number
 
-`LookupPersonByNinApiTest` tests `POST /cristin/person/identityNumber` in NVA's Cristin proxy as a
+`LookupPersonByNinApiTest` tests `POST /cristin/person/identityNumber` in nva-cristin-service as a
 third party. API Gateway accepts the request only with the `third-party/person-lookup-by-nin`
 scope, and the handler has no scope check of its own, so these tests are where the scope rejection
 is verified.

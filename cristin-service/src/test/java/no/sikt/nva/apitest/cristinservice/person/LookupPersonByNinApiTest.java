@@ -1,4 +1,4 @@
-package no.sikt.nva.apitest.cristinproxy.person;
+package no.sikt.nva.apitest.cristinservice.person;
 
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
