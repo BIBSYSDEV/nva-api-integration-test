@@ -100,6 +100,25 @@ class SearchApprovalsTest extends IntegrationTestBase {
     assertThat(hitIds(awaitSearchable(parameterName, value))).contains(approvalId.toString());
   }
 
+  /**
+   * A source without a mapping is indexed with fallback data, so its approval is still found by
+   * what the approval itself holds.
+   */
+  @Test
+  @DisplayName("Search approval whose source has no mapping")
+  @Description
+  void shouldReturnApprovalWhenSourceHasNoMapping() {
+    var identifierValue = uniqueValue();
+    var unmappedApprovalId =
+        createApproval(UIB_CLIENT_SECRET, approvalPayload(UIB_IDENTIFIER_NAME, identifierValue));
+
+    var hits =
+        awaitSearchable(
+            IDENTIFIER_PARAMETER, namespacedIdentifier(identifierValue), unmappedApprovalId);
+
+    assertThat(hitIds(hits)).contains(unmappedApprovalId);
+  }
+
   private static Stream<Arguments> queries() {
     return Stream.of(
         argumentSet("Approval uri", approvalId.toString()),
@@ -128,18 +147,27 @@ class SearchApprovalsTest extends IntegrationTestBase {
   }
 
   private static String namespacedIdentifier() {
-    return NAMESPACED_IDENTIFIER_FORMAT.formatted(UIB_IDENTIFIER_NAME, namedIdentifierValue);
+    return namespacedIdentifier(namedIdentifierValue);
+  }
+
+  private static String namespacedIdentifier(String identifierValue) {
+    return NAMESPACED_IDENTIFIER_FORMAT.formatted(UIB_IDENTIFIER_NAME, identifierValue);
   }
 
   private static JsonPath awaitSearchable(String parameterName, String value) {
+    return awaitSearchable(parameterName, value, approvalId.toString());
+  }
+
+  private static JsonPath awaitSearchable(
+      String parameterName, String value, String expectedApprovalId) {
     return pollUntil(
         INDEXING_TIMEOUT,
         () -> searchApprovals(parameterName, value),
         settledWhen(
-            jsonPath -> hitIds(jsonPath).contains(approvalId.toString()),
+            jsonPath -> hitIds(jsonPath).contains(expectedApprovalId),
             jsonPath ->
                 "%s was %s, expected to contain %s"
-                    .formatted(HIT_IDS_FIELD, hitIds(jsonPath), approvalId)));
+                    .formatted(HIT_IDS_FIELD, hitIds(jsonPath), expectedApprovalId)));
   }
 
   private static List<String> hitIds(JsonPath jsonPath) {
