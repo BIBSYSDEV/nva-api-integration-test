@@ -1,4 +1,9 @@
-# Cristin API tests
+# Cristin proxy tests
+
+Tests for the endpoints under `/cristin/` in NVA's API, NVA's proxy in front of Cristin. The tests
+of Cristin's own API are in `cristin-api`. The two are kept apart because the `cristin-api` tests
+point RestAssured's global base URI at Cristin's API, while these tests use NVA's API, which
+`IntegrationTestBase` sets.
 
 ## Person lookup by national identity number
 
@@ -16,7 +21,3 @@ the approval tests use, which is seeded by
 The request body carries a synthetic national identity number. The number is redacted from
 the Allure report, and request logging on failure is turned off for these requests, so it never
 reaches test output.
-
-```
-./gradlew :cristin-api:test --tests '*LookupPersonByNinApiTest' -PawsProfile=nva-e2e
-```

@@ -1,4 +1,4 @@
-package no.sikt.nva.apitest.cristinapi.person;
+package no.sikt.nva.apitest.cristinproxy.person;
 
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
@@ -10,7 +10,6 @@ import io.restassured.config.LogConfig;
 import io.restassured.response.ValidatableResponse;
 import io.restassured.specification.RequestSpecification;
 import java.util.Map;
-import no.sikt.nva.apitest.base.CognitoLogin;
 import no.sikt.nva.apitest.base.IntegrationTestBase;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -19,13 +18,6 @@ import org.junit.jupiter.api.Test;
 class LookupPersonByNinApiTest extends IntegrationTestBase {
 
   static final String PERSON_LOOKUP_PATH = "/cristin/person/identityNumber";
-
-  /**
-   * NVA's API, set on each request because the Cristin tests in this module point the global
-   * RestAssured base URI at Cristin's own API, and test classes run concurrently.
-   */
-  private static final String NVA_API_URI =
-      "https://" + CognitoLogin.getValueFromParameterStore("/NVA/ApiDomain");
 
   /** Seeded by NVA-end-to-end-testing with the approval-upsert scope only. */
   private static final String APPROVAL_CLIENT_SECRET = "ApiTestApprovalClientUib";
@@ -58,7 +50,6 @@ class LookupPersonByNinApiTest extends IntegrationTestBase {
   // on failure, so setting it for this request keeps the number out of the test output.
   private static ValidatableResponse lookUp(RequestSpecification request) {
     return request
-        .baseUri(NVA_API_URI)
         .config(RestAssured.config().logConfig(LogConfig.logConfig()))
         .body(Map.of("type", NIN_TYPE, "value", SYNTHETIC_NIN))
         .when()
