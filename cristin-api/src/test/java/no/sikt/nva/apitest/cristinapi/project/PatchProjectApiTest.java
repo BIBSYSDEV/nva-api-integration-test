@@ -1,37 +1,30 @@
 package no.sikt.nva.apitest.cristinapi.project;
 
 import static io.restassured.RestAssured.given;
+
 import static java.net.HttpURLConnection.HTTP_NOT_FOUND;
 import static java.net.HttpURLConnection.HTTP_NO_CONTENT;
 import static java.net.HttpURLConnection.HTTP_OK;
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static java.net.HttpURLConnection.HTTP_UNSUPPORTED_TYPE;
+
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinRequest;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.PROJECT_PATH;
+
 import static org.assertj.core.api.Assertions.assertThat;
 
 import io.qameta.allure.Description;
-import java.util.Map;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
+
 import java.util.Map;
 
-import static org.assertj.core.api.Assertions.assertThat;
+import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
+
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 @DisplayName("PATCH " + PROJECT_PATH)
-class PatchProjectApiTest extends CristinApiTestBase {
-import io.qameta.allure.Description;
-import static io.restassured.RestAssured.given;
-import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinRequest;
-import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
-import no.sikt.nva.apitest.cristinapi.CristinPaths;
-import static no.sikt.nva.apitest.cristinapi.CristinPaths.PROJECT_PATH;
-
-@DisplayName("PATCH " + CristinPaths.PROJECT_PATH)
 class PatchProjectApiTest extends CristinApiTestBase{
 
   private static final String UPDATED_TITLE = "Api test project 2026 patched";
