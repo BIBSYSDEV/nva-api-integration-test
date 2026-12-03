@@ -10,6 +10,8 @@ import nva.commons.core.ioutils.IoUtils;
 
 public final class ClinicalTrialSource {
 
+  public static final String TRIAL_IDENTIFIER = "2022-500027-76-00";
+
   public static final String INVESTIGATOR_PERSON_IDENTIFIER = "23297";
 
   public static final URI INVESTIGATOR_PERSON_URI =
