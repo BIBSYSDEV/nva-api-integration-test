@@ -6,19 +6,18 @@ import static java.net.HttpURLConnection.HTTP_NO_CONTENT;
 import static java.net.HttpURLConnection.HTTP_OK;
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static java.net.HttpURLConnection.HTTP_UNSUPPORTED_TYPE;
-import java.util.Map;
-
-import static org.assertj.core.api.Assertions.assertThat;
-import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.Test;
-
-import io.qameta.allure.Description;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinJsonRequest;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinRequest;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.AFFILIATION_PATH;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.PERSON_AFFILIATIONS_PATH;
+import static org.assertj.core.api.Assertions.assertThat;
+
+import io.qameta.allure.Description;
+import java.util.Map;
+import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
 
 @DisplayName("PATCH " + PERSON_AFFILIATIONS_PATH)
 class PatchPersonsAffiliationsApiTest extends CristinApiTestBase {
@@ -151,16 +150,20 @@ class PatchPersonsAffiliationsApiTest extends CristinApiTestBase {
         .statusCode(HTTP_BAD_REQUEST);
   }
 
-  /** Update person affiliation with missing content type should return {@code 415 Unsupported Media Type} */
-  @Test 
-  @DisplayName("Update person affiliation with missing content type should return Unsupported Media Type")
-  @Description 
+  /**
+   * Update person affiliation with missing content type should return {@code 415 Unsupported Media
+   * Type}
+   */
+  @Test
+  @DisplayName(
+      "Update person affiliation with missing content type should return Unsupported Media Type")
+  @Description
   void shouldReturnUnsupportedMediaType() {
     givenAuthenticatedCristinRequest()
-    .body(DEFAULT_CHANGE_PAYLOAD)
-    .when()
-    .patch(AFFILIATION_PATH, PERSON_ID, AFFILIATION_ID)
-    .then()
-    .statusCode(HTTP_UNSUPPORTED_TYPE);
+        .body(DEFAULT_CHANGE_PAYLOAD)
+        .when()
+        .patch(AFFILIATION_PATH, PERSON_ID, AFFILIATION_ID)
+        .then()
+        .statusCode(HTTP_UNSUPPORTED_TYPE);
   }
 }
