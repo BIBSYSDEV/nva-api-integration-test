@@ -6,7 +6,6 @@ dependencies {
     testAnnotationProcessor(libs.allure.descriptions.javadoc)
     testImplementation(libs.allure.java.commons)
     testImplementation(libs.rest.assured.core)
-    testImplementation(libs.rest.assured.json.path)
     testImplementation(nvaCatalog.junit.jupiter.api)
     testImplementation(project(':apitest-base'))
     testImplementation(testFixtures(project(':apitest-base')))
