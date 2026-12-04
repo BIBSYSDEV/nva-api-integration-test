@@ -6,18 +6,19 @@ import static java.net.HttpURLConnection.HTTP_NO_CONTENT;
 import static java.net.HttpURLConnection.HTTP_OK;
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static java.net.HttpURLConnection.HTTP_UNSUPPORTED_TYPE;
+import java.util.Map;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+
+import io.qameta.allure.Description;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinJsonRequest;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinRequest;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
+import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.AFFILIATION_PATH;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.PERSON_AFFILIATIONS_PATH;
-import static org.assertj.core.api.Assertions.assertThat;
-
-import io.qameta.allure.Description;
-import java.util.Map;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
-import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.Test;
 
 @DisplayName("PATCH " + PERSON_AFFILIATIONS_PATH)
 class PatchPersonsAffiliationsApiTest extends CristinApiTestBase {
@@ -25,8 +26,6 @@ class PatchPersonsAffiliationsApiTest extends CristinApiTestBase {
   private static final String PERSON_ID = "1862465";
   private static final String INSTITUTION_ID = "184";
   private static final Map<String, Float> DEFAULT_CHANGE_PAYLOAD = Map.of("fte_percentage", 100f);
-  private static final String CRISTIN_REPRESENTING_INSTITUTION = "Cristin-Representing-Institution";
-  private static final String APPLICATION_MERGE_PATCH_JSON = "application/merge-patch+json";
 
   private static final String AFFILIATION_ID = findExistingAffiliationId(PERSON_ID, INSTITUTION_ID);
 
