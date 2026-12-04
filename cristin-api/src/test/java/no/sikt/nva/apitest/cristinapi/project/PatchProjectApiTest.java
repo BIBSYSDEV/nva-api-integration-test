@@ -14,16 +14,19 @@ import static org.assertj.core.api.Assertions.assertThat;
 import io.qameta.allure.Description;
 import java.util.Map;
 import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
-import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 @DisplayName("PATCH " + PROJECT_PATH)
 class PatchProjectApiTest extends CristinApiTestBase {
 
-  private static final String UPDATED_TITLE = "Api test project 2026 patched";
   private static final String PROJECT_ID = "2751400";
-  private static final String INITIAL_TITLE = "Api test project 2026";
+  private static final String INITIAL_TITLE_NB = getProjectTitle(PROJECT_ID, "nb");
+  private static final String INITIAL_TITLE_EN = getProjectTitle(PROJECT_ID, "en");
+  private static final String UPDATED_TITLE_NB =
+      "Api test prosjekt 2026 patched " + System.currentTimeMillis();
+  private static final String UPDATED_TITLE_EN =
+      "Api test project 2026 patched " + System.currentTimeMillis();
   private static final Map<String, Object> DUMMY_PAYLOAD = Map.of("title", Map.of("nb", "dummy"));
 
   /** Patch project updates project and returns {@code 204 No Content} */
@@ -32,7 +35,7 @@ class PatchProjectApiTest extends CristinApiTestBase {
   @Description
   void shouldUpdateProject() {
 
-    var payload = Map.of("title", Map.of("nb", UPDATED_TITLE));
+    var payload = Map.of("title", Map.of("nb", UPDATED_TITLE_NB, "en", UPDATED_TITLE_EN));
 
     givenAuthenticatedCristinRequest()
         .contentType(APPLICATION_MERGE_PATCH_JSON)
@@ -42,9 +45,12 @@ class PatchProjectApiTest extends CristinApiTestBase {
         .then()
         .statusCode(HTTP_NO_CONTENT);
 
-    var updatedTitle = getProjectTitle(PROJECT_ID);
-    assertThat(updatedTitle).isNotEqualTo(INITIAL_TITLE);
-    assertThat(updatedTitle).isEqualTo(UPDATED_TITLE);
+    var updatedTitleNb = getProjectTitle(PROJECT_ID, "nb");
+    var updatedTitleEn = getProjectTitle(PROJECT_ID, "en");
+    assertThat(updatedTitleNb).isNotEqualTo(INITIAL_TITLE_NB);
+    assertThat(updatedTitleEn).isNotEqualTo(INITIAL_TITLE_EN);
+    assertThat(updatedTitleNb).isEqualTo(UPDATED_TITLE_NB);
+    assertThat(updatedTitleEn).isEqualTo(UPDATED_TITLE_EN);
   }
 
   /** Update project when unauthenticated should return {@code 401 Unauthorized} */
@@ -89,7 +95,7 @@ class PatchProjectApiTest extends CristinApiTestBase {
         .statusCode(HTTP_NOT_FOUND);
   }
 
-  private static String getProjectTitle(String projectId) {
+  private static String getProjectTitle(String projectId, String language) {
     return givenUnauthenticatedJsonRequest()
         .when()
         .get(PROJECT_PATH, projectId)
@@ -97,19 +103,6 @@ class PatchProjectApiTest extends CristinApiTestBase {
         .statusCode(HTTP_OK)
         .extract()
         .jsonPath()
-        .getString("title.nb");
-  }
-
-  @AfterAll
-  static void cleanUp() {
-    var payload = Map.of("title", Map.of("nb", INITIAL_TITLE));
-
-    givenAuthenticatedCristinRequest()
-        .contentType(APPLICATION_MERGE_PATCH_JSON)
-        .body(payload)
-        .when()
-        .patch(PROJECT_PATH, PROJECT_ID)
-        .then()
-        .statusCode(HTTP_NO_CONTENT);
+        .getString("title.%s".formatted(language));
   }
 }
