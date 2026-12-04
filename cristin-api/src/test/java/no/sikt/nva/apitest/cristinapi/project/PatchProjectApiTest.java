@@ -26,7 +26,7 @@ class PatchProjectApiTest extends CristinApiTestBase {
   private static final String INITIAL_TITLE = "Api test project 2026";
   private static final Map<String, Object> DUMMY_PAYLOAD = Map.of("title", Map.of("nb", "dummy"));
 
-  /** Patch project updates project and returns{@code 204 No Content} */
+  /** Patch project updates project and returns {@code 204 No Content} */
   @Test
   @DisplayName("Patch project updates project")
   @Description
