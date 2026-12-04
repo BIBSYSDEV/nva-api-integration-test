@@ -17,7 +17,7 @@ import org.junit.jupiter.api.Test;
 class GetProjectApiTest extends CristinApiTestBase {
 
   private static final String PROJECT_IDENTIFIER = "435010";
-  private static final String EXPECTED_PROJECT_FILE = "project.json";
+  private static final String EXPECTED_PROJECT_FILE = "projects/project.json";
 
   /** Fetch a Cristin project returns project and status {@code 200 Ok} */
   @Test

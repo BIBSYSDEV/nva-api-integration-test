@@ -25,8 +25,6 @@ class PatchPersonsAffiliationsApiTest extends CristinApiTestBase {
   private static final String PERSON_ID = "1862465";
   private static final String INSTITUTION_ID = "184";
   private static final Map<String, Float> DEFAULT_CHANGE_PAYLOAD = Map.of("fte_percentage", 100f);
-  private static final String CRISTIN_REPRESENTING_INSTITUTION = "Cristin-Representing-Institution";
-  private static final String APPLICATION_MERGE_PATCH_JSON = "application/merge-patch+json";
 
   private static final String AFFILIATION_ID = findExistingAffiliationId(PERSON_ID, INSTITUTION_ID);
 

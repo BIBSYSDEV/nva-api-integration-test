@@ -12,6 +12,9 @@ import org.junit.jupiter.api.BeforeAll;
 
 public class CristinApiTestBase extends IntegrationTestBase {
 
+  public static final String CRISTIN_REPRESENTING_INSTITUTION = "Cristin-Representing-Institution";
+  public static final String APPLICATION_MERGE_PATCH_JSON = "application/merge-patch+json";
+
   @BeforeAll
   static void initCristinApiTests() {
     RestAssured.baseURI = "https://api.cristin-test.uio.no/v2/";

@@ -25,7 +25,6 @@ class PatchPersonsInstitutionApiTest extends CristinApiTestBase {
   private static final String INSTITUTION_ID = "215";
   private static final String EMAIL = "api.test.user@test.sikt.no";
   private static final Map<String, String> DUMMY_PAYLOAD = Map.of("email", "dummy@test.sikt.no");
-  private static final String APPLICATION_MERGE_PATCH_JSON = "application/merge-patch+json";
 
   /** Patch person institution updates person institution email returns {@code 204 No Content} */
   @Test

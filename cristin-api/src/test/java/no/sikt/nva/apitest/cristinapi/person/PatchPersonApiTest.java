@@ -22,7 +22,6 @@ class PatchPersonApiTest extends CristinApiTestBase {
   private static final String FIRST_NAME = "first_name";
   private static final String PERSON_ID = "1862519";
   private static final String PATCHED_FIRST_NAME = "Patch Kristiania " + System.currentTimeMillis();
-  private static final String APPLICATION_MERGE_PATCH_JSON = "application/merge-patch+json";
   private static final Map<String, String> DUMMY_PAYLOAD = Map.of(FIRST_NAME, "dummy");
 
   /** Patch person updates person and return {@code 204 No Content} */
