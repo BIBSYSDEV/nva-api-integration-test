@@ -37,6 +37,8 @@ public class CristinApiTestBase extends IntegrationTestBase {
   public static final String PAGE = "page";
   public static final String PER_PAGE = "per_page";
   public static final String SORT = "sort";
+  public static final String CRISTIN_REPRESENTING_INSTITUTION = "Cristin-Representing-Institution";
+  public static final String APPLICATION_MERGE_PATCH_JSON = "application/merge-patch+json";
 
   @BeforeAll
   static void initCristinApiTests() {
