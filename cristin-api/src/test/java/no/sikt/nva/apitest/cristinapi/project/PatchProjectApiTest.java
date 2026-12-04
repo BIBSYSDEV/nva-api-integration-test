@@ -74,9 +74,9 @@ class PatchProjectApiTest extends CristinApiTestBase {
         .statusCode(HTTP_UNSUPPORTED_TYPE);
   }
 
-  /** Update project with non-existing project return {@code 404 Not Found} */
+  /** Update project with non-existing project returns {@code 404 Not Found} */
   @Test
-  @DisplayName("Update project with non-existing project return Not Found")
+  @DisplayName("Update project with non-existing project returns Not Found")
   @Description
   void shouldReturnNotFound() {
     var nonExistingProjectId = "000000";
