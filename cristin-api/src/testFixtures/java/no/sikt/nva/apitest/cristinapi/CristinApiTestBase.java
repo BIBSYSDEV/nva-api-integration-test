@@ -1,16 +1,42 @@
 package no.sikt.nva.apitest.cristinapi;
 
 import static java.net.HttpURLConnection.HTTP_OK;
+import java.nio.file.Path;
+
+import org.junit.jupiter.api.BeforeAll;
+
+import io.restassured.RestAssured;
+import no.sikt.nva.apitest.base.IntegrationTestBase;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinJsonRequest;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.PERSON_AFFILIATIONS_PATH;
 import static nva.commons.core.ioutils.IoUtils.stringFromResources;
 
-import io.restassured.RestAssured;
-import java.nio.file.Path;
-import no.sikt.nva.apitest.base.IntegrationTestBase;
-import org.junit.jupiter.api.BeforeAll;
-
 public class CristinApiTestBase extends IntegrationTestBase {
+
+  // search parameters
+  public static final String ID = "id";
+  public static final String NAME = "name";
+  public static final String INSTITUTION = "institution";
+  public static final String PARENT_UNIT_ID = "parent_unit_id";
+  public static final String COUNTRY = "country";
+  public static final String LEVELS = "levels";
+  public static final String LABEL_SEPARATOR = " + ";
+  public static final String TITLE = "title";
+  public static final String BIOBANK = "biobank";
+  public static final String PROJECT_MANAGER = "project_manager";
+  public static final String PARTICIPANT = "participant";
+  public static final String CREATOR = "creator";
+  public static final String MODIFIED_SINCE = "modified_since";
+  public static final String KEYWORD = "keyword";
+  public static final String UNIT = "unit";
+  public static final String STATUS = "status";
+  public static final String PROJECT_CODE = "project_code";
+  public static final String FUNDING_SOURCE = "funding_source";
+  public static final String FUNDING = "funding";
+  public static final String MULTIPLE = "multiple";
+  public static final String PAGE = "page";
+  public static final String PER_PAGE = "per_page";
+  public static final String SORT = "sort";
 
   @BeforeAll
   static void initCristinApiTests() {

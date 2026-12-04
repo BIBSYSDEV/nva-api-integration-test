@@ -1,0 +1,955 @@
+[
+  {
+    "cristin_project_id": "2040517",
+    "title": {
+      "en": "COPS: Comprehensive privacy and security for resilient CPS/IoT"
+    },
+    "main_language": "en",
+    "start_date": "2019-10-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2040517"
+  },
+  {
+    "cristin_project_id": "2040775",
+    "title": {
+      "nb": "Målstyring innen kriminalitetsforebyggende arbeid i politiet: Prosjektplan",
+      "en": "Management by objectives in police work on crime-prevention"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2020-01-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2040775"
+  },
+  {
+    "cristin_project_id": "2043386",
+    "title": {
+      "en": "Developing and Advancing Seasonal Predictability of Arctic Sea ice"
+    },
+    "main_language": "en",
+    "start_date": "2016-10-01T00:00:00.000Z",
+    "end_date": "2020-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2043386"
+  },
+  {
+    "cristin_project_id": "2044491",
+    "title": {
+      "en": "Digital learning platform in Arctic Biology"
+    },
+    "main_language": "en",
+    "start_date": "2018-10-15T00:00:00.000Z",
+    "end_date": "2021-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044491"
+  },
+  {
+    "cristin_project_id": "2044719",
+    "title": {
+      "en": "SEACRIFOG - Supporting EU-African Cooperation on Research Infrastructures for Food Security and Greenhouse Gas Observations"
+    },
+    "main_language": "en",
+    "start_date": "2017-03-01T00:00:00.000Z",
+    "end_date": "2020-02-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044719"
+  },
+  {
+    "cristin_project_id": "2044884",
+    "title": {
+      "en": "proACT, NEWS and MIG  - significance for patient safety at a Norwegian hospital’"
+    },
+    "main_language": "en",
+    "start_date": "2019-08-15T00:00:00.000Z",
+    "end_date": "2024-09-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044884"
+  },
+  {
+    "cristin_project_id": "2046508",
+    "title": {
+      "en": "AQUATIC LIFE: Developing Tools for Water Competency Education and Drowning Prevention for Children"
+    },
+    "main_language": "en",
+    "start_date": "2017-08-01T00:00:00.000Z",
+    "end_date": "2019-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2046508"
+  },
+  {
+    "cristin_project_id": "2047609",
+    "title": {
+      "en": "A pilot study on safety, feasibility and insulin-promotion by intra-inguinal lymph node injections of glutamic acid decarboxylase (GAD) in patients with LADA type of diabetes."
+    },
+    "main_language": "en",
+    "start_date": "2020-02-20T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2047609"
+  },
+  {
+    "cristin_project_id": "2049840",
+    "title": {
+      "en": "Nonlinear dependence and time dynamics in financial markets"
+    },
+    "main_language": "en",
+    "start_date": "2017-01-01T00:00:00.000Z",
+    "end_date": "2019-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2049840"
+  },
+  {
+    "cristin_project_id": "2050995",
+    "title": {
+      "en": "A hybrid curriculum in patient safety"
+    },
+    "main_language": "en",
+    "start_date": "2020-02-01T00:00:00.000Z",
+    "end_date": "2022-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2050995"
+  },
+  {
+    "cristin_project_id": "2051343",
+    "title": {
+      "nb": "Politibaserte tiltak for forebygging av seksuallovbrudd og radikalisering blant unge: Prosjektplan",
+      "en": "Police based interventions to prevent sexual offending and radicalisation."
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2020-02-29T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2051343"
+  },
+  {
+    "cristin_project_id": "2052823",
+    "title": {
+      "en": "Understanding the in(ter)dependence of religiously affiliated development organisations funded by state agencies. A study of the relationship between NMS and Norad between 1960 and 1990."
+    },
+    "main_language": "en",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2052823"
+  },
+  {
+    "cristin_project_id": "2057332",
+    "title": {
+      "nb": "Security Force Assistance (SFA)",
+      "en": "Security Force Assistance (SFA)"
+    },
+    "main_language": "nb",
+    "start_date": "2018-04-03T00:00:00.000Z",
+    "end_date": "2021-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057332"
+  },
+  {
+    "cristin_project_id": "2057573",
+    "title": {
+      "nn": "Newport Arctic Scholar Initiative ",
+      "en": "Newport Arctic Scholar Initiative "
+    },
+    "main_language": "nn",
+    "start_date": "2019-08-08T00:00:00.000Z",
+    "end_date": "2023-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057573"
+  },
+  {
+    "cristin_project_id": "2058511",
+    "title": {
+      "nb": "A strong state in the Russian Arctic? Tasking oil and gas companies ",
+      "en": "A strong state in the Russian Arctic? Tasking oil and gas companies"
+    },
+    "main_language": "nb",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058511"
+  },
+  {
+    "cristin_project_id": "2058640",
+    "title": {
+      "en": "Human Security and military force – digitale verktøy"
+    },
+    "main_language": "en",
+    "start_date": "2019-04-16T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058640"
+  },
+  {
+    "cristin_project_id": "2058679",
+    "title": {
+      "nb": "Security in Northern Europe",
+      "en": "Security in Northern Europe"
+    },
+    "main_language": "nb",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058679"
+  },
+  {
+    "cristin_project_id": "2060435",
+    "title": {
+      "en": "PRISMAS: Delivering policy-relevant knowledge about past and projected change, risk and safety of maritime activities around Svalbard"
+    },
+    "main_language": "en",
+    "start_date": "2020-04-30T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2060435"
+  },
+  {
+    "cristin_project_id": "2060960",
+    "title": {
+      "nb": "MINI-Nor-studien - Immunitet mot vaksineforebyggbare sykdommer hos gravide kvinner og deres barn",
+      "en": "Maternal and infant immunity against vaccine preventable diseases in Norway, The MINI-Nor-study"
+    },
+    "main_language": "nb",
+    "start_date": "2019-08-01T00:00:00.000Z",
+    "end_date": "2034-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2060960"
+  },
+  {
+    "cristin_project_id": "2061318",
+    "title": {
+      "en": "Arctic Ocean Technology and Law of the Sea Research"
+    },
+    "main_language": "en",
+    "start_date": "2016-01-01T00:00:00.000Z",
+    "end_date": "2019-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2061318"
+  },
+  {
+    "cristin_project_id": "2061325",
+    "title": {
+      "en": "COAT Tools Methodological advancement of Climate-ecological Observatory for Arctic Tundra"
+    },
+    "main_language": "en",
+    "start_date": "2017-01-01T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2061325"
+  },
+  {
+    "cristin_project_id": "2061344",
+    "title": {
+      "en": "SECURE - Novel Marine Resources for Food Security and Food Safety"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2061344"
+  },
+  {
+    "cristin_project_id": "2062051",
+    "title": {
+      "nb": "Norsk forskning om forebyggende tiltak og hjelpetiltak mot vold i nære relasjoner",
+      "en": "Norwegian research on preventive and supportive measures against violence in close relationships"
+    },
+    "main_language": "nb",
+    "start_date": "2020-02-29T00:00:00.000Z",
+    "end_date": "2020-10-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2062051"
+  },
+  {
+    "cristin_project_id": "2062239",
+    "title": {
+      "en": "Refugees and the Arab Middle East: Protection in States Not Party to the Refugee Convention (REF-ARAB)"
+    },
+    "main_language": "en",
+    "start_date": "2019-07-01T00:00:00.000Z",
+    "end_date": "2023-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2062239"
+  },
+  {
+    "cristin_project_id": "2063397",
+    "title": {
+      "nb": "Prosjektplan: Intermitterende pneumatisk kompresjon for å forebygge dyp venetrombose (DVT) hos immobile pasienter med akutt hjerneslag",
+      "en": "Intermittent pneumatic compression to prevent deep vein thrombosis (DVT) in immobile patients with acute stroke"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-20T00:00:00.000Z",
+    "end_date": "2020-10-04T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2063397"
+  },
+  {
+    "cristin_project_id": "2063398",
+    "title": {
+      "en": "Smart micro-nanosensors array for large-scale cancer screening and prevention"
+    },
+    "main_language": "en",
+    "start_date": "2016-02-15T00:00:00.000Z",
+    "end_date": "2017-02-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2063398"
+  },
+  {
+    "cristin_project_id": "2063727",
+    "title": {
+      "en": "Arctic ABC Development"
+    },
+    "main_language": "en",
+    "start_date": "2016-07-01T00:00:00.000Z",
+    "end_date": "2025-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2063727"
+  },
+  {
+    "cristin_project_id": "2136209",
+    "title": {
+      "en": "Relational wellbeing in the lives of young refugees in Finland, Norway and the UK",
+      "nb": "Relasjonell livskvalitet for unge med flyktningebakgrunn i Norge, Finland og Storbritannia"
+    },
+    "main_language": "en",
+    "start_date": "2020-02-01T00:00:00.000Z",
+    "end_date": "2024-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2136209"
+  },
+  {
+    "cristin_project_id": "2234905",
+    "title": {
+      "en": "Security-relevant analysis of execution traces"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2234905"
+  },
+  {
+    "cristin_project_id": "2273738",
+    "title": {
+      "en": "Global drivers, local consequences: Tools for global change adaptation and sustainable development of industrial and cultural Arctic hubs (ArcticHubs)"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-01T00:00:00.000Z",
+    "end_date": "2024-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2273738"
+  },
+  {
+    "cristin_project_id": "2348369",
+    "title": {
+      "nb": "RubberRoad – Brukte bildekk i asfaltproduksjon",
+      "en": "Used tires in asphalt production – Feasibility Study (RubberRoad)"
+    },
+    "main_language": "nb",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2018-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2348369"
+  },
+  {
+    "cristin_project_id": "2361434",
+    "title": {
+      "en": "Prevention of Erosion on Off-Shore Wind Turbine Blades"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2361434"
+  },
+  {
+    "cristin_project_id": "2459918",
+    "title": {
+      "en": "Exploring the perception of nurses and nursing staff practice of mechanical restraint in acute psychiatric wards. A mixed-method study. PhD project."
+    },
+    "main_language": "en",
+    "start_date": "2020-02-01T00:00:00.000Z",
+    "end_date": "2024-02-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2459918"
+  },
+  {
+    "cristin_project_id": "2471826",
+    "title": {
+      "en": "A multisite cluster-randomized trial of an internet intervention (‘Mamma Mia’) for preventing and reducing perinatal depressive symptoms"
+    },
+    "main_language": "en",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2030-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2471826"
+  },
+  {
+    "cristin_project_id": "2472108",
+    "title": {
+      "nb": "Integrert rammeverk for risikoevaluering av samlet påvirkning på arktiske økosystemer (COPE)",
+      "en": "Integrated Risk Assessment Framework for Evaluating the Combined Impacts of Multiple Pressures on Arctic Ecosystems (COPE)"
+    },
+    "main_language": "nb",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2472108"
+  },
+  {
+    "cristin_project_id": "2473344",
+    "title": {
+      "en": "Future ArcTic Ecosystems (FATE): drivers of diversity and future scenarios from ethnoecology, contemporary ecology and ancient DNA"
+    },
+    "main_language": "en",
+    "start_date": "2019-02-01T00:00:00.000Z",
+    "end_date": "2022-01-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2473344"
+  },
+  {
+    "cristin_project_id": "2474144",
+    "title": {
+      "en": "Climate History along the Arctic Seaboard of Eurasia (CHASE)"
+    },
+    "main_language": "en",
+    "start_date": "2016-04-01T00:00:00.000Z",
+    "end_date": "2022-04-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2474144"
+  },
+  {
+    "cristin_project_id": "2474227",
+    "title": {
+      "en": "Innovative cereal processing methods to produce mycotoxin-safe bread (MycoSafeBread)"
+    },
+    "main_language": "en",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2023-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2474227"
+  },
+  {
+    "cristin_project_id": "2474254",
+    "title": {
+      "en": "ARCONOR: Arctic cooperation between Norway, Russia, India, China and US in satellite Earth observation and Education."
+    },
+    "main_language": "en",
+    "start_date": "2017-01-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2474254"
+  },
+  {
+    "cristin_project_id": "2474257",
+    "title": {
+      "en": "Security of supply in a green power market - The challenges and opportunities of intermittent power"
+    },
+    "main_language": "en",
+    "start_date": "2015-01-01T00:00:00.000Z",
+    "end_date": "2021-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2474257"
+  },
+  {
+    "cristin_project_id": "2474788",
+    "title": {
+      "en": "Arctic Sustainability Lab"
+    },
+    "main_language": "en",
+    "start_date": "2019-08-05T00:00:00.000Z",
+    "end_date": "2030-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2474788"
+  },
+  {
+    "cristin_project_id": "2474795",
+    "title": {
+      "en": "SVALUR- Understanding Resilience and Long-Term Environmental Change in the High Arctic: Narrative-Based Analyses from Svalbard"
+    },
+    "main_language": "en",
+    "start_date": "2020-06-01T00:00:00.000Z",
+    "end_date": "2024-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2474795"
+  },
+  {
+    "cristin_project_id": "2485708",
+    "title": {
+      "nb": "Bærekraftige utviklingsbaner for å sikre menneskenes velferd mens vi beskytter klima og planeten",
+      "en": "Sustainable development pathways achieving Human well-being while safeguarding the climate And Planet Earth"
+    },
+    "main_language": "en",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2023-02-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2485708"
+  },
+  {
+    "cristin_project_id": "2492156",
+    "title": {
+      "en": "Safe@Sea - Protective clothing for improved safety and performance in the fisheries"
+    },
+    "main_language": "en",
+    "start_date": "2009-09-01T00:00:00.000Z",
+    "end_date": "2012-09-03T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2492156"
+  },
+  {
+    "cristin_project_id": "2492252",
+    "title": {
+      "en": "RESILIENCE: Building Climate Resilience of Indian Smallholders through Sustainable Intensification and Agroecological Farming Systems to Strengthen Food and Nutrition Security"
+    },
+    "main_language": "en",
+    "start_date": "2018-10-01T00:00:00.000Z",
+    "end_date": "2022-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2492252"
+  },
+  {
+    "cristin_project_id": "2492255",
+    "title": {
+      "en": "InnovAfrica: Innovations in Technology, Institutional and Extension Approaches towards Sustainable Agriculture and enhanced Food and Nutritional Security in Africa"
+    },
+    "main_language": "en",
+    "start_date": "2017-06-01T00:00:00.000Z",
+    "end_date": "2021-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2492255"
+  },
+  {
+    "cristin_project_id": "2492602",
+    "title": {
+      "en": "Emotional Contagion (EmotiCon): Predicting and Preventing the Spread of Misinformation, Stigma, and Fear during a Pandemic"
+    },
+    "main_language": "en",
+    "start_date": "2020-09-01T00:00:00.000Z",
+    "end_date": "2022-01-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2492602"
+  },
+  {
+    "cristin_project_id": "2493061",
+    "title": {
+      "nb": "ROBINSON - Smart integration of local energy sources and innovative storage for flexible, secure and cost-efficient energy supply on industrialized islands",
+      "en": "ROBINSON - Smart integration of local energy sources and innovative storage for flexible, secure and cost-efficient energy supply on industrialized islands"
+    },
+    "main_language": "en",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2024-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2493061"
+  },
+  {
+    "cristin_project_id": "2493978",
+    "title": {
+      "en": "U-Arctic Thematic Network \"Understanding ageing, gender and ethnicity: Experiences from European Arctic (AGE-Arctic),” A Nordic Council of Ministers’ Arctic Cooperation Programme."
+    },
+    "main_language": "en",
+    "start_date": "2020-08-01T00:00:00.000Z",
+    "end_date": "2023-08-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2493978"
+  },
+  {
+    "cristin_project_id": "2494652",
+    "title": {
+      "en": "Newly arrived refugee’s migration experiences: a qualitative study of the importance civil society plays as a mediator between individuals and the Norwegian labor market [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2020-11-09T00:00:00.000Z",
+    "end_date": "2023-04-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2494652"
+  },
+  {
+    "cristin_project_id": "2494653",
+    "title": {
+      "nb": "Helse og helsetjenestebehov blant syriske flyktninger",
+      "en": "Changing Health and health care needs Along the Syrian Refugees’ Trajectories to Norway"
+    },
+    "main_language": "en",
+    "start_date": "2017-11-13T00:00:00.000Z",
+    "end_date": "2021-08-13T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2494653"
+  },
+  {
+    "cristin_project_id": "2494718",
+    "title": {
+      "en": "The Russian Youth Army (Yunarmiya): Activities, agendas, and security implications",
+      "nb": "Den russiske ungdomsarméen (Junarmija): Aktiviteter, agendaer og sikkerhetsimplikasjoner"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-01T00:00:00.000Z",
+    "end_date": "2021-09-09T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2494718"
+  },
+  {
+    "cristin_project_id": "2495017",
+    "title": {
+      "nb": "Program for russisk sikkerhets- og forsvarspolitikk",
+      "en": "Russian Security and Defence Programme"
+    },
+    "main_language": "en",
+    "start_date": "2018-05-29T00:00:00.000Z",
+    "end_date": "2038-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2495017"
+  },
+  {
+    "cristin_project_id": "2495358",
+    "title": {
+      "en": "SIGNIFY - Sensor Validation for Digital Twins of Safety-Critical Systems"
+    },
+    "main_language": "en",
+    "start_date": "2021-01-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2495358"
+  },
+  {
+    "cristin_project_id": "2496341",
+    "title": {
+      "en": "DeConcrete: Eco-efficient Arctic Technologies Cooperation"
+    },
+    "main_language": "en",
+    "start_date": "2019-10-15T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2496341"
+  },
+  {
+    "cristin_project_id": "2496930",
+    "title": {
+      "en": "Caring4Cruise - Sustainable Arctic Cruise Communities: from practice to governance"
+    },
+    "main_language": "en",
+    "start_date": "2020-09-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2496930"
+  },
+  {
+    "cristin_project_id": "2497249",
+    "title": {
+      "en": "Combined effects of Petroleum and the Environment in bivalves from the Norwegian-Russian Arctic"
+    },
+    "main_language": "en",
+    "start_date": "2013-01-01T00:00:00.000Z",
+    "end_date": "2015-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2497249"
+  },
+  {
+    "cristin_project_id": "2497253",
+    "title": {
+      "en": "Sensitivity of polar cod early life stages to a changing Arctic: A study of the impact of petroleum and elevated temperature (Sens2change)"
+    },
+    "main_language": "en",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2018-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2497253"
+  },
+  {
+    "cristin_project_id": "2497282",
+    "title": {
+      "en": "Research Centre for Arctic Petroleum Exploration (ARCEX)"
+    },
+    "main_language": "en",
+    "start_date": "2013-09-01T00:00:00.000Z",
+    "end_date": "2021-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2497282"
+  },
+  {
+    "cristin_project_id": "2497812",
+    "title": {
+      "en": "ARICA - A multi-directional analysis of refugee/IDP camp areas based on HR/VHR satellite data"
+    },
+    "main_language": "en",
+    "start_date": "2020-09-01T00:00:00.000Z",
+    "end_date": "2024-04-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2497812"
+  },
+  {
+    "cristin_project_id": "2498092",
+    "title": {
+      "en": "RISKSEC2.0 Local climate change adaptation: from risk governance to securitisation strategies?"
+    },
+    "main_language": "en",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2024-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2498092"
+  },
+  {
+    "cristin_project_id": "2499721",
+    "title": {
+      "nb": "Tryggere svangerskap ved artrittsykdom. \r\nEtt postdok prosjekt basert på det landsdekkende registeret for svangerskap og revmatisk sykdom -RevNatus",
+      "en": "Safer pregnancies in women with inflammatory rheumatic joint diseases. A post doc project based on the national quality register for pregnancy and rheumatic diseases – RevNatus"
+    },
+    "main_language": "en",
+    "start_date": "2020-02-01T00:00:00.000Z",
+    "end_date": "2024-01-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2499721"
+  },
+  {
+    "cristin_project_id": "2500597",
+    "title": {
+      "en": "Temporary protection as a durable solution? The \"return turn\" in asylum policies in Europe (TemPro)"
+    },
+    "main_language": "en",
+    "start_date": "2020-05-01T00:00:00.000Z",
+    "end_date": "2024-05-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2500597"
+  },
+  {
+    "cristin_project_id": "2501278",
+    "title": {
+      "en": "Artificial intelligence based fraud prevention in digital advertising"
+    },
+    "main_language": "en",
+    "start_date": "2016-01-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2501278"
+  },
+  {
+    "cristin_project_id": "2502317",
+    "title": {
+      "en": "NFR 295367 BiodivERsA Scenarios of freshwater biodiversity and ecosystem services in a changing Arctic - ARCTIC-BIODIVER"
+    },
+    "main_language": "en",
+    "start_date": "2021-01-28T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2502317"
+  },
+  {
+    "cristin_project_id": "2502458",
+    "title": {
+      "nb": "Security and Military Power in the Arctic",
+      "en": "Security and Military Power in the Arctic"
+    },
+    "main_language": "en",
+    "start_date": "2021-01-01T00:00:00.000Z",
+    "end_date": "2028-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2502458"
+  },
+  {
+    "cristin_project_id": "2502477",
+    "title": {
+      "en": "SafeKelp: Safe kelp for food and feed – controlling the transfer of iodine and arsenic through the value chain"
+    },
+    "main_language": "en",
+    "start_date": "2021-01-01T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2502477"
+  },
+  {
+    "cristin_project_id": "2502571",
+    "title": {
+      "en": "More good days at home (HEIME): Advancing health promoting practices in municipal healthcare services for older recipients of home care"
+    },
+    "main_language": "en",
+    "start_date": "2021-06-01T00:00:00.000Z",
+    "end_date": "2026-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2502571"
+  },
+  {
+    "cristin_project_id": "2503085",
+    "title": {
+      "en": "From Knowledge to Action (K2A): Developing interventions to improve older adult care transitions between nursing homes and emergency wards (NH⇄EW)"
+    },
+    "main_language": "en",
+    "start_date": "2021-06-01T00:00:00.000Z",
+    "end_date": "2025-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2503085"
+  },
+  {
+    "cristin_project_id": "2503158",
+    "title": {
+      "en": "Protection without Ratification? International Refugee Law beyond States Parties to the 1951 Refugee Convention (BEYOND)"
+    },
+    "main_language": "en",
+    "start_date": "2021-02-01T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2503158"
+  },
+  {
+    "cristin_project_id": "2503159",
+    "title": {
+      "en": "Global Asylum Governance and the European Union’s Role (ASILE)"
+    },
+    "main_language": "en",
+    "start_date": "2019-12-01T00:00:00.000Z",
+    "end_date": "2023-11-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2503159"
+  },
+  {
+    "cristin_project_id": "2503476",
+    "title": {
+      "en": "Advanced Secure Cloud Encrypted Platform for Internationally Orchestrated Solutions in Healthcare (ASCLEPIOS)"
+    },
+    "main_language": "en",
+    "start_date": "2018-12-01T00:00:00.000Z",
+    "end_date": "2021-11-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2503476"
+  },
+  {
+    "cristin_project_id": "2504314",
+    "title": {
+      "en": "Past constraints on a warmer and wetter future Arctic climate (PASTFACT)"
+    },
+    "main_language": "en",
+    "start_date": "2021-04-01T00:00:00.000Z",
+    "end_date": "2025-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2504314"
+  },
+  {
+    "cristin_project_id": "2505023",
+    "title": {
+      "nb": "Lovisenberg åpen dør policy: Utvikling og randomisert utprøving av en ny tjenestemodell for akutt psykisk helsevern",
+      "en": "The Lovisenberg Open Acute Door Study (LOADS): a randomised trial and longitudinal follow-up of a Nordic open-door policy for inner-city acute psychiatric wards"
+    },
+    "main_language": "en",
+    "start_date": "2021-02-10T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505023"
+  },
+  {
+    "cristin_project_id": "2505220",
+    "title": {
+      "en": "Moral cognition and social competence. Promotion and prevention in school [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2016-01-01T00:00:00.000Z",
+    "end_date": "2018-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505220"
+  },
+  {
+    "cristin_project_id": "2505532",
+    "title": {
+      "en": "Video gaming and esports: An exploratory study of video gaming in youth and preventive efforts on responsible gaming"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-03T00:00:00.000Z",
+    "end_date": "2026-05-29T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505532"
+  },
+  {
+    "cristin_project_id": "2505581",
+    "title": {
+      "en": "Security in Asia Program",
+      "nb": "Sikkerhetspolitikk i Asia I (SPA I)"
+    },
+    "main_language": "en",
+    "start_date": "2021-03-01T00:00:00.000Z",
+    "end_date": "2024-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505581"
+  },
+  {
+    "cristin_project_id": "2506189",
+    "title": {
+      "en": "CAMOS (Coastal and Arctic Maritime Operations and Surveillance) Sensor Networks"
+    },
+    "main_language": "en",
+    "start_date": "2013-01-01T00:00:00.000Z",
+    "end_date": "2019-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506189"
+  },
+  {
+    "cristin_project_id": "2506317",
+    "title": {
+      "en": "Implementing use of physical assessment skills in clinical rotation to enhance clinical competence and patient safety in nursing education"
+    },
+    "main_language": "en",
+    "start_date": "2018-12-01T00:00:00.000Z",
+    "end_date": "2023-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506317"
+  },
+  {
+    "cristin_project_id": "2506346",
+    "title": {
+      "en": "Defence Innovation and the 4th Industrial Revolution: Security Challenges, Emerging Technologies, and Military Implications"
+    },
+    "main_language": "en",
+    "start_date": "2018-03-01T00:00:00.000Z",
+    "end_date": "2021-05-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506346"
+  },
+  {
+    "cristin_project_id": "2506529",
+    "title": {
+      "en": "Mediating Arctic Geographies"
+    },
+    "main_language": "en",
+    "start_date": "2019-08-31T00:00:00.000Z",
+    "end_date": "2023-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506529"
+  },
+  {
+    "cristin_project_id": "2506965",
+    "title": {
+      "en": "Barriers and facilitators for the implementation and knowledge translation of evidence-based practice in community fall prevention: A qualitative study of the users’ views and reflections"
+    },
+    "main_language": "en",
+    "start_date": "2018-11-01T00:00:00.000Z",
+    "end_date": "2021-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506965"
+  },
+  {
+    "cristin_project_id": "2506977",
+    "title": {
+      "en": "Providing better and safer fundamental care: Clinical nurses’ experiences and perceptions about teaching and demonstrating how to provide fundamental care to undergraduate nursing students during their clinical period at a long-term care facility"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-10T00:00:00.000Z",
+    "end_date": "2022-05-20T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506977"
+  },
+  {
+    "cristin_project_id": "2506984",
+    "title": {
+      "en": "Very early discharged new mothers sense of security when health and care providers use telemedicine as a platform to follow-up- – a systematic literature  study"
+    },
+    "main_language": "en",
+    "start_date": "2021-03-11T00:00:00.000Z",
+    "end_date": "2022-11-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506984"
+  },
+  {
+    "cristin_project_id": "2507049",
+    "title": {
+      "en": "DysfaSing - An evaluation of home-based music therapy as a preventative intervention for the development of dysphagia in early-stage of Huntington´s Disease. A mixed-method pilot study"
+    },
+    "main_language": "en",
+    "start_date": "2021-09-03T00:00:00.000Z",
+    "end_date": "2022-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2507049"
+  },
+  {
+    "cristin_project_id": "2507078",
+    "title": {
+      "en": "FINSEC (Integrated Framework for Predictive and Collaborative Security of Financial Infrastructures)"
+    },
+    "main_language": "en",
+    "start_date": "2018-05-01T00:00:00.000Z",
+    "end_date": "2021-04-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2507078"
+  },
+  {
+    "cristin_project_id": "2507305",
+    "title": {
+      "en": "Norwegian Dissemination and Communication Network on International Refugee Protection and the UN Global Compact on Refugees"
+    },
+    "main_language": "en",
+    "start_date": "2021-04-01T00:00:00.000Z",
+    "end_date": "2023-04-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2507305"
+  },
+  {
+    "cristin_project_id": "2508109",
+    "title": {
+      "en": "TeraFlow :  Secured autonomic traffic management for a Tera of SDN flows"
+    },
+    "main_language": "en",
+    "start_date": "2021-01-01T00:00:00.000Z",
+    "end_date": "2023-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508109"
+  },
+  {
+    "cristin_project_id": "2508579",
+    "title": {
+      "en": "Green Growth in the Russian Arctic"
+    },
+    "main_language": "en",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2021-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508579"
+  },
+  {
+    "cristin_project_id": "2508720",
+    "title": {
+      "en": "Patient transfer and patient discharge - intervention to ensure patient security and satisfaction. A systematic review"
+    },
+    "main_language": "en",
+    "start_date": "2018-11-06T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508720"
+  },
+  {
+    "cristin_project_id": "2508972",
+    "title": {
+      "nb": "Norsk sikkerhetspolitikk i strategisk perspektiv",
+      "en": "Norwegian security policy in strategic perspective"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508972"
+  },
+  {
+    "cristin_project_id": "2509190",
+    "title": {
+      "nb": "Trygg ved livets slutt – SAFE-studien",
+      "en": "Securing high-quality Care For Cancer patients at End-of-life – The SAFE-study"
+    },
+    "main_language": "en",
+    "start_date": "2020-07-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2509190"
+  },
+  {
+    "cristin_project_id": "2509897",
+    "title": {
+      "en": "Effects of micro/nanoplastics and COntaminated Micro/nanoPlastics on the food safety of FISH (CoMPFish)"
+    },
+    "main_language": "en",
+    "start_date": "2021-04-01T00:00:00.000Z",
+    "end_date": "2024-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2509897"
+  }
+]
