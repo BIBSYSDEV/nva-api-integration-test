@@ -1,9 +1,9 @@
 [versions]
 rest-assured = "6.3.0"
 allure = "2.35.6"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 aspectj = "1.9.27"
-json-unit = "6.4.0"
+json-unit = "6.4.1"
 
 [libraries]
 rest-assured-bom = { module = "io.rest-assured:rest-assured-bom", version.ref = "rest-assured" }
