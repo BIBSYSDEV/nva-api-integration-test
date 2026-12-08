@@ -30,10 +30,12 @@ public class CristinApiTestBase extends IntegrationTestBase {
   public static final String KEYWORD = "keyword";
   public static final String UNIT = "unit";
   public static final String STATUS = "status";
+  public static final String CATEGORY = "category";
   public static final String PROJECT_CODE = "project_code";
   public static final String FUNDING_SOURCE = "funding_source";
   public static final String FUNDING = "funding";
   public static final String MULTIPLE = "multiple";
+  public static final String COORDINATING_FACET = "facet_coordinating";
   public static final String PAGE = "page";
   public static final String PER_PAGE = "per_page";
   public static final String SORT = "sort";

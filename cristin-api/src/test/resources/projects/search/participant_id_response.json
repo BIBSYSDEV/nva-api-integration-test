@@ -1,0 +1,209 @@
+[
+  {
+    "cristin_project_id": "2062411",
+    "title": {
+      "nb": "Håndtering av svangerskap som har passert termin - Prosjektplan for systematisk oversikt",
+      "en": "Management of post-term pregnancies - Protocol for\r\nSystematic review"
+    },
+    "main_language": "nb",
+    "start_date": "2020-02-24T00:00:00.000Z",
+    "end_date": "2020-08-24T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2062411"
+  },
+  {
+    "cristin_project_id": "2062990",
+    "title": {
+      "en": "Reviewer training for improving grant and journal peer review: A systematic review"
+    },
+    "main_language": "en",
+    "start_date": "2020-05-30T00:00:00.000Z",
+    "end_date": "2021-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2062990"
+  },
+  {
+    "cristin_project_id": "2471897",
+    "title": {
+      "en": "Relationship Between In-person Instruction and COVID-19 Incidence Among University Students: A Prospective Cohort Study",
+      "nb": "Sammenhengen mellom undervisning med fysisk tilstedeværelse og covid-19-insidens blant universitetsstudenter: En prospektiv kohortstudie"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-30T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2471897"
+  },
+  {
+    "cristin_project_id": "2472481",
+    "title": {
+      "nb": "SMS mot e-post for rekruttere studenter til å delta i en spørreskjemaundersøkelse om covid-19: et randomisert  forsøk",
+      "en": "SMS versus E-mail for recruiting students to participate in a COVID-19 related survey: A Randomised Trial"
+    },
+    "main_language": "en",
+    "start_date": "2020-09-04T00:00:00.000Z",
+    "end_date": "2020-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2472481"
+  },
+  {
+    "cristin_project_id": "2510078",
+    "title": {
+      "en": "Antigen rapid test screening to prevent SARS-CoV-2 transmission at mass gathering events.",
+      "nb": "Covid-19: Bruk av hurtigtester for å hindre smittespredning ved\r\nstørre arrangement."
+    },
+    "main_language": "en",
+    "start_date": "2021-05-05T00:00:00.000Z",
+    "end_date": "2021-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2510078"
+  },
+  {
+    "cristin_project_id": "2510697",
+    "title": {
+      "nb": "Evaluering av kampanje i sosiale medier for å økt testing for covid-19 blant innvandrere: klyngerandomisert forsøk.",
+      "en": "Evaluation of social media campaign to increase COVID-19 testing in migrant groups: A cluster randomised trial"
+    },
+    "main_language": "en",
+    "start_date": "2021-05-19T00:00:00.000Z",
+    "end_date": "2021-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2510697"
+  },
+  {
+    "cristin_project_id": "2512772",
+    "title": {
+      "nb": "COVID-19 i norske barnehager og skoler"
+    },
+    "main_language": "nb",
+    "start_date": "2021-02-15T12:00:00.000Z",
+    "end_date": "2024-07-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2512772"
+  },
+  {
+    "cristin_project_id": "2532110",
+    "title": {
+      "en": "The GLasses Against transmission of SARS-CoV-2 in the communitY (GLASSY) trial: A pragmatic randomized trial"
+    },
+    "main_language": "en",
+    "start_date": "2022-02-01T00:00:00.000Z",
+    "end_date": "2022-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2532110"
+  },
+  {
+    "cristin_project_id": "2535463",
+    "title": {
+      "nb": "Effekt av hjemmekontor som smitteverntiltak. Randomisert kontrollert studie.",
+      "en": "The effect of working at home versus at the office on risk of transmission of SARS-CoV-2 and other respiratory agents. A randomized controlled trial."
+    },
+    "main_language": "en",
+    "start_date": "2022-03-03T00:00:00.000Z",
+    "end_date": "2023-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2535463"
+  },
+  {
+    "cristin_project_id": "2536204",
+    "title": {
+      "nb": "Effekt på smittespredning av å jobbe hjemmefra versus på kontoret"
+    },
+    "main_language": "nb",
+    "start_date": "2022-02-01T12:00:00.000Z",
+    "end_date": "2025-01-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2536204"
+  },
+  {
+    "cristin_project_id": "2538108",
+    "title": {
+      "nb": "Bruk av briller for å begrense spredning av SARS-CoV-2, sekundære analyser"
+    },
+    "main_language": "nb",
+    "start_date": "2024-04-04T12:00:00.000Z",
+    "end_date": "2025-06-30T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2538108"
+  },
+  {
+    "cristin_project_id": "2545917",
+    "title": {
+      "nb": "Effekt av andre oppfriskningsdose covid-19-vaksine"
+    },
+    "main_language": "nb",
+    "start_date": "2022-08-01T12:00:00.000Z",
+    "end_date": "2023-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2545917"
+  },
+  {
+    "cristin_project_id": "2546605",
+    "title": {
+      "nb": "Luftrensere for smittevern i barer og restauranter: randomisert forsøk"
+    },
+    "main_language": "nb",
+    "start_date": "2022-04-01T12:00:00.000Z",
+    "end_date": "2023-08-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2546605"
+  },
+  {
+    "cristin_project_id": "2553379",
+    "title": {
+      "nb": "Effekten av munnbind på smittespredning"
+    },
+    "main_language": "nb",
+    "start_date": "2022-12-01T12:00:00.000Z",
+    "end_date": "2025-05-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2553379"
+  },
+  {
+    "cristin_project_id": "2558425",
+    "title": {
+      "nb": "Effekten av FFP3 respirator sammenlignet med munnbind på smittespredning blant helsearbeidere på sykehjem"
+    },
+    "main_language": "nb",
+    "start_date": "2023-02-01T12:00:00.000Z",
+    "end_date": "2024-10-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2558425"
+  },
+  {
+    "cristin_project_id": "2712547",
+    "title": {
+      "nb": "Luftrensere som smitteverntiltak i klasserom: En klynge-randomisert studie"
+    },
+    "main_language": "nb",
+    "start_date": "2024-09-01T12:00:00.000Z",
+    "end_date": "2027-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2712547"
+  },
+  {
+    "cristin_project_id": "2712558",
+    "title": {
+      "nb": "Evaluering av besøksrestriksjoner i sykehjem under covid-pandemien"
+    },
+    "main_language": "nb",
+    "start_date": "2024-04-01T12:00:00.000Z",
+    "end_date": "2026-07-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2712558"
+  },
+  {
+    "cristin_project_id": "2728027",
+    "title": {
+      "nb": "En registerstudie på sammenhengen mellom nivå på egenbetaling og vaksinedekning"
+    },
+    "main_language": "nb",
+    "start_date": "2024-07-01T00:00:00.000Z",
+    "end_date": "2028-07-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2728027"
+  },
+  {
+    "cristin_project_id": "575888",
+    "title": {
+      "en": "Norwegian satellite of Cochrane Effective Practice and Organisation of Care (EPOC)"
+    },
+    "main_language": "en",
+    "start_date": "2010-01-26T00:00:00.000Z",
+    "end_date": "2090-01-20T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/575888"
+  },
+  {
+    "cristin_project_id": "672624",
+    "title": {
+      "en": "Health Technology Assessment of medicines, including rituximab, used for primary progressive multiple sclerosis (PPMS)",
+      "nb": "Sykdomsbegrensende legemidler for behandling av primær-progressiv MS (PPMS), inkludert rituximab. En metodevurdering."
+    },
+    "main_language": "en",
+    "start_date": "2019-03-26T00:00:00.000Z",
+    "end_date": "2019-09-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/672624"
+  }
+]
