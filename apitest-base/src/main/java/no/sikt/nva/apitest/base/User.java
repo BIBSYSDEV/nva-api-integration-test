@@ -43,7 +43,12 @@ public record User(String name, String userId, String cristinId, Collection<Stri
   }
 
   public String cristinUri() {
-    return "%s/cristin/person/%s".formatted(RestAssured.baseURI, cristinId.split("@")[0]);
+    return "%s/cristin/person/%s".formatted(RestAssured.baseURI, cristinIdentifier());
+  }
+
+  /** The person's Cristin identifier, without the organization suffix in {@code cristinId}. */
+  public String cristinIdentifier() {
+    return cristinId.split("@")[0];
   }
 
   public static final class Builder {

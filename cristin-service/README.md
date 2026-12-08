@@ -22,3 +22,18 @@ the approval tests use, which is seeded by
 The request body carries a synthetic national identity number. The number is redacted from
 the Allure report, and request logging on failure is turned off for these requests, so it never
 reaches test output.
+
+## Person employments as a third party
+
+`GetPersonEmploymentsAsThirdPartyApiTest` tests `GET /cristin/person/{identifier}/employment` in
+nva-cristin-service as a third party. API Gateway accepts a client credentials token only with the
+`third-party/employment-upsert` scope, and the handler then returns only the employments at the
+client's own institution.
+
+The tests use `ApiTestEmploymentUpsertClientSikt` (client name `api-test-employment-upsert-sikt`),
+seeded by [NVA-end-to-end-testing](https://github.com/BIBSYSDEV/NVA-end-to-end-testing) at Sikt
+(`20754.0.0.0`) with the `third-party/employment-upsert` scope. They check that:
+
+- a request without a token, or with a token lacking the scope, is rejected,
+- a person employed at Sikt and elsewhere is returned with only the Sikt employments,
+- a person not employed at Sikt is returned with no employments.
