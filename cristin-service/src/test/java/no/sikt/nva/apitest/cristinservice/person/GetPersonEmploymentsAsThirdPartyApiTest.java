@@ -1,9 +1,9 @@
 package no.sikt.nva.apitest.cristinservice.person;
 
+import static io.restassured.http.Method.GET;
 import static java.net.HttpURLConnection.HTTP_OK;
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
-import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -45,8 +45,8 @@ class GetPersonEmploymentsAsThirdPartyApiTest extends IntegrationTestBase {
   @DisplayName("Get employments without token returns Unauthorized")
   @Description
   void shouldReturnUnauthorizedWithoutToken() {
-    getEmployments(givenUnauthenticatedJsonRequest(), PERSON_EMPLOYED_AT_SIKT_AND_ELSEWHERE)
-        .statusCode(HTTP_UNAUTHORIZED);
+    requestShouldReturnUnauthorized(
+        GET, PERSON_EMPLOYMENTS_PATH, PERSON_EMPLOYED_AT_SIKT_AND_ELSEWHERE);
   }
 
   /** A valid client credentials token without the employment-upsert scope is rejected. */
