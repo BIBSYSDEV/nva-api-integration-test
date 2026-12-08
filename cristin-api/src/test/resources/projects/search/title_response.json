@@ -607,7 +607,7 @@
     "url": "https://api.cristin-test.uio.no/v2/projects/2497282"
   },
   {
-    "cristin_project_id": "2497812",
+    "cristin_project_id": "2497812",  
     "title": {
       "en": "ARICA - A multi-directional analysis of refugee/IDP camp areas based on HR/VHR satellite data"
     },
