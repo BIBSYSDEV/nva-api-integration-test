@@ -1,0 +1,103 @@
+[
+  {
+    "cristin_project_id": "582782",
+    "title": {
+      "nb": "Å fremme lærende praksiskulturer, et samarbeid mellom høyskolen og Kommunehelsetjenesten.",
+      "en": "To promote a culture og learning in a ward, a cooperation between the university collage and municipal health services."
+    },
+    "main_language": "nb",
+    "start_date": "2016-03-05T00:00:00.000Z",
+    "end_date": "2020-03-05T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/582782"
+  },
+  {
+    "cristin_project_id": "2720262",
+    "title": {
+      "en": "Zero Emission Energy Systems for the Arctic"
+    },
+    "main_language": "en",
+    "start_date": "2023-01-01T00:00:00.000Z",
+    "end_date": "2026-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2720262"
+  },
+  {
+    "cristin_project_id": "2706961",
+    "title": {
+      "en": "Youth Entrepreneurs of theBarents Region and Growth in the Arctic from the perspectives of Economics and Law"
+    },
+    "main_language": "en",
+    "start_date": "2018-04-16T00:00:00.000Z",
+    "end_date": "2018-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2706961"
+  },
+  {
+    "cristin_project_id": "2741784",
+    "title": {
+      "en": "Worm Forest EcoSysTems in Arctic hydrothermal vents and cold seeps"
+    },
+    "main_language": "en",
+    "start_date": "2025-01-01T00:00:00.000Z",
+    "end_date": "2028-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2741784"
+  },
+  {
+    "cristin_project_id": "558756",
+    "title": {
+      "en": "WOMENsPEACE: Gender Equality, Peace and Security in Nepal and Myanmar"
+    },
+    "main_language": "en",
+    "start_date": "2016-02-29T00:00:00.000Z",
+    "end_date": "2018-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/558756"
+  },
+  {
+    "cristin_project_id": "515383",
+    "title": {
+      "en": "WIRUS (Workplace-based Interventions preventing Risky alcohol Use and Sick leave)"
+    },
+    "main_language": "en",
+    "start_date": "2013-10-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/515383"
+  },
+  {
+    "cristin_project_id": "2561737",
+    "title": {
+      "en": "Winter is coming: implications of winter climate change and human-induced disturbances for the Arctic marine zooplankton"
+    },
+    "main_language": "en",
+    "start_date": "2023-01-01T00:00:00.000Z",
+    "end_date": "2023-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2561737"
+  },
+  {
+    "cristin_project_id": "402738",
+    "title": {
+      "en": "What Buildings do: The Effect of the Physical Environment on Quality of Life of Asylum Seekers"
+    },
+    "main_language": "en",
+    "start_date": "2012-07-01T00:00:00.000Z",
+    "end_date": "2015-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/402738"
+  },
+  {
+    "cristin_project_id": "2574883",
+    "title": {
+      "en": "Wellbeing Economy for the Common  Good"
+    },
+    "main_language": "en",
+    "start_date": "2023-03-18T00:00:00.000Z",
+    "end_date": "2030-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2574883"
+  },
+  {
+    "cristin_project_id": "2521693",
+    "title": {
+      "en": "WARIFA: Watching the risk factors: Artificial intelligence and the personalized prevention and management of chronic conditions"
+    },
+    "main_language": "en",
+    "start_date": "2021-01-01T00:00:00.000Z",
+    "end_date": "2025-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2521693"
+  }
+]

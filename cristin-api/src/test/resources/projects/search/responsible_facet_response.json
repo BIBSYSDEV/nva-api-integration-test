@@ -1,0 +1,92 @@
+[
+  {
+    "cristin_project_id": "2057815",
+    "title": {
+      "nb": "Effekten av Jarlsbergost sammenliknet med ost uten vitamin K2 (Camembert) på økning av Osteocalcin nivået til friske kvinner"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-15T12:00:00.000Z",
+    "end_date": "2020-09-18T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057815"
+  },
+  {
+    "cristin_project_id": "2057816",
+    "title": {
+      "nb": "Estimering av daglig vedlikeholdsdose av Jarlsbergost relatert til Osteocalcin nivået hos friske kvinner."
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-16T12:00:00.000Z",
+    "end_date": "2020-06-05T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057816"
+  },
+  {
+    "cristin_project_id": "2492957",
+    "title": {
+      "nb": "LipidInflammaGenes"
+    },
+    "main_language": "nb",
+    "start_date": "2020-08-01T12:00:00.000Z",
+    "end_date": "2025-06-30T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2492957"
+  },
+  {
+    "cristin_project_id": "2512678",
+    "title": {
+      "nb": "Undersøkelse av mikrobiell dynamikk og funksjon ved lungeinfeksjoner hos pasienter med Cystisk Fibrose med målsetning om å avdekke nye terapeutiske strategier"
+    },
+    "main_language": "nb",
+    "start_date": "2021-09-01T12:00:00.000Z",
+    "end_date": "2027-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2512678"
+  },
+  {
+    "cristin_project_id": "2521302",
+    "title": {
+      "nb": "Betydningen av familiære faktorer for utvikling av IBD - en familiestudie"
+    },
+    "main_language": "nb",
+    "start_date": "2021-02-01T12:00:00.000Z",
+    "end_date": "2026-02-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2521302"
+  },
+  {
+    "cristin_project_id": "2533561",
+    "title": {
+      "nb": "Diagnostikk og forekomst av tarmparasitter i Norge med subtyping av sirkulerende Giardia og Cryptosporidium varianter"
+    },
+    "main_language": "nb",
+    "start_date": "2022-02-01T12:00:00.000Z",
+    "end_date": "2026-02-28T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2533561"
+  },
+  {
+    "cristin_project_id": "2542401",
+    "title": {
+      "nb": "Kosthold og psykoterapi som behandling av depresjon hos studenter"
+    },
+    "main_language": "nb",
+    "start_date": "2022-09-01T12:00:00.000Z",
+    "end_date": "2026-08-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2542401"
+  },
+  {
+    "cristin_project_id": "2551192",
+    "title": {
+      "nb": "Kartlegging av forurensing og helseeffekter i Sørlige Afrika: Arusha i Tanzania som model"
+    },
+    "main_language": "nb",
+    "start_date": "2012-10-01T00:00:00.000Z",
+    "end_date": "2016-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2551192"
+  },
+  {
+    "cristin_project_id": "2553779",
+    "title": {
+      "nb": "Bestemme optimal daglig dose av Jarlsberg ost hos friske frivillige eldre post menopausale kvinner og menn over 65 år for å øke osteocalsin nivået"
+    },
+    "main_language": "nb",
+    "start_date": "2023-03-20T12:00:00.000Z",
+    "end_date": "2023-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2553779"
+  }
+]

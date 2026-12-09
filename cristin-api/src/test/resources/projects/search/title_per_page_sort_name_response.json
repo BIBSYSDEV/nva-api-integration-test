@@ -1,0 +1,103 @@
+[
+  {
+    "cristin_project_id": "2696993",
+    "title": {
+      "en": "2PS - Prevent & Protect Through Support"
+    },
+    "main_language": "en",
+    "start_date": "2022-10-01T00:00:00.000Z",
+    "end_date": "2025-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2696993"
+  },
+  {
+    "cristin_project_id": "432188",
+    "title": {
+      "no": "130326 Eu Dapne/EU",
+      "en": "SHER Project\r\n(Safe, healthy and\r\nequal relationships)\r\n2011-2013"
+    },
+    "main_language": "no",
+    "start_date": "2012-06-22T00:00:00.000Z",
+    "end_date": "2013-01-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/432188"
+  },
+  {
+    "cristin_project_id": "2534007",
+    "title": {
+      "en": "ABRUPT Arctic Climate Change"
+    },
+    "main_language": "en",
+    "start_date": "2021-10-01T00:00:00.000Z",
+    "end_date": "2025-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2534007"
+  },
+  {
+    "cristin_project_id": "568035",
+    "title": {
+      "en": "Acceptability and Effectiveness of Umbilical Cord Cleansing with 4% Chlorhexidine for the Prevention of Newborn Infections in Uganda"
+    },
+    "main_language": "en",
+    "start_date": "2017-12-11T00:00:00.000Z",
+    "end_date": "2018-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/568035"
+  },
+  {
+    "cristin_project_id": "2557803",
+    "title": {
+      "en": "Adapting to climate change responses at the community level: resilience and crisis management in the Arctic"
+    },
+    "main_language": "en",
+    "start_date": "2022-02-14T00:00:00.000Z",
+    "end_date": "2026-04-13T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2557803"
+  },
+  {
+    "cristin_project_id": "2726318",
+    "title": {
+      "en": "Addressing frailty to promote independence in Norwegian older adults. The Norwegian multidomain intervention to prevent disability (NoMID): A pilot study."
+    },
+    "main_language": "en",
+    "start_date": "2024-10-10T00:00:00.000Z",
+    "end_date": "2028-10-08T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2726318"
+  },
+  {
+    "cristin_project_id": "2541125",
+    "title": {
+      "en": "A double-blind, randomized, placebo-controlled multicenter study to investigate efficacy and safety of elinzanetant for the treatment of vasomotor symptoms over 26 weeks in postmenopausal women (OASIS-2)"
+    },
+    "main_language": "en",
+    "start_date": "2022-06-15T00:00:00.000Z",
+    "end_date": "2023-10-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2541125"
+  },
+  {
+    "cristin_project_id": "2503476",
+    "title": {
+      "en": "Advanced Secure Cloud Encrypted Platform for Internationally Orchestrated Solutions in Healthcare (ASCLEPIOS)"
+    },
+    "main_language": "en",
+    "start_date": "2018-12-01T00:00:00.000Z",
+    "end_date": "2021-11-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2503476"
+  },
+  {
+    "cristin_project_id": "2528466",
+    "title": {
+      "en": "Advancing Knowledge on Methane in the Arctic (AKMA): Norway-USA Collaboration"
+    },
+    "main_language": "en",
+    "start_date": "2019-07-01T00:00:00.000Z",
+    "end_date": "2023-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2528466"
+  },
+  {
+    "cristin_project_id": "2554275",
+    "title": {
+      "en": "AFNOR (Atrial Fibrillation in Norway) - Stroke Risk and Prevention"
+    },
+    "main_language": "en",
+    "start_date": "2020-03-01T00:00:00.000Z",
+    "end_date": "2024-03-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2554275"
+  }
+]

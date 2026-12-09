@@ -1,0 +1,108 @@
+[
+  {
+    "cristin_project_id": "2051343",
+    "title": {
+      "nb": "Politibaserte tiltak for forebygging av seksuallovbrudd og radikalisering blant unge: Prosjektplan",
+      "en": "Police based interventions to prevent sexual offending and radicalisation."
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2020-02-29T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2051343"
+  },
+  {
+    "cristin_project_id": "2052823",
+    "title": {
+      "en": "Understanding the in(ter)dependence of religiously affiliated development organisations funded by state agencies. A study of the relationship between NMS and Norad between 1960 and 1990."
+    },
+    "main_language": "en",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2052823"
+  },
+  {
+    "cristin_project_id": "2057332",
+    "title": {
+      "nb": "Security Force Assistance (SFA)",
+      "en": "Security Force Assistance (SFA)"
+    },
+    "main_language": "nb",
+    "start_date": "2018-04-03T00:00:00.000Z",
+    "end_date": "2021-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057332"
+  },
+  {
+    "cristin_project_id": "2057573",
+    "title": {
+      "nn": "Newport Arctic Scholar Initiative ",
+      "en": "Newport Arctic Scholar Initiative "
+    },
+    "main_language": "nn",
+    "start_date": "2019-08-08T00:00:00.000Z",
+    "end_date": "2023-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057573"
+  },
+  {
+    "cristin_project_id": "2058511",
+    "title": {
+      "nb": "A strong state in the Russian Arctic? Tasking oil and gas companies ",
+      "en": "A strong state in the Russian Arctic? Tasking oil and gas companies"
+    },
+    "main_language": "nb",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058511"
+  },
+  {
+    "cristin_project_id": "2058640",
+    "title": {
+      "en": "Human Security and military force – digitale verktøy"
+    },
+    "main_language": "en",
+    "start_date": "2019-04-16T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058640"
+  },
+  {
+    "cristin_project_id": "2058679",
+    "title": {
+      "nb": "Security in Northern Europe",
+      "en": "Security in Northern Europe"
+    },
+    "main_language": "nb",
+    "start_date": "2019-01-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058679"
+  },
+  {
+    "cristin_project_id": "2060435",
+    "title": {
+      "en": "PRISMAS: Delivering policy-relevant knowledge about past and projected change, risk and safety of maritime activities around Svalbard"
+    },
+    "main_language": "en",
+    "start_date": "2020-04-30T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2060435"
+  },
+  {
+    "cristin_project_id": "2060960",
+    "title": {
+      "nb": "MINI-Nor-studien - Immunitet mot vaksineforebyggbare sykdommer hos gravide kvinner og deres barn",
+      "en": "Maternal and infant immunity against vaccine preventable diseases in Norway, The MINI-Nor-study"
+    },
+    "main_language": "nb",
+    "start_date": "2019-08-01T00:00:00.000Z",
+    "end_date": "2034-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2060960"
+  },
+  {
+    "cristin_project_id": "2061318",
+    "title": {
+      "en": "Arctic Ocean Technology and Law of the Sea Research"
+    },
+    "main_language": "en",
+    "start_date": "2016-01-01T00:00:00.000Z",
+    "end_date": "2019-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2061318"
+  }
+]

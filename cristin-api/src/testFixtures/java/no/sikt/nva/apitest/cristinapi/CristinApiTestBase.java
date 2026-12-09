@@ -1,15 +1,14 @@
 package no.sikt.nva.apitest.cristinapi;
 
 import static java.net.HttpURLConnection.HTTP_OK;
-import java.nio.file.Path;
-
-import org.junit.jupiter.api.BeforeAll;
-
-import io.restassured.RestAssured;
-import no.sikt.nva.apitest.base.IntegrationTestBase;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinJsonRequest;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.PERSON_AFFILIATIONS_PATH;
 import static nva.commons.core.ioutils.IoUtils.stringFromResources;
+
+import io.restassured.RestAssured;
+import java.nio.file.Path;
+import no.sikt.nva.apitest.base.IntegrationTestBase;
+import org.junit.jupiter.api.BeforeAll;
 
 public class CristinApiTestBase extends IntegrationTestBase {
 
@@ -25,6 +24,8 @@ public class CristinApiTestBase extends IntegrationTestBase {
   public static final String BIOBANK = "biobank";
   public static final String PROJECT_MANAGER = "project_manager";
   public static final String PARTICIPANT = "participant";
+  public static final String PARTICIPATING_ORG_FACET = "facet_participating";
+  public static final String RESPONSIBLE_UNIT_FACET = "facet_responsible";
   public static final String CREATOR = "creator";
   public static final String MODIFIED_SINCE = "modified_since";
   public static final String KEYWORD = "keyword";
