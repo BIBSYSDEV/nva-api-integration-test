@@ -37,3 +37,17 @@ seeded by [NVA-end-to-end-testing](https://github.com/BIBSYSDEV/NVA-end-to-end-t
 - a request without a token, or with a token lacking the scope, is rejected,
 - a person employed at Sikt and elsewhere is returned with only the Sikt employments,
 - a person not employed at Sikt is returned with no employments.
+
+## Creating employments as a third party
+
+`PostPersonEmploymentAsThirdPartyApiTest` tests `POST /cristin/person/{identifier}/employment` as a
+third party, with the same clients as the GET tests. It checks that:
+
+- a request without a token, or with a token lacking the scope, is rejected,
+- the Sikt client can create an employment at Sikt,
+- the Sikt client can not create an employment at another institution (`403 Forbidden`).
+
+The employment is created on person 43419 at the Sikt unit `20754.2.0.0`. Cristin rejects a
+duplicate employment, so the test first removes any employment at that unit left by an earlier run,
+through Cristin's own API. It matches on the unit, not the institution, so the person's other Sikt
+employments, which the GET tests rely on, are left alone.
