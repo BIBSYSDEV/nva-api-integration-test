@@ -9,7 +9,6 @@ import static java.util.Objects.nonNull;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedCristinJsonRequest;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
 import static no.sikt.nva.apitest.cristinservice.CristinServicePaths.PERSON_EMPLOYMENTS_PATH;
-import static org.assertj.core.api.Assertions.assertThat;
 
 import io.qameta.allure.Description;
 import io.restassured.RestAssured;
@@ -17,11 +16,15 @@ import io.restassured.response.ValidatableResponse;
 import io.restassured.specification.RequestSpecification;
 import java.util.Map;
 import no.sikt.nva.apitest.base.IntegrationTestBase;
+import org.assertj.core.api.SoftAssertions;
+import org.assertj.core.api.junit.jupiter.SoftAssertionsExtension;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 @DisplayName("POST " + PERSON_EMPLOYMENTS_PATH)
+@ExtendWith(SoftAssertionsExtension.class)
 class PostPersonEmploymentAsThirdPartyApiTest extends IntegrationTestBase {
 
   /** Cristin's own API, used only to remove the employment the test creates. */
@@ -96,7 +99,7 @@ class PostPersonEmploymentAsThirdPartyApiTest extends IntegrationTestBase {
   @Test
   @DisplayName("Third party creates an employment at its own institution")
   @Description
-  void shouldCreateEmploymentAtOwnInstitutionForThirdParty() {
+  void shouldCreateEmploymentAtOwnInstitutionForThirdParty(SoftAssertions softly) {
     var created =
         createEmployment(
                 givenAuthenticatedJsonRequestAsClient(EMPLOYMENT_CLIENT_SECRET),
@@ -105,13 +108,15 @@ class PostPersonEmploymentAsThirdPartyApiTest extends IntegrationTestBase {
             .extract()
             .jsonPath();
 
-    assertThat(created.getString("id")).isNotBlank();
-    assertThat(created.getString("type")).isEqualTo(POSITION_HEAD_ENGINEER);
-    assertThat(created.getString("organization"))
+    softly.assertThat(created.getString("id")).isNotBlank();
+    softly.assertThat(created.getString("type")).isEqualTo(POSITION_HEAD_ENGINEER);
+    softly
+        .assertThat(created.getString("organization"))
         .isEqualTo(RestAssured.baseURI + "/cristin/organization/" + SIKT_UNIT);
-    assertThat(created.getString("startDate")).isEqualTo(START_DATE);
-    assertThat(created.getString("endDate")).isEqualTo(END_DATE);
-    assertThat(created.getDouble("fullTimeEquivalentPercentage"))
+    softly.assertThat(created.getString("startDate")).isEqualTo(START_DATE);
+    softly.assertThat(created.getString("endDate")).isEqualTo(END_DATE);
+    softly
+        .assertThat(created.getDouble("fullTimeEquivalentPercentage"))
         .isEqualTo(FULL_TIME_EQUIVALENT_PERCENTAGE);
   }
 
