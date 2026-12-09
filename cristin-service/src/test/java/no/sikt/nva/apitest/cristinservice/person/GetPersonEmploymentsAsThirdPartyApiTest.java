@@ -5,6 +5,7 @@ import static java.net.HttpURLConnection.HTTP_OK;
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
+import static no.sikt.nva.apitest.cristinservice.CristinServicePaths.PERSON_EMPLOYMENTS_PATH;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import io.qameta.allure.Description;
@@ -14,10 +15,8 @@ import no.sikt.nva.apitest.base.IntegrationTestBase;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("GET " + GetPersonEmploymentsAsThirdPartyApiTest.PERSON_EMPLOYMENTS_PATH)
+@DisplayName("GET " + PERSON_EMPLOYMENTS_PATH)
 class GetPersonEmploymentsAsThirdPartyApiTest extends IntegrationTestBase {
-
-  static final String PERSON_EMPLOYMENTS_PATH = "/cristin/person/{identifier}/employment";
 
   /** Seeded by NVA-end-to-end-testing at Sikt (20754.0.0.0) with the employment-upsert scope. */
   private static final String EMPLOYMENT_CLIENT_SECRET = "ApiTestEmploymentUpsertClientSikt";

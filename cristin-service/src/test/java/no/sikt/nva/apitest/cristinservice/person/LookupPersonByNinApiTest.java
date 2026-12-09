@@ -3,6 +3,7 @@ package no.sikt.nva.apitest.cristinservice.person;
 import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
+import static no.sikt.nva.apitest.cristinservice.CristinServicePaths.PERSON_LOOKUP_PATH;
 
 import io.qameta.allure.Description;
 import io.restassured.RestAssured;
@@ -14,10 +15,8 @@ import no.sikt.nva.apitest.base.IntegrationTestBase;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("POST " + LookupPersonByNinApiTest.PERSON_LOOKUP_PATH)
+@DisplayName("POST " + PERSON_LOOKUP_PATH)
 class LookupPersonByNinApiTest extends IntegrationTestBase {
-
-  static final String PERSON_LOOKUP_PATH = "/cristin/person/identityNumber";
 
   /** Seeded by NVA-end-to-end-testing with the approval-upsert scope only. */
   private static final String APPROVAL_CLIENT_SECRET = "ApiTestApprovalClientUib";
