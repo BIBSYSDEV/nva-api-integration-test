@@ -53,7 +53,8 @@ class FetchCandidateTest extends ScientificIndexTestBase {
   void shouldCreateCandidateWhenAcademicArticleIsPublished(SoftAssertions softly) {
     var response =
         CANDIDATE_FACTORY
-            .fetchCandidateByPublicationId(UIB_NVI_CURATOR, candidate.publicationId())
+            .fetchCandidateByPublicationIdentifier(
+                UIB_NVI_CURATOR, candidate.publicationIdentifier())
             .then()
             .statusCode(HTTP_OK)
             .extract()
