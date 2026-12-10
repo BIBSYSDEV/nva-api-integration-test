@@ -60,18 +60,24 @@ class PatchPersonEmploymentAsThirdPartyApiTest extends IntegrationTestBase {
   private static final String UIB_UNIT = "184.0.0.0";
 
   /**
-   * An institution where the person has employments that no other test changes. Used to check
-   * that a third party can not update an employment at another institution.
+   * An institution where the person has employments that no other test changes. Used to check that
+   * a third party can not update an employment at another institution.
    */
   private static final String OTHER_INSTITUTION = "194";
 
   /** Not an employment of the person. */
   private static final String UNKNOWN_EMPLOYMENT_IDENTIFIER = "999999999";
 
-  private static final String POSITION_CODE_HEAD_ENGINEER = "1087";
+  private static final String POSITION_CODE_ASSOCIATE_PROFESSOR = "1011";
+
+  /** vCristin can only read dates with milliseconds, which NVA adds when it calls Cristin. */
   private static final String START_DATE = "2024-01-01T00:00:00Z";
-  private static final String END_DATE = "2025-12-31T00:00:00Z";
+
+  private static final String CRISTIN_START_DATE = "2024-01-01T00:00:00.000Z";
+
+  private static final String CRISTIN_END_DATE = "2025-12-31T00:00:00.000Z";
   private static final String UPDATED_END_DATE = "2026-06-30T00:00:00Z";
+
   private static final int FULL_TIME_EQUIVALENT_PERCENTAGE = 80;
 
   private static final String START_DATE_FIELD = "startDate";
@@ -83,8 +89,8 @@ class PatchPersonEmploymentAsThirdPartyApiTest extends IntegrationTestBase {
   private static String employmentAtOtherInstitution;
 
   /**
-   * Replaces the employments left by an earlier run with new ones, so each run starts from the
-   * same data. It matches on the unit rather than the institution, so the person's other Sikt
+   * Replaces the employments left by an earlier run with new ones, so each run starts from the same
+   * data. It matches on the unit rather than the institution, so the person's other Sikt
    * employments, which the GET tests rely on, are left alone.
    */
   @BeforeAll
@@ -238,9 +244,9 @@ class PatchPersonEmploymentAsThirdPartyApiTest extends IntegrationTestBase {
         .body(
             Map.of(
                 "affiliation", Map.of("unit", Map.of("cristin_unit_id", unit)),
-                "position", Map.of("code", POSITION_CODE_HEAD_ENGINEER),
-                "start_date", START_DATE,
-                "end_date", END_DATE,
+                "position", Map.of("code", POSITION_CODE_ASSOCIATE_PROFESSOR),
+                "start_date", CRISTIN_START_DATE,
+                "end_date", CRISTIN_END_DATE,
                 "fte_percentage", FULL_TIME_EQUIVALENT_PERCENTAGE))
         .when()
         .post(CRISTIN_PERSON_AFFILIATIONS_PATH, PERSON_IDENTIFIER)
@@ -267,8 +273,7 @@ class PatchPersonEmploymentAsThirdPartyApiTest extends IntegrationTestBase {
   private static String findAffiliationIdAtInstitution(String institution) {
     return fetchAffiliations()
         .param("institution", institution)
-        .getString(
-            "find { it.affiliation.institution.cristin_institution_id == institution }.id");
+        .getString("find { it.affiliation.institution.cristin_institution_id == institution }.id");
   }
 
   private static JsonPath fetchAffiliations() {
