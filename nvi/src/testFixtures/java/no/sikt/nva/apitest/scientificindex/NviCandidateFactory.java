@@ -9,7 +9,6 @@ import static no.sikt.nva.apitest.base.UserFixtures.UIB_PUBLISHING_CURATOR;
 import static no.sikt.nva.apitest.scientificindex.ScientificIndexPaths.CANDIDATES_PATH;
 import static no.sikt.nva.apitest.scientificindex.ScientificIndexPaths.CANDIDATE_BY_PUBLICATION_PATH;
 import static no.sikt.nva.apitest.scientificindex.ScientificIndexPaths.CANDIDATE_NOTES_PATH;
-import static no.sikt.nva.apitest.scientificindex.ScientificIndexPaths.encode;
 
 import io.restassured.response.Response;
 import java.net.HttpURLConnection;
@@ -53,15 +52,6 @@ public class NviCandidateFactory {
   public Response fetchCandidateByPublicationIdentifier(User user, String publicationIdentifier) {
     return givenAuthenticatedJsonRequestAsUser(user)
         .get(CANDIDATE_BY_PUBLICATION_PATH, publicationIdentifier)
-        .then()
-        .extract()
-        .response();
-  }
-
-  public Response fetchCandidateByPublicationId(User user, String publicationId) {
-    return givenAuthenticatedJsonRequestAsUser(user)
-        .urlEncodingEnabled(false)
-        .get(CANDIDATE_BY_PUBLICATION_PATH, encode(publicationId))
         .then()
         .extract()
         .response();
