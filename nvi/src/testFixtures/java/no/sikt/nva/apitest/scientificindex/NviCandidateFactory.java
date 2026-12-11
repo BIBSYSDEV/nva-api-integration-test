@@ -3,6 +3,7 @@ package no.sikt.nva.apitest.scientificindex;
 import static java.util.Objects.nonNull;
 import static no.sikt.nva.apitest.base.Polling.pollUntil;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsUser;
+import static no.sikt.nva.apitest.base.SettledCondition.settledWhen;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_NVI_CURATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_PUBLISHING_CURATOR;
@@ -15,6 +16,7 @@ import java.net.HttpURLConnection;
 import java.time.Duration;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.Callable;
 import java.util.function.Predicate;
@@ -111,6 +113,28 @@ public class NviCandidateFactory {
   }
 
   /**
+   * Polls until every approval on the candidate has the expected status, since the candidate is
+   * re-evaluated asynchronously after the publication is updated.
+   *
+   * @return the settled candidate response
+   */
+  public Response awaitAllApprovalsWithStatus(NviCandidate candidate, String expectedStatus) {
+    return pollUntil(
+        CANDIDATE_EVALUATION_TIMEOUT,
+        fetchCandidateRequest(candidate.publicationIdentifier()),
+        settledWhen(
+            "approval statuses", Set.of(expectedStatus), NviCandidateFactory::approvalStatusesOf));
+  }
+
+  /** Polls until the publication is no longer served as a candidate. */
+  public void awaitNotCandidate(NviCandidate candidate) {
+    pollUntil(
+        CANDIDATE_EVALUATION_TIMEOUT,
+        fetchCandidateRequest(candidate.publicationIdentifier()),
+        settledWhen("status code", HttpURLConnection.HTTP_NOT_FOUND, Response::statusCode));
+  }
+
+  /**
    * Returns a GPath expression selecting the search hit for the given publication id, independent
    * of result ordering.
    */
@@ -165,6 +189,12 @@ public class NviCandidateFactory {
               && points.doubleValue() > 0;
     }
     return fullyEvaluated;
+  }
+
+  private static Object approvalStatusesOf(Response response) {
+    return response.statusCode() == HttpURLConnection.HTTP_OK
+        ? Set.copyOf(response.jsonPath().getList("approvals.status", String.class))
+        : "HTTP " + response.statusCode();
   }
 
   private static boolean isNotConflict(Response response) {
