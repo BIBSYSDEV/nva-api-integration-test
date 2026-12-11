@@ -51,3 +51,23 @@ The employment is created on person 43419 at the Sikt unit `20754.2.0.0`. Cristi
 duplicate employment, so the test first removes any employment at that unit left by an earlier run,
 through Cristin's own API. It matches on the unit, not the institution, so the person's other Sikt
 employments, which the GET tests rely on, are left alone.
+
+## Updating employments as a third party
+
+`PatchPersonEmploymentAsThirdPartyApiTest` tests
+`PATCH /cristin/person/{identifier}/employment/{employmentIdentifier}` as a third party, with the
+same clients as the GET tests. It checks that:
+
+- a request without a token, or with a token lacking the scope, is rejected,
+- the Sikt client can update an employment at Sikt, and fields left out of the request are kept,
+- the Sikt client can remove the end date of an employment by sending `null`,
+- `null` for any other field is rejected (`400 Bad Request`),
+- the Sikt client can not move an employment to another institution (`403 Forbidden`),
+- the Sikt client can not update an employment at another institution (`403 Forbidden`),
+- an employment the person does not have is not found (`404 Not Found`).
+
+The tests change two employments on person 43419, one at the Sikt unit `20754.3.0.0` and one at
+`20754.4.0.0`, so the tests that change data do not affect each other when they run in parallel.
+Before the tests, any employment at those units left by an earlier run is removed and created again
+through Cristin's own API, so each run starts from the same data. The employment at another
+institution is one of the person's existing employments at institution 194, which no test changes.
