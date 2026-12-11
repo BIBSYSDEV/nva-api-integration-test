@@ -1,8 +1,5 @@
 package no.sikt.nva.apitest.scientificindex;
 
-import java.net.URLEncoder;
-import java.nio.charset.StandardCharsets;
-
 public final class ScientificIndexPaths {
 
   public static final String BASE_PATH = "/scientific-index";
@@ -32,8 +29,4 @@ public final class ScientificIndexPaths {
       BASE_PATH + "/institution-report/{period}";
 
   private ScientificIndexPaths() {}
-
-  public static String encode(String publicationId) {
-    return URLEncoder.encode(publicationId, StandardCharsets.UTF_8);
-  }
 }
