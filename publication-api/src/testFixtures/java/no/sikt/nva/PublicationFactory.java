@@ -92,6 +92,27 @@ public class PublicationFactory {
         .response();
   }
 
+  /** Fetches the publication as a payload that can be changed and sent back as an update. */
+  public Map<String, Object> fetchPublication(User user, String identifier) {
+    Map<String, Object> publication =
+        givenAuthenticatedJsonRequestAsUser(user)
+            .get(publicationPath(identifier))
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .jsonPath()
+            .getMap("");
+    publication.remove(CONTEXT_FIELD);
+    return publication;
+  }
+
+  /** Changes the publication type and keeps everything else, including the channel. */
+  public void updatePublicationType(User user, String identifier, Category category) {
+    var publication = fetchPublication(user, identifier);
+    publicationInstanceOf(publication).put(TYPE, category.getValue());
+    updatePublication(user, publication);
+  }
+
   /**
    * Creates a published publication of the given category with default UIB users, handling
    * category-specific requirements: chapters get a containing anthology and degrees are created and
@@ -397,6 +418,12 @@ public class PublicationFactory {
     return response.getStatusCode() == HTTP_OK
         ? response.jsonPath().getString(STATUS_FIELD)
         : "HTTP " + response.getStatusCode();
+  }
+
+  private static Map<String, Object> publicationInstanceOf(Map<String, Object> publication) {
+    var entityDescription = (Map<String, Object>) publication.get(ENTITY_DESCRIPTION_FIELD);
+    var reference = (Map<String, Object>) entityDescription.get(REFERENCE);
+    return (Map<String, Object>) reference.get(PUBLICATION_INSTANCE);
   }
 
   private List<ContributorPayload> createContributors(List<Contributor> contributors) {
