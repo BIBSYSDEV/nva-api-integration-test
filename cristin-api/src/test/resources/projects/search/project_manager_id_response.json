@@ -1,0 +1,34 @@
+[
+  {
+    "cristin_project_id": "2471897",
+    "title": {
+      "en": "Relationship Between In-person Instruction and COVID-19 Incidence Among University Students: A Prospective Cohort Study",
+      "nb": "Sammenhengen mellom undervisning med fysisk tilstedeværelse og covid-19-insidens blant universitetsstudenter: En prospektiv kohortstudie"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-30T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2471897"
+  },
+  {
+    "cristin_project_id": "2510078",
+    "title": {
+      "en": "Antigen rapid test screening to prevent SARS-CoV-2 transmission at mass gathering events.",
+      "nb": "Covid-19: Bruk av hurtigtester for å hindre smittespredning ved\r\nstørre arrangement."
+    },
+    "main_language": "en",
+    "start_date": "2021-05-05T00:00:00.000Z",
+    "end_date": "2021-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2510078"
+  },
+  {
+    "cristin_project_id": "2532110",
+    "title": {
+      "en": "The GLasses Against transmission of SARS-CoV-2 in the communitY (GLASSY) trial: A pragmatic randomized trial"
+    },
+    "main_language": "en",
+    "start_date": "2022-02-01T00:00:00.000Z",
+    "end_date": "2022-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2532110"
+  }
+]

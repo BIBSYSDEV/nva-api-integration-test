@@ -12,6 +12,34 @@ import org.junit.jupiter.api.BeforeAll;
 
 public class CristinApiTestBase extends IntegrationTestBase {
 
+  // search parameters
+  public static final String ID = "id";
+  public static final String NAME = "name";
+  public static final String INSTITUTION = "institution";
+  public static final String PARENT_UNIT_ID = "parent_unit_id";
+  public static final String COUNTRY = "country";
+  public static final String LEVELS = "levels";
+  public static final String LABEL_SEPARATOR = " + ";
+  public static final String TITLE = "title";
+  public static final String BIOBANK = "biobank";
+  public static final String PROJECT_MANAGER = "project_manager";
+  public static final String PARTICIPANT = "participant";
+  public static final String PARTICIPATING_ORG_FACET = "facet_participating";
+  public static final String RESPONSIBLE_UNIT_FACET = "facet_responsible";
+  public static final String CREATOR = "creator";
+  public static final String MODIFIED_SINCE = "modified_since";
+  public static final String KEYWORD = "keyword";
+  public static final String UNIT = "unit";
+  public static final String STATUS = "status";
+  public static final String CATEGORY = "category";
+  public static final String PROJECT_CODE = "project_code";
+  public static final String FUNDING_SOURCE = "funding_source";
+  public static final String FUNDING = "funding";
+  public static final String MULTIPLE = "multiple";
+  public static final String COORDINATING_FACET = "facet_coordinating";
+  public static final String PAGE = "page";
+  public static final String PER_PAGE = "per_page";
+  public static final String SORT = "sort";
   public static final String CRISTIN_REPRESENTING_INSTITUTION = "Cristin-Representing-Institution";
   public static final String APPLICATION_MERGE_PATCH_JSON = "application/merge-patch+json";
 

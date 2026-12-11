@@ -20,13 +20,6 @@ import org.junit.jupiter.params.provider.MethodSource;
 @DisplayName("GET " + PERSONS_BASE_PATH + "?{parameters}")
 class FetchPersonsApiTest extends CristinApiTestBase {
 
-  private static final String ID = "id";
-  private static final String NAME = "name";
-  private static final String INSTITUTION = "institution";
-  private static final String PARENT_UNIT_ID = "parent_unit_id";
-  private static final String LEVELS = "levels";
-  private static final String LABEL_SEPARATOR = " + ";
-
   /** Search for persons returns list of persons and status {@code 200 Ok} */
   @ParameterizedTest
   @MethodSource("fetchPersonsParametersProvider")

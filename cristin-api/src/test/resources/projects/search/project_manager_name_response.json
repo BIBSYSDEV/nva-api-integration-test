@@ -1,0 +1,84 @@
+[
+  {
+    "cristin_project_id": "2471897",
+    "title": {
+      "en": "Relationship Between In-person Instruction and COVID-19 Incidence Among University Students: A Prospective Cohort Study",
+      "nb": "Sammenhengen mellom undervisning med fysisk tilstedeværelse og covid-19-insidens blant universitetsstudenter: En prospektiv kohortstudie"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-30T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2471897"
+  },
+  {
+    "cristin_project_id": "2473559",
+    "title": {
+      "nb": "Sammenheng mellom undervisning på campus og smitterisiko (covid-19) blant universitetsstudenter"
+    },
+    "main_language": "nb",
+    "start_date": "2020-08-31T12:00:00.000Z",
+    "end_date": "2021-06-30T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2473559"
+  },
+  {
+    "cristin_project_id": "2510078",
+    "title": {
+      "en": "Antigen rapid test screening to prevent SARS-CoV-2 transmission at mass gathering events.",
+      "nb": "Covid-19: Bruk av hurtigtester for å hindre smittespredning ved\r\nstørre arrangement."
+    },
+    "main_language": "en",
+    "start_date": "2021-05-05T00:00:00.000Z",
+    "end_date": "2021-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2510078"
+  },
+  {
+    "cristin_project_id": "2511702",
+    "title": {
+      "nb": "Covid-19: Bruk av hurtigtester for å hindre smittespredning ved større arrangement."
+    },
+    "main_language": "nb",
+    "start_date": "2021-05-10T12:00:00.000Z",
+    "end_date": "2021-07-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2511702"
+  },
+  {
+    "cristin_project_id": "2532110",
+    "title": {
+      "en": "The GLasses Against transmission of SARS-CoV-2 in the communitY (GLASSY) trial: A pragmatic randomized trial"
+    },
+    "main_language": "en",
+    "start_date": "2022-02-01T00:00:00.000Z",
+    "end_date": "2022-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2532110"
+  },
+  {
+    "cristin_project_id": "2538108",
+    "title": {
+      "nb": "Bruk av briller for å begrense spredning av SARS-CoV-2, sekundære analyser"
+    },
+    "main_language": "nb",
+    "start_date": "2024-04-04T12:00:00.000Z",
+    "end_date": "2025-06-30T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2538108"
+  },
+  {
+    "cristin_project_id": "2545917",
+    "title": {
+      "nb": "Effekt av andre oppfriskningsdose covid-19-vaksine"
+    },
+    "main_language": "nb",
+    "start_date": "2022-08-01T12:00:00.000Z",
+    "end_date": "2023-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2545917"
+  },
+  {
+    "cristin_project_id": "2546605",
+    "title": {
+      "nb": "Luftrensere for smittevern i barer og restauranter: randomisert forsøk"
+    },
+    "main_language": "nb",
+    "start_date": "2022-04-01T12:00:00.000Z",
+    "end_date": "2023-08-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2546605"
+  }
+]

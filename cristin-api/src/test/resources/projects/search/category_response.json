@@ -1,0 +1,82 @@
+[
+  {
+    "cristin_project_id": "1936638",
+    "title": {
+      "nb": "Brukermedvirkning og personer med alvorlig utviklingshemming, case 2B."
+    },
+    "main_language": "nb",
+    "start_date": "2019-05-15T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/1936638"
+  },
+  {
+    "cristin_project_id": "2015087",
+    "title": {
+      "nb": "Sykepleiemangel - teamorganisering for bedre utnytting av kompetanse i kommunale helsetjenester."
+    },
+    "main_language": "nb",
+    "start_date": "2019-10-21T00:00:00.000Z",
+    "end_date": "2020-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2015087"
+  },
+  {
+    "cristin_project_id": "2038522",
+    "title": {
+      "en": "4DSEIS: Assimilating 4D Seismic Data: Big Data Into Big Models"
+    },
+    "main_language": "en",
+    "start_date": "2019-01-31T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2038522"
+  },
+  {
+    "cristin_project_id": "2038532",
+    "title": {
+      "en": "MEMCCSea - Innovative membrane systems for CO2 capture and storage at sea"
+    },
+    "main_language": "en",
+    "start_date": "2019-11-01T00:00:00.000Z",
+    "end_date": "2022-04-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2038532"
+  },
+  {
+    "cristin_project_id": "2039011",
+    "title": {
+      "en": "NFR/ Finnut søknad 2019 - \r\n\r\nPATH: Harnessing the path from training to working life with technological and pedagogical innovation"
+    },
+    "main_language": "en",
+    "start_date": "2019-04-10T00:00:00.000Z",
+    "end_date": "2024-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2039011"
+  },
+  {
+    "cristin_project_id": "2039014",
+    "title": {
+      "en": "Søknad NFR /Finnut 2017 - PATH: Harnessing the path from training to working life with technological and pedagogical innovation"
+    },
+    "main_language": "en",
+    "start_date": "2017-04-10T00:00:00.000Z",
+    "end_date": "2017-12-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2039014"
+  },
+  {
+    "cristin_project_id": "2039148",
+    "title": {
+      "en": "Vocational and General Students Use of English (VOGUE)"
+    },
+    "main_language": "en",
+    "start_date": "2015-10-01T00:00:00.000Z",
+    "end_date": "2034-10-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2039148"
+  },
+  {
+    "cristin_project_id": "2039149",
+    "title": {
+      "en": "Linking Instruction and Student Experiences (LISE)"
+    },
+    "main_language": "en",
+    "start_date": "2015-10-01T00:00:00.000Z",
+    "end_date": "2034-10-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2039149"
+  }
+]

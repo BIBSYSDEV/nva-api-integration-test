@@ -1,0 +1,103 @@
+[
+  {
+    "cristin_project_id": "2040517",
+    "title": {
+      "en": "COPS: Comprehensive privacy and security for resilient CPS/IoT"
+    },
+    "main_language": "en",
+    "start_date": "2019-10-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2040517"
+  },
+  {
+    "cristin_project_id": "2040775",
+    "title": {
+      "nb": "Målstyring innen kriminalitetsforebyggende arbeid i politiet: Prosjektplan",
+      "en": "Management by objectives in police work on crime-prevention"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2020-01-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2040775"
+  },
+  {
+    "cristin_project_id": "2043386",
+    "title": {
+      "en": "Developing and Advancing Seasonal Predictability of Arctic Sea ice"
+    },
+    "main_language": "en",
+    "start_date": "2016-10-01T00:00:00.000Z",
+    "end_date": "2020-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2043386"
+  },
+  {
+    "cristin_project_id": "2044491",
+    "title": {
+      "en": "Digital learning platform in Arctic Biology"
+    },
+    "main_language": "en",
+    "start_date": "2018-10-15T00:00:00.000Z",
+    "end_date": "2021-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044491"
+  },
+  {
+    "cristin_project_id": "2044719",
+    "title": {
+      "en": "SEACRIFOG - Supporting EU-African Cooperation on Research Infrastructures for Food Security and Greenhouse Gas Observations"
+    },
+    "main_language": "en",
+    "start_date": "2017-03-01T00:00:00.000Z",
+    "end_date": "2020-02-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044719"
+  },
+  {
+    "cristin_project_id": "2044884",
+    "title": {
+      "en": "proACT, NEWS and MIG  - significance for patient safety at a Norwegian hospital’"
+    },
+    "main_language": "en",
+    "start_date": "2019-08-15T00:00:00.000Z",
+    "end_date": "2024-09-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044884"
+  },
+  {
+    "cristin_project_id": "2046508",
+    "title": {
+      "en": "AQUATIC LIFE: Developing Tools for Water Competency Education and Drowning Prevention for Children"
+    },
+    "main_language": "en",
+    "start_date": "2017-08-01T00:00:00.000Z",
+    "end_date": "2019-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2046508"
+  },
+  {
+    "cristin_project_id": "2047609",
+    "title": {
+      "en": "A pilot study on safety, feasibility and insulin-promotion by intra-inguinal lymph node injections of glutamic acid decarboxylase (GAD) in patients with LADA type of diabetes."
+    },
+    "main_language": "en",
+    "start_date": "2020-02-20T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2047609"
+  },
+  {
+    "cristin_project_id": "2049840",
+    "title": {
+      "en": "Nonlinear dependence and time dynamics in financial markets"
+    },
+    "main_language": "en",
+    "start_date": "2017-01-01T00:00:00.000Z",
+    "end_date": "2019-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2049840"
+  },
+  {
+    "cristin_project_id": "2050995",
+    "title": {
+      "en": "A hybrid curriculum in patient safety"
+    },
+    "main_language": "en",
+    "start_date": "2020-02-01T00:00:00.000Z",
+    "end_date": "2022-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2050995"
+  }
+]
