@@ -1,0 +1,105 @@
+[
+  {
+    "cristin_project_id": "2508298",
+    "title": {
+      "en": "WP5: Dementia and Welfare Technologies"
+    },
+    "main_language": "en",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2023-11-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508298"
+  },
+  {
+    "cristin_project_id": "2508299",
+    "title": {
+      "en": "WP6: Dementia, Everyday Citizenship, and Religio-Culture in Rural Nigeria [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2020-12-15T00:00:00.000Z",
+    "end_date": "2024-12-14T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508299"
+  },
+  {
+    "cristin_project_id": "2508729",
+    "title": {
+      "en": "Factors affecting food intake in patients with dementia: a systematic review"
+    },
+    "main_language": "en",
+    "start_date": "2017-11-24T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508729"
+  },
+  {
+    "cristin_project_id": "2514729",
+    "title": {
+      "en": "Citizenship for persons living with dementia in nursing homes [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2022-08-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2514729"
+  },
+  {
+    "cristin_project_id": "2517399",
+    "title": {
+      "nb": "Demenslandsbyer og andre moderne boformer for personer med demens - Prosjektplan for systematisk oversikt",
+      "en": "Dementia villages and other modern forms of residential care for persons with dementia - Protocol for a systematic review"
+    },
+    "main_language": "nb",
+    "start_date": "2021-01-14T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2517399"
+  },
+  {
+    "cristin_project_id": "2523785",
+    "title": {
+      "nb": "Loneliness among home dwelling people with dementia – after the pandemic"
+    },
+    "main_language": "nb",
+    "start_date": "2021-09-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2523785"
+  },
+  {
+    "cristin_project_id": "2526721",
+    "title": {
+      "en": "The ANeED Study, ANeED Joint Effort 21: eHealth and a PPI-program in Dementia with Lewybodies (DLB)",
+      "nb": "ANeED-studien\r\nEn klinisk studie av Ambroksol ved tidlig demens med lewylegemer"
+    },
+    "main_language": "en",
+    "start_date": "2021-12-01T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2526721"
+  },
+  {
+    "cristin_project_id": "2529941",
+    "title": {
+      "en": "Use of multidimensional item response theory methods for dementia prevalence prediction: an example using the Health and Retirement Survey and the Aging, Demographics, and Memory Study"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-15T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2529941"
+  },
+  {
+    "cristin_project_id": "2529958",
+    "title": {
+      "en": "The Burden of Dementia due to Down Syndrome, Parkinson's Disease, Stroke, and Traumatic Brain Injury: A Systematic Analysis for the Global Burden of Disease Study 2019"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-10T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2529958"
+  },
+  {
+    "cristin_project_id": "2535280",
+    "title": {
+      "en": "Genome-wide association study and the course of neuropsychiatric symptoms in dementia",
+      "nb": "GWAS studie av forløpet av nevropsykiatriske symptomer ved demens"
+    },
+    "main_language": "en",
+    "start_date": "2020-07-01T00:00:00.000Z",
+    "end_date": "2024-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2535280"
+  }
+]

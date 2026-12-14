@@ -1,0 +1,77 @@
+[
+  {
+    "cristin_project_id": "2471897",
+    "title": {
+      "en": "Relationship Between In-person Instruction and COVID-19 Incidence Among University Students: A Prospective Cohort Study",
+      "nb": "Sammenhengen mellom undervisning med fysisk tilstedeværelse og covid-19-insidens blant universitetsstudenter: En prospektiv kohortstudie"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-30T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2471897"
+  },
+  {
+    "cristin_project_id": "2472481",
+    "title": {
+      "nb": "SMS mot e-post for rekruttere studenter til å delta i en spørreskjemaundersøkelse om covid-19: et randomisert  forsøk",
+      "en": "SMS versus E-mail for recruiting students to participate in a COVID-19 related survey: A Randomised Trial"
+    },
+    "main_language": "en",
+    "start_date": "2020-09-04T00:00:00.000Z",
+    "end_date": "2020-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2472481"
+  },
+  {
+    "cristin_project_id": "2510078",
+    "title": {
+      "en": "Antigen rapid test screening to prevent SARS-CoV-2 transmission at mass gathering events.",
+      "nb": "Covid-19: Bruk av hurtigtester for å hindre smittespredning ved\r\nstørre arrangement."
+    },
+    "main_language": "en",
+    "start_date": "2021-05-05T00:00:00.000Z",
+    "end_date": "2021-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2510078"
+  },
+  {
+    "cristin_project_id": "2510697",
+    "title": {
+      "en": "Evaluation of social media campaign to increase COVID-19 testing in migrant groups: A cluster randomised trial",
+      "nb": "Evaluering av kampanje i sosiale medier for å økt testing for covid-19 blant innvandrere: klyngerandomisert forsøk."
+    },
+    "main_language": "en",
+    "start_date": "2021-05-19T00:00:00.000Z",
+    "end_date": "2021-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2510697"
+  },
+  {
+    "cristin_project_id": "2526531",
+    "title": {
+      "nb": "Samtale med fastlegen som tiltak for å øke vaksinasjonsdekningen"
+    },
+    "main_language": "nb",
+    "start_date": "2021-12-01T00:00:00.000Z",
+    "end_date": "2022-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2526531"
+  },
+  {
+    "cristin_project_id": "2532110",
+    "title": {
+      "en": "The GLasses Against transmission of SARS-CoV-2 in the communitY (GLASSY) trial: A pragmatic randomized trial"
+    },
+    "main_language": "en",
+    "start_date": "2022-02-01T00:00:00.000Z",
+    "end_date": "2022-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2532110"
+  },
+  {
+    "cristin_project_id": "2535463",
+    "title": {
+      "en": "The effect of working at home versus at the office on risk of transmission of SARS-CoV-2 and other respiratory agents. A randomized controlled trial.",
+      "nb": "Effekt av hjemmekontor som smitteverntiltak. Randomisert kontrollert studie."
+    },
+    "main_language": "en",
+    "start_date": "2022-03-03T00:00:00.000Z",
+    "end_date": "2023-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2535463"
+  }
+]
