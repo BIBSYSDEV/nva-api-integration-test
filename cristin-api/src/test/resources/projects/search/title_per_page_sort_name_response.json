@@ -1,0 +1,104 @@
+[
+  {
+    "cristin_project_id": "566306",
+    "title": {
+      "en": "A-DEM Activity in dementia - needs and neuropsychiatric symptoms"
+    },
+    "main_language": "en",
+    "start_date": "2017-09-01T00:00:00.000Z",
+    "end_date": "2022-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/566306"
+  },
+  {
+    "cristin_project_id": "2555806",
+    "title": {
+      "en": "Anthropometric measurements and risk of dementia in a life-course perspective"
+    },
+    "main_language": "en",
+    "start_date": "2022-09-15T00:00:00.000Z",
+    "end_date": "2027-09-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2555806"
+  },
+  {
+    "cristin_project_id": "502327",
+    "title": {
+      "en": "Anxiety in dementia: Validation of screening instrument and correlates"
+    },
+    "main_language": "en",
+    "start_date": "2014-12-31T00:00:00.000Z",
+    "end_date": "2017-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/502327"
+  },
+  {
+    "cristin_project_id": "527696",
+    "title": {
+      "en": "The needs of people with dementia - creating a knowledge base for &#34;Dementia plan 2020&#34;",
+      "nb": "Behov hos personer med demens - et kunnskapsgrunnlag for Demensplan 2020"
+    },
+    "main_language": "nb",
+    "start_date": "2016-10-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/527696"
+  },
+  {
+    "cristin_project_id": "2660976",
+    "title": {
+      "en": "Biomarkers to predict individual risk of dementia in Parkinsons disease",
+      "nb": "ParkDem"
+    },
+    "main_language": "en",
+    "start_date": "2019-07-01T00:00:00.000Z",
+    "end_date": "2024-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2660976"
+  },
+  {
+    "cristin_project_id": "561941",
+    "title": {
+      "en": "Brain changes in cognitive impairment and dementia"
+    },
+    "main_language": "en",
+    "start_date": "2017-05-01T00:00:00.000Z",
+    "end_date": "2019-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/561941"
+  },
+  {
+    "cristin_project_id": "2506970",
+    "title": {
+      "en": "Caring for the caregiver - how to support the informal caregiver to provide care to a home-dwelling older family member suffering from dementia (CARE4ME)"
+    },
+    "main_language": "en",
+    "start_date": "2019-10-18T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506970"
+  },
+  {
+    "cristin_project_id": "2514729",
+    "title": {
+      "en": "Citizenship for persons living with dementia in nursing homes [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2022-08-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2514729"
+  },
+  {
+    "cristin_project_id": "2505644",
+    "title": {
+      "en": "Cognate effects in multilingual dementia"
+    },
+    "main_language": "en",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2022-01-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505644"
+  },
+  {
+    "cristin_project_id": "454961",
+    "title": {
+      "en": "Collaboration in home-based care for people with dementia disease in area with ehtnocultural population"
+    },
+    "main_language": "en",
+    "start_date": "2012-10-01T00:00:00.000Z",
+    "end_date": "2016-11-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/454961"
+  }
+]

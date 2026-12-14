@@ -1,0 +1,103 @@
+[
+  {
+    "cristin_project_id": "2054933",
+    "title": {
+      "en": "Global, regional, and national burden of Alzheimer’s disease and other dementias, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016"
+    },
+    "main_language": "en",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2019-06-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2054933"
+  },
+  {
+    "cristin_project_id": "2059279",
+    "title": {
+      "nb": "“I need you to pick him up.” Next of kin’s experiences with social support in dementia"
+    },
+    "main_language": "nb",
+    "start_date": "2016-04-25T00:00:00.000Z",
+    "end_date": "2020-08-03T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2059279"
+  },
+  {
+    "cristin_project_id": "2059285",
+    "title": {
+      "en": "Social support for next of kin of persons with dementia.\r\n\r\nMain research question: What characterizes social support for next of kin of persons with dementia?"
+    },
+    "main_language": "en",
+    "start_date": "2016-09-30T00:00:00.000Z",
+    "end_date": "2020-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2059285"
+  },
+  {
+    "cristin_project_id": "2062453",
+    "title": {
+      "en": "Tailored music therapy for persons with dementia together with a relative"
+    },
+    "main_language": "en",
+    "start_date": "2016-10-12T00:00:00.000Z",
+    "end_date": "2021-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2062453"
+  },
+  {
+    "cristin_project_id": "2493924",
+    "title": {
+      "en": "Informal Caregivers and Psychosocial Support: \r\nAnalysis of European Dementia Policy Documents",
+      "nb": "Uformelle omsorgspersoner og psykososial støtte:\r\nAnalyse av europeiske demenspolitiske dokumenter"
+    },
+    "main_language": "en",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2021-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2493924"
+  },
+  {
+    "cristin_project_id": "2497370",
+    "title": {
+      "nb": "Fitness and blood factors in Generation 100 and risk of dementia"
+    },
+    "main_language": "nb",
+    "start_date": "2020-11-01T12:00:00.000Z",
+    "end_date": "2026-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2497370"
+  },
+  {
+    "cristin_project_id": "2505644",
+    "title": {
+      "en": "Cognate effects in multilingual dementia"
+    },
+    "main_language": "en",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2022-01-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505644"
+  },
+  {
+    "cristin_project_id": "2505956",
+    "title": {
+      "en": "Constructions of user participation in home-based dementia care [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2018-02-01T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505956"
+  },
+  {
+    "cristin_project_id": "2506970",
+    "title": {
+      "en": "Caring for the caregiver - how to support the informal caregiver to provide care to a home-dwelling older family member suffering from dementia (CARE4ME)"
+    },
+    "main_language": "en",
+    "start_date": "2019-10-18T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506970"
+  },
+  {
+    "cristin_project_id": "2507159",
+    "title": {
+      "en": "Oral nutrition supplements for patients with dementia: a systematic review"
+    },
+    "main_language": "en",
+    "start_date": "2017-12-18T00:00:00.000Z",
+    "end_date": "2021-02-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2507159"
+  }
+]

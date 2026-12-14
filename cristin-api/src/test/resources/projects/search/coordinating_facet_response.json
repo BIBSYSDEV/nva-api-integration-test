@@ -1,0 +1,112 @@
+[
+  {
+    "cristin_project_id": "2043986",
+    "title": {
+      "en": "AC/DC-weeds: Applying and Combining Disturbance and Competition for an agro-ecological management of creeping perennial weeds"
+    },
+    "main_language": "en",
+    "start_date": "2019-03-01T00:00:00.000Z",
+    "end_date": "2022-02-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2043986"
+  },
+  {
+    "cristin_project_id": "2055849",
+    "title": {
+      "nb": "Jern, tarmhelse og utholdenhetsprestasjon"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-09T12:00:00.000Z",
+    "end_date": "2030-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2055849"
+  },
+  {
+    "cristin_project_id": "2057817",
+    "title": {
+      "nb": "Tarmresistomet til hunder og deres eiere"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2022-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057817"
+  },
+  {
+    "cristin_project_id": "2418961",
+    "title": {
+      "en": "RoBUTCHER.\r\nEuropean Union’s Horizon 2020 research and innovation programme under grant agreement No 871631"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2418961"
+  },
+  {
+    "cristin_project_id": "2430932",
+    "title": {
+      "en": "Participatory Pathways to Sustainable Intensification. Innovation platforms to integrate leguminous crops into small-scale agriculture"
+    },
+    "main_language": "en",
+    "start_date": "2018-09-01T00:00:00.000Z",
+    "end_date": "2021-09-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2430932"
+  },
+  {
+    "cristin_project_id": "2431034",
+    "title": {
+      "en": "Promoting Peanut Production"
+    },
+    "main_language": "en",
+    "start_date": "2016-11-01T00:00:00.000Z",
+    "end_date": "2021-05-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2431034"
+  },
+  {
+    "cristin_project_id": "2472886",
+    "title": {
+      "nb": "Vikenakademiet 4.0 - Operativt forbedringsarbeid og digital samhandling"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2472886"
+  },
+  {
+    "cristin_project_id": "2474635",
+    "title": {
+      "en": "Breed4Kelp2Feed - Breeding kelp for efficient and sustainable utilization of marine resources"
+    },
+    "main_language": "en",
+    "start_date": "2018-05-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2474635"
+  },
+  {
+    "cristin_project_id": "2497656",
+    "title": {
+      "en": "The udder microbiota in dairy cows: importance for animal health and welfare, mastitis and milk quality"
+    },
+    "main_language": "en",
+    "start_date": "2017-08-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2497656"
+  },
+  {
+    "cristin_project_id": "2498751",
+    "title": {
+      "en": "Determination of entomological indices to assess dengue transmission, predict dengue outbreaks, and evaluate vector control interventions"
+    },
+    "main_language": "en",
+    "start_date": "2016-01-01T00:00:00.000Z",
+    "end_date": "2021-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2498751"
+  },
+  {
+    "cristin_project_id": "2498752",
+    "title": {
+      "en": "Effects of climate change and variability on community vulnerability and exposure to dengue in South East Asia"
+    },
+    "main_language": "en",
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2498752"
+  }
+]

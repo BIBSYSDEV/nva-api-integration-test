@@ -1,0 +1,122 @@
+[
+  {
+    "cristin_project_id": "2041907",
+    "title": {
+      "en": "A robust, scalable and flexible cognitive robotics platform (RoBUTCHER)"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2041907"
+  },
+  {
+    "cristin_project_id": "2043986",
+    "title": {
+      "en": "AC/DC-weeds: Applying and Combining Disturbance and Competition for an agro-ecological management of creeping perennial weeds"
+    },
+    "main_language": "en",
+    "start_date": "2019-03-01T00:00:00.000Z",
+    "end_date": "2022-02-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2043986"
+  },
+  {
+    "cristin_project_id": "2045654",
+    "title": {
+      "nb": "Housing Affordability. \r\nForskningsoppdrag i samarbeid med NBBL.\r\nKartlegging av boliger typiske førstegangskjøpere har råd til/ikke råd til i 45 kommuner mellom 2003-2019. Formålet er å få et bilde av «affordability» regionalt over tid. Mikrodata på bolig/husholdnings-nivå."
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-20T00:00:00.000Z",
+    "end_date": "2020-03-20T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2045654"
+  },
+  {
+    "cristin_project_id": "2049628",
+    "title": {
+      "nb": "Kunnskapsnotater om mattrygghet i primærproduksjonen og i næringsmiddelindustrien"
+    },
+    "main_language": "nb",
+    "start_date": "2019-06-17T00:00:00.000Z",
+    "end_date": "2019-11-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2049628"
+  },
+  {
+    "cristin_project_id": "2055849",
+    "title": {
+      "nb": "Jern, tarmhelse og utholdenhetsprestasjon"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-09T12:00:00.000Z",
+    "end_date": "2030-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2055849"
+  },
+  {
+    "cristin_project_id": "2057815",
+    "title": {
+      "nb": "Effekten av Jarlsbergost sammenliknet med ost uten vitamin K2 (Camembert) på økning av Osteocalcin nivået til friske kvinner"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-15T12:00:00.000Z",
+    "end_date": "2020-09-18T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057815"
+  },
+  {
+    "cristin_project_id": "2057816",
+    "title": {
+      "nb": "Estimering av daglig vedlikeholdsdose av Jarlsbergost relatert til Osteocalcin nivået hos friske kvinner."
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-16T12:00:00.000Z",
+    "end_date": "2020-06-05T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057816"
+  },
+  {
+    "cristin_project_id": "2057817",
+    "title": {
+      "nb": "Tarmresistomet til hunder og deres eiere"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2022-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057817"
+  },
+  {
+    "cristin_project_id": "2060433",
+    "title": {
+      "en": "AlkaNor - Alkaline Grain Technology: increased Norwegian ingredients in cattle diets and effects on milk production, animal health and greenhouse gas emission"
+    },
+    "main_language": "en",
+    "start_date": "2020-07-01T00:00:00.000Z",
+    "end_date": "2023-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2060433"
+  },
+  {
+    "cristin_project_id": "2418961",
+    "title": {
+      "en": "RoBUTCHER.\r\nEuropean Union’s Horizon 2020 research and innovation programme under grant agreement No 871631"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2418961"
+  },
+  {
+    "cristin_project_id": "2430932",
+    "title": {
+      "en": "Participatory Pathways to Sustainable Intensification. Innovation platforms to integrate leguminous crops into small-scale agriculture"
+    },
+    "main_language": "en",
+    "start_date": "2018-09-01T00:00:00.000Z",
+    "end_date": "2021-09-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2430932"
+  },
+  {
+    "cristin_project_id": "2431034",
+    "title": {
+      "en": "Promoting Peanut Production"
+    },
+    "main_language": "en",
+    "start_date": "2016-11-01T00:00:00.000Z",
+    "end_date": "2021-05-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2431034"
+  }
+]

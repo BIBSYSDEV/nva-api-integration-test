@@ -1,0 +1,483 @@
+[
+  {
+    "cristin_project_id": "2038526",
+    "title": {
+      "nb": "Bronkial termoplastikk- Behandling av pasienter med behandlingsrefraktær, alvorlig astma"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-06T00:00:00.000Z",
+    "end_date": "2021-01-06T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2038526"
+  },
+  {
+    "cristin_project_id": "2038994",
+    "title": {
+      "en": "To what extent is use of social media related to online prosocial behaviors among adolescents? A systematic review."
+    },
+    "main_language": "en",
+    "start_date": "2019-12-01T00:00:00.000Z",
+    "end_date": "2021-05-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2038994"
+  },
+  {
+    "cristin_project_id": "2040775",
+    "title": {
+      "nb": "Målstyring innen kriminalitetsforebyggende arbeid i politiet: Prosjektplan",
+      "en": "Management by objectives in police work on crime-prevention"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2020-01-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2040775"
+  },
+  {
+    "cristin_project_id": "2047390",
+    "title": {
+      "en": "Septic shock and empirical antimicrobial therapy",
+      "nb": "Hva er effekten av empirisk kombinasjonsbehandling med antibiotika sammenlignet med monoterapi for voksne pasienter med septisk sjokk forårsaket av ukjent patogen og ukjent opprinnelse: en systematisk oversikt."
+    },
+    "main_language": "en",
+    "start_date": "2019-11-01T00:00:00.000Z",
+    "end_date": "2020-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2047390"
+  },
+  {
+    "cristin_project_id": "2049592",
+    "title": {
+      "nb": "Vektstabilisering blant barn og unge",
+      "en": "Weight maintaince after a weight reduction program for children and adolescence"
+    },
+    "main_language": "nb",
+    "start_date": "2019-07-17T00:00:00.000Z",
+    "end_date": "2020-03-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2049592"
+  },
+  {
+    "cristin_project_id": "2049813",
+    "title": {
+      "nb": "Barn og unges medvirkning i barnevernet: en systematisk kartleggingsoversikt",
+      "en": "Children and youths’ involvement in child welfare services: a systematic mapping review"
+    },
+    "main_language": "nb",
+    "start_date": "2019-11-15T00:00:00.000Z",
+    "end_date": "2020-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2049813"
+  },
+  {
+    "cristin_project_id": "2051343",
+    "title": {
+      "nb": "Politibaserte tiltak for forebygging av seksuallovbrudd og radikalisering blant unge: Prosjektplan",
+      "en": "Police based interventions to prevent sexual offending and radicalisation."
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2020-02-29T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2051343"
+  },
+  {
+    "cristin_project_id": "2052830",
+    "title": {
+      "nb": "Psykometriske egenskaper av helsestatusspørreskjema i en prostatakreftkohort"
+    },
+    "main_language": "nb",
+    "start_date": "2020-02-01T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2052830"
+  },
+  {
+    "cristin_project_id": "2052990",
+    "title": {
+      "nb": "Undersøkelse av aminosyrer hos pasienter med nyrecellekreft"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-05T12:00:00.000Z",
+    "end_date": "2024-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2052990"
+  },
+  {
+    "cristin_project_id": "2053006",
+    "title": {
+      "nb": "Mødres kosthold i svangerskapet og autismespekterforstyrrelser hos barn: et sosialt perspektiv"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2024-09-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053006"
+  },
+  {
+    "cristin_project_id": "2053045",
+    "title": {
+      "nb": "Helse blant barn av innvandrere i Norge"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-01T00:00:00.000Z",
+    "end_date": "2026-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053045"
+  },
+  {
+    "cristin_project_id": "2053165",
+    "title": {
+      "nb": "Asbestsement og kreftrisiko blant produksjons- og servicearbeidere og deres ektefeller og barn"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2024-10-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053165"
+  },
+  {
+    "cristin_project_id": "2053173",
+    "title": {
+      "nb": "genetisk sammenligning av serotype 4 pneumokokk bakterier som forårsaket systemisk pneumokokk sykdoms utbrudd"
+    },
+    "main_language": "nb",
+    "start_date": "2019-09-09T12:00:00.000Z",
+    "end_date": "2021-09-09T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053173"
+  },
+  {
+    "cristin_project_id": "2053189",
+    "title": {
+      "nb": "Kikhoste epidemiologien med fokus på effekten av boostervaksinene i den Norske barnevaksinasjonsprogrammet på den alders-spesifikke kikhoste insidensen"
+    },
+    "main_language": "nb",
+    "start_date": "2019-11-01T12:00:00.000Z",
+    "end_date": "2025-10-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053189"
+  },
+  {
+    "cristin_project_id": "2053216",
+    "title": {
+      "nb": "Epidemiologi og molekylær karakterisering av invasive gruppe A streptokokkinfeksjoner i Norge, 2015-2018"
+    },
+    "main_language": "nb",
+    "start_date": "2019-08-01T00:00:00.000Z",
+    "end_date": "2020-09-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053216"
+  },
+  {
+    "cristin_project_id": "2053238",
+    "title": {
+      "nb": "Tarmbakterier og livsstil ved screening mot tarmkreft"
+    },
+    "main_language": "nb",
+    "start_date": "2017-01-01T12:00:00.000Z",
+    "end_date": "2034-01-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053238"
+  },
+  {
+    "cristin_project_id": "2053243",
+    "title": {
+      "nb": "Internasjonale forskjeller i metastatiske brystkreftutfall"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2024-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053243"
+  },
+  {
+    "cristin_project_id": "2053250",
+    "title": {
+      "nb": "Risiko for kreft i galleveiene - en metabolomisk multisenterstudie"
+    },
+    "main_language": "nb",
+    "start_date": "2019-10-01T12:00:00.000Z",
+    "end_date": "2028-05-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053250"
+  },
+  {
+    "cristin_project_id": "2053256",
+    "title": {
+      "nb": "Hverdagsglede for alle"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053256"
+  },
+  {
+    "cristin_project_id": "2053278",
+    "title": {
+      "nb": "Psykiske plager og livskvalitet hos Norske universitetsstudenter: Stabilitet, endring, og sammenheng med helseutfall og fungering"
+    },
+    "main_language": "nb",
+    "start_date": "2019-08-01T00:00:00.000Z",
+    "end_date": "2029-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053278"
+  },
+  {
+    "cristin_project_id": "2053295",
+    "title": {
+      "nb": "Sosiale medier - psykisk helse og trivsel blant ungdom"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-02T12:00:00.000Z",
+    "end_date": "2029-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053295"
+  },
+  {
+    "cristin_project_id": "2053308",
+    "title": {
+      "nb": "Sosial ulikhet i diabetes i Tromsundersøkelsen (1994-2016)"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2022-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053308"
+  },
+  {
+    "cristin_project_id": "2053366",
+    "title": {
+      "nb": "Sekvensering og genotyping av virus innsamlet  i Nepal"
+    },
+    "main_language": "nb",
+    "start_date": "2014-01-01T12:00:00.000Z",
+    "end_date": "2027-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053366"
+  },
+  {
+    "cristin_project_id": "2053398",
+    "title": {
+      "nb": "Evolusjon av Bordetella pertussis i Norge, 1996-2019: Allelvarianter av vaksine relaterte antigener"
+    },
+    "main_language": "nb",
+    "start_date": "2020-02-01T12:00:00.000Z",
+    "end_date": "2024-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053398"
+  },
+  {
+    "cristin_project_id": "2053459",
+    "title": {
+      "en": "Menns risikofaktorer for uønsket svangerskapsutfall",
+      "nb": "Menns risikofaktorer for uønsket svangerskapsutfall"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053459"
+  },
+  {
+    "cristin_project_id": "2053464",
+    "title": {
+      "nb": "Trender i forekomst og dødelighet av akutt hjerteinfarkt i Norge"
+    },
+    "main_language": "nb",
+    "start_date": "2019-11-30T12:00:00.000Z",
+    "end_date": "2027-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053464"
+  },
+  {
+    "cristin_project_id": "2053467",
+    "title": {
+      "nb": "Risikofaktorer for livmorhalskreft: en prospektiv studie"
+    },
+    "main_language": "nb",
+    "start_date": "2019-06-20T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053467"
+  },
+  {
+    "cristin_project_id": "2053475",
+    "title": {
+      "nb": "Egenskaper hos Shigellose tilfeller varslet i Norge fra 1990 til 2017 og risikofaktorer for spredning av Shigella kloner og AMR, 2002-2017"
+    },
+    "main_language": "nb",
+    "start_date": "2019-08-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053475"
+  },
+  {
+    "cristin_project_id": "2053516",
+    "title": {
+      "en": "ERC Starting Grant: INFERTILITY - Understanding the causal nature of the relationship between infertility and cardiovascular disease",
+      "nb": "INFERTILITET- Vurdere den kausale sammenhengen mellom infertilitet og hjerte-kar sykdom"
+    },
+    "main_language": "nb",
+    "start_date": "2020-02-01T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053516"
+  },
+  {
+    "cristin_project_id": "2053522",
+    "title": {
+      "nb": "Effekter av Hverdagsgledekurset"
+    },
+    "main_language": "nb",
+    "start_date": "2020-02-01T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053522"
+  },
+  {
+    "cristin_project_id": "2053546",
+    "title": {
+      "nb": "GOMAP: global observasjonsstudie av bruk av psykofarmakologiske legemidler"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2026-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053546"
+  },
+  {
+    "cristin_project_id": "2053958",
+    "title": {
+      "nb": "Livsstilsintervensjoner med eller uten legemidler for voksne med overvekt eller fedme. Systematisk kartleggingsoversikt.",
+      "en": "Lifestyle interventions alone or in combination with drugs for adults with overweight or obesity."
+    },
+    "main_language": "nb",
+    "start_date": "2019-11-01T00:00:00.000Z",
+    "end_date": "2020-02-29T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2053958"
+  },
+  {
+    "cristin_project_id": "2056642",
+    "title": {
+      "nb": "Bruk av tvang i barnevernsinstitusjoner og fosterhjem: en systematisk kartleggingsoversikt",
+      "en": "The use of force against children and youth in residential child care and foster care: a sys-tematic mapping review"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-19T00:00:00.000Z",
+    "end_date": "2020-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2056642"
+  },
+  {
+    "cristin_project_id": "2056645",
+    "title": {
+      "nb": "Effekter av farmakologisk behandling og spesialundervisning på skoleprestasjoner hos barn med ADHD"
+    },
+    "main_language": "nb",
+    "start_date": "2021-01-01T12:00:00.000Z",
+    "end_date": "2026-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2056645"
+  },
+  {
+    "cristin_project_id": "2057063",
+    "title": {
+      "nb": "COVID19 infeksjon hos gravide i Norge"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2027-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057063"
+  },
+  {
+    "cristin_project_id": "2057194",
+    "title": {
+      "nb": "Behandlingskarakteristika og komedikasjon hos klozapinpasienter som bytter antipsykotisk behandling"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2024-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057194"
+  },
+  {
+    "cristin_project_id": "2057195",
+    "title": {
+      "nb": "Sammenligning av kvalitetsindikatorer for brystkreft mellom Norge og Nederland"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-02T12:00:00.000Z",
+    "end_date": "2021-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057195"
+  },
+  {
+    "cristin_project_id": "2057367",
+    "title": {
+      "nb": "Using MoBa to understand the Covid-19 pandemic",
+      "en": "Using MoBa to understand the COVID-19 pandemic"
+    },
+    "main_language": "nb",
+    "start_date": "2020-04-01T12:00:00.000Z",
+    "end_date": "2030-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057367"
+  },
+  {
+    "cristin_project_id": "2057370",
+    "title": {
+      "nb": "Sosial samhandling i Covid-19 epidemien"
+    },
+    "main_language": "nb",
+    "start_date": "2020-04-01T12:00:00.000Z",
+    "end_date": "2026-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057370"
+  },
+  {
+    "cristin_project_id": "2057387",
+    "title": {
+      "en": "Vocational rehabilitation and long term sick leave: a systematic review of effects",
+      "nb": "Arbeidsrettede rehabiliteringstiltak ved langtidssykmelding"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2020-03-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057387"
+  },
+  {
+    "cristin_project_id": "2057820",
+    "title": {
+      "nb": "Husholdsmitte og immunrespons etter koronavirus infeksjon"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-16T12:00:00.000Z",
+    "end_date": "2030-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2057820"
+  },
+  {
+    "cristin_project_id": "2058152",
+    "title": {
+      "nb": "COVID-19 hos norske barn på sykehus - risikofaktorer, utfall og immunologi"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-23T12:00:00.000Z",
+    "end_date": "2030-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058152"
+  },
+  {
+    "cristin_project_id": "2058670",
+    "title": {
+      "nb": "Prognostiske markører kan forutsi spontan tilbakegang eller risiko for utvikling til kreft hos kvinner med celleforandringer på livmorhalsen"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-02T12:00:00.000Z",
+    "end_date": "2037-12-30T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058670"
+  },
+  {
+    "cristin_project_id": "2058809",
+    "title": {
+      "nb": "Corona-Reg"
+    },
+    "main_language": "nb",
+    "start_date": "2020-04-01T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2058809"
+  },
+  {
+    "cristin_project_id": "2059160",
+    "title": {
+      "en": "EXIMIOUS - Mapping Exposure-Induced Immune Effects: Connecting the Exposome and the Immunome"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2059160"
+  },
+  {
+    "cristin_project_id": "2059661",
+    "title": {
+      "nb": "In vitro studie av effekter av miljøfaktorer på immunceller fra blod"
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T12:00:00.000Z",
+    "end_date": "2025-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2059661"
+  },
+  {
+    "cristin_project_id": "2060311",
+    "title": {
+      "nb": "Beskrivelse av de første laboratoriebekreftede tilfellene av koronavirussykdom (covid-19) i Norge"
+    },
+    "main_language": "nb",
+    "start_date": "2020-04-01T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2060311"
+  }
+]

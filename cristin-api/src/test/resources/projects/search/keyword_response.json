@@ -1,0 +1,145 @@
+[
+  {
+    "cristin_project_id": "2046518",
+    "title": {
+      "nb": "mikroRNA som biomarkører på treningsbelastning og restitusjon hos godt trente syklister",
+      "nn": "mikroRNA som biomarkørar på treningsbelastning og restitusjon hjå godt trente syklistar."
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2046518"
+  },
+  {
+    "cristin_project_id": "2059160",
+    "title": {
+      "en": "EXIMIOUS - Mapping Exposure-Induced Immune Effects: Connecting the Exposome and the Immunome"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2024-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2059160"
+  },
+  {
+    "cristin_project_id": "2062205",
+    "title": {
+      "en": "Intracoronary lithotripsy for the treatment of coronary artery disease",
+      "nb": "Prosjektplan for intrakoronar litotripsi for behandling av koronararteriesykdom"
+    },
+    "main_language": "nb",
+    "start_date": "2020-02-13T00:00:00.000Z",
+    "end_date": "2020-07-12T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2062205"
+  },
+  {
+    "cristin_project_id": "2444622",
+    "title": {
+      "en": "RED FLAG. Salmonid red blood cells as sensors of stress and infection"
+    },
+    "main_language": "en",
+    "start_date": "2020-08-01T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2444622"
+  },
+  {
+    "cristin_project_id": "2499635",
+    "title": {
+      "nb": "Behandlinger av tilbakefall eller refraktært myelomatose: En fullstendig metodevurdering",
+      "en": "Treatments for relapsing, refractory multiple myeloma: A health technology assessment"
+    },
+    "main_language": "nb",
+    "start_date": "2020-03-30T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2499635"
+  },
+  {
+    "cristin_project_id": "2502445",
+    "title": {
+      "en": "The interaction between ISAV with Atlantic salmon RBC and its relation to infectious salmon anaemia pathogenesis"
+    },
+    "main_language": "en",
+    "start_date": "2016-07-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2502445"
+  },
+  {
+    "cristin_project_id": "2513323",
+    "title": {
+      "nb": "Forbedring av PVK kvalitet i spesialisthelsetjenesten- en kompleks intervensjonstudie"
+    },
+    "main_language": "nb",
+    "start_date": "2021-06-01T12:00:00.000Z",
+    "end_date": "2026-06-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2513323"
+  },
+  {
+    "cristin_project_id": "2565218",
+    "title": {
+      "nb": "Produksjon av caser innen Transfusjonsmedisin (digitaliseringsprosjekt)"
+    },
+    "main_language": "nb",
+    "start_date": "2023-01-02T00:00:00.000Z",
+    "end_date": "2023-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2565218"
+  },
+  {
+    "cristin_project_id": "2688791",
+    "title": {
+      "nb": "Kardiovaskulær reaktivitet til fysisk stress: strategier og mekanismer"
+    },
+    "main_language": "nb",
+    "start_date": "2024-01-01T12:00:00.000Z",
+    "end_date": "2027-01-01T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2688791"
+  },
+  {
+    "cristin_project_id": "2695536",
+    "title": {
+      "en": "NCMM Associate Investigator at UiT start-up package and renewal"
+    },
+    "main_language": "en",
+    "start_date": "2014-11-01T00:00:00.000Z",
+    "end_date": "2023-12-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2695536"
+  },
+  {
+    "cristin_project_id": "569962",
+    "title": {
+      "nb": "Validering av finometer på gravide"
+    },
+    "main_language": "nb",
+    "start_date": "2012-09-03T00:00:00.000Z",
+    "end_date": "2019-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/569962"
+  },
+  {
+    "cristin_project_id": "571874",
+    "title": {
+      "en": "Blood pressure, blood pressure trends and risk of atrial fibrillation in the Tromsø Study"
+    },
+    "main_language": "en",
+    "start_date": "2017-02-01T00:00:00.000Z",
+    "end_date": "2018-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/571874"
+  },
+  {
+    "cristin_project_id": "571894",
+    "title": {
+      "en": "Atrial fibrillation in the Tromsø Study 1986-2017: incidence trends, contribution of risk factors and prognostic outcomes"
+    },
+    "main_language": "en",
+    "start_date": "2018-04-01T00:00:00.000Z",
+    "end_date": "2021-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/571894"
+  },
+  {
+    "cristin_project_id": "631961",
+    "title": {
+      "en": "Reduced inequality in health by prevention of diabetes in Pakistani immigrants through blood glucose regulation in a randomised intervention (Personlig postdoktorstipend - FOLKEHELSE)Grant No.: 204590"
+    },
+    "main_language": "en",
+    "start_date": "2011-03-20T00:00:00.000Z",
+    "end_date": "2017-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/631961"
+  }
+]
