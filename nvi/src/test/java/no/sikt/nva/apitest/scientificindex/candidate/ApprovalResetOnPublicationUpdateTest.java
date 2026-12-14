@@ -22,7 +22,6 @@ import static no.sikt.nva.apitest.scientificindex.NviApprovals.NEW;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.PENDING;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.REJECTED;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.updateApprovalStatus;
-import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.params.provider.Arguments.argumentSet;
 
 import io.qameta.allure.Description;
@@ -31,6 +30,7 @@ import java.util.Map;
 import java.util.stream.Stream;
 import no.sikt.Category;
 import no.sikt.Contributor;
+import no.sikt.nva.apitest.base.Affiliation;
 import no.sikt.nva.apitest.scientificindex.NviCandidate;
 import no.sikt.nva.apitest.scientificindex.ScientificIndexTestBase;
 import org.assertj.core.api.SoftAssertions;
@@ -47,6 +47,9 @@ import org.junit.jupiter.params.provider.MethodSource;
 class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
 
   private static final String REJECTION_REASON = "Rejected by API integration test";
+  private static final String FINALIZED_BY = "finalizedBy";
+  private static final String FINALIZED_DATE = "finalizedDate";
+  private static final String REASON = "reason";
   private static final String APPROVALS_FIELD = "approvals";
   private static final String FINALIZED_BY_FIELD = "approvals.finalizedBy";
   private static final String FINALIZED_DATE_FIELD = "approvals.finalizedDate";
@@ -105,14 +108,17 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
   @DisplayName("Changed creator resets only the approval of the creator's institution")
   @Description
   void shouldOnlyResetInstitutionWhereCreatorChanges(
-      Contributor creator, Contributor updatedCreator) {
+      Contributor creator, Contributor updatedCreator, SoftAssertions softly) {
     var candidate = createCandidateDecidedByBothInstitutions(creator);
 
     updateCreators(candidate, List.of(updatedCreator, asCreator(UIS_CREATOR)));
 
     var expectedStatuses = Map.of(UIB.getValue(), PENDING, UIS.getValue(), APPROVED);
     var response = CANDIDATE_FACTORY.awaitApprovalStatuses(candidate, expectedStatuses).jsonPath();
-    assertThat(response.getList(APPROVALS_FIELD)).hasSize(2);
+    softly.assertThat(response.getString(approvalField(UIB, FINALIZED_BY))).isNull();
+    softly.assertThat(response.getString(approvalField(UIB, FINALIZED_DATE))).isNull();
+    softly.assertThat(response.getString(approvalField(UIB, REASON))).isNull();
+    softly.assertThat(response.getString(approvalField(UIS, FINALIZED_BY))).isNotNull();
   }
 
   private static Stream<Arguments> creatorChangeProvider() {
@@ -141,7 +147,7 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
   @Test
   @DisplayName("Creator from new institution resets all approvals")
   @Description
-  void shouldResetAllApprovalsWhenCreatorFromNewInstitutionIsAdded() {
+  void shouldResetAllApprovalsWhenCreatorFromNewInstitutionIsAdded(SoftAssertions softly) {
     var candidate = createCandidateDecidedByBothInstitutions();
 
     updateCreators(
@@ -151,7 +157,14 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
     var expectedStatuses =
         Map.of(UIB.getValue(), PENDING, UIS.getValue(), PENDING, OSLO_MET.getValue(), NEW);
     var response = CANDIDATE_FACTORY.awaitApprovalStatuses(candidate, expectedStatuses).jsonPath();
-    assertThat(response.getList(APPROVALS_FIELD)).hasSize(3);
+    softly.assertThat(response.getList(FINALIZED_BY_FIELD)).containsOnlyNulls();
+    softly.assertThat(response.getList(FINALIZED_DATE_FIELD)).containsOnlyNulls();
+    softly.assertThat(response.getList(REASON_FIELD)).containsOnlyNulls();
+  }
+
+  private static String approvalField(Affiliation institution, String field) {
+    return "approvals.find { it.institutionId == '%s' }.%s"
+        .formatted(institution.getValue(), field);
   }
 
   private static NviCandidate createCandidateDecidedByBothInstitutions() {
