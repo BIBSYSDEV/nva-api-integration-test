@@ -1,108 +1,105 @@
 [
   {
-    "cristin_project_id": "2051343",
+    "cristin_project_id": "2508298",
     "title": {
-      "nb": "Politibaserte tiltak for forebygging av seksuallovbrudd og radikalisering blant unge: Prosjektplan",
-      "en": "Police based interventions to prevent sexual offending and radicalisation."
-    },
-    "main_language": "nb",
-    "start_date": "2019-09-01T00:00:00.000Z",
-    "end_date": "2020-02-29T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2051343"
-  },
-  {
-    "cristin_project_id": "2052823",
-    "title": {
-      "en": "Understanding the in(ter)dependence of religiously affiliated development organisations funded by state agencies. A study of the relationship between NMS and Norad between 1960 and 1990."
+      "en": "WP5: Dementia and Welfare Technologies"
     },
     "main_language": "en",
-    "start_date": "2019-01-01T00:00:00.000Z",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2023-11-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508298"
+  },
+  {
+    "cristin_project_id": "2508299",
+    "title": {
+      "en": "WP6: Dementia, Everyday Citizenship, and Religio-Culture in Rural Nigeria [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2020-12-15T00:00:00.000Z",
+    "end_date": "2024-12-14T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508299"
+  },
+  {
+    "cristin_project_id": "2508729",
+    "title": {
+      "en": "Factors affecting food intake in patients with dementia: a systematic review"
+    },
+    "main_language": "en",
+    "start_date": "2017-11-24T00:00:00.000Z",
     "end_date": "2021-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2052823"
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508729"
   },
   {
-    "cristin_project_id": "2057332",
+    "cristin_project_id": "2514729",
     "title": {
-      "nb": "Security Force Assistance (SFA)",
-      "en": "Security Force Assistance (SFA)"
-    },
-    "main_language": "nb",
-    "start_date": "2018-04-03T00:00:00.000Z",
-    "end_date": "2021-03-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2057332"
-  },
-  {
-    "cristin_project_id": "2057573",
-    "title": {
-      "nn": "Newport Arctic Scholar Initiative ",
-      "en": "Newport Arctic Scholar Initiative "
-    },
-    "main_language": "nn",
-    "start_date": "2019-08-08T00:00:00.000Z",
-    "end_date": "2023-06-30T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2057573"
-  },
-  {
-    "cristin_project_id": "2058511",
-    "title": {
-      "nb": "A strong state in the Russian Arctic? Tasking oil and gas companies ",
-      "en": "A strong state in the Russian Arctic? Tasking oil and gas companies"
-    },
-    "main_language": "nb",
-    "start_date": "2019-01-01T00:00:00.000Z",
-    "end_date": "2020-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2058511"
-  },
-  {
-    "cristin_project_id": "2058640",
-    "title": {
-      "en": "Human Security and military force – digitale verktøy"
+      "en": "Citizenship for persons living with dementia in nursing homes [PhD project]"
     },
     "main_language": "en",
-    "start_date": "2019-04-16T00:00:00.000Z",
-    "end_date": "2020-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2058640"
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2022-08-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2514729"
   },
   {
-    "cristin_project_id": "2058679",
+    "cristin_project_id": "2517399",
     "title": {
-      "nb": "Security in Northern Europe",
-      "en": "Security in Northern Europe"
+      "nb": "Demenslandsbyer og andre moderne boformer for personer med demens - Prosjektplan for systematisk oversikt",
+      "en": "Dementia villages and other modern forms of residential care for persons with dementia - Protocol for a systematic review"
     },
     "main_language": "nb",
-    "start_date": "2019-01-01T00:00:00.000Z",
+    "start_date": "2021-01-14T00:00:00.000Z",
     "end_date": "2021-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2058679"
+    "url": "https://api.cristin-test.uio.no/v2/projects/2517399"
   },
   {
-    "cristin_project_id": "2060435",
+    "cristin_project_id": "2523785",
     "title": {
-      "en": "PRISMAS: Delivering policy-relevant knowledge about past and projected change, risk and safety of maritime activities around Svalbard"
-    },
-    "main_language": "en",
-    "start_date": "2020-04-30T00:00:00.000Z",
-    "end_date": "2022-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2060435"
-  },
-  {
-    "cristin_project_id": "2060960",
-    "title": {
-      "nb": "MINI-Nor-studien - Immunitet mot vaksineforebyggbare sykdommer hos gravide kvinner og deres barn",
-      "en": "Maternal and infant immunity against vaccine preventable diseases in Norway, The MINI-Nor-study"
+      "nb": "Loneliness among home dwelling people with dementia – after the pandemic"
     },
     "main_language": "nb",
-    "start_date": "2019-08-01T00:00:00.000Z",
-    "end_date": "2034-07-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2060960"
+    "start_date": "2021-09-01T00:00:00.000Z",
+    "end_date": "2023-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2523785"
   },
   {
-    "cristin_project_id": "2061318",
+    "cristin_project_id": "2526721",
     "title": {
-      "en": "Arctic Ocean Technology and Law of the Sea Research"
+      "en": "The ANeED Study, ANeED Joint Effort 21: eHealth and a PPI-program in Dementia with Lewybodies (DLB)",
+      "nb": "ANeED-studien\r\nEn klinisk studie av Ambroksol ved tidlig demens med lewylegemer"
     },
     "main_language": "en",
-    "start_date": "2016-01-01T00:00:00.000Z",
-    "end_date": "2019-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2061318"
+    "start_date": "2021-12-01T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2526721"
+  },
+  {
+    "cristin_project_id": "2529941",
+    "title": {
+      "en": "Use of multidimensional item response theory methods for dementia prevalence prediction: an example using the Health and Retirement Survey and the Aging, Demographics, and Memory Study"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-15T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2529941"
+  },
+  {
+    "cristin_project_id": "2529958",
+    "title": {
+      "en": "The Burden of Dementia due to Down Syndrome, Parkinson's Disease, Stroke, and Traumatic Brain Injury: A Systematic Analysis for the Global Burden of Disease Study 2019"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-10T00:00:00.000Z",
+    "end_date": "2021-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2529958"
+  },
+  {
+    "cristin_project_id": "2535280",
+    "title": {
+      "en": "Genome-wide association study and the course of neuropsychiatric symptoms in dementia",
+      "nb": "GWAS studie av forløpet av nevropsykiatriske symptomer ved demens"
+    },
+    "main_language": "en",
+    "start_date": "2020-07-01T00:00:00.000Z",
+    "end_date": "2024-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2535280"
   }
 ]

@@ -1,103 +1,103 @@
 [
   {
-    "cristin_project_id": "2040517",
+    "cristin_project_id": "2054933",
     "title": {
-      "en": "COPS: Comprehensive privacy and security for resilient CPS/IoT"
+      "en": "Global, regional, and national burden of Alzheimer’s disease and other dementias, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016"
     },
     "main_language": "en",
-    "start_date": "2019-10-01T00:00:00.000Z",
-    "end_date": "2023-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2040517"
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2019-06-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2054933"
   },
   {
-    "cristin_project_id": "2040775",
+    "cristin_project_id": "2059279",
     "title": {
-      "nb": "Målstyring innen kriminalitetsforebyggende arbeid i politiet: Prosjektplan",
-      "en": "Management by objectives in police work on crime-prevention"
+      "nb": "“I need you to pick him up.” Next of kin’s experiences with social support in dementia"
     },
     "main_language": "nb",
-    "start_date": "2019-09-01T00:00:00.000Z",
-    "end_date": "2020-01-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2040775"
+    "start_date": "2016-04-25T00:00:00.000Z",
+    "end_date": "2020-08-03T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2059279"
   },
   {
-    "cristin_project_id": "2043386",
+    "cristin_project_id": "2059285",
     "title": {
-      "en": "Developing and Advancing Seasonal Predictability of Arctic Sea ice"
+      "en": "Social support for next of kin of persons with dementia.\r\n\r\nMain research question: What characterizes social support for next of kin of persons with dementia?"
     },
     "main_language": "en",
-    "start_date": "2016-10-01T00:00:00.000Z",
-    "end_date": "2020-09-30T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2043386"
+    "start_date": "2016-09-30T00:00:00.000Z",
+    "end_date": "2020-06-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2059285"
   },
   {
-    "cristin_project_id": "2044491",
+    "cristin_project_id": "2062453",
     "title": {
-      "en": "Digital learning platform in Arctic Biology"
+      "en": "Tailored music therapy for persons with dementia together with a relative"
     },
     "main_language": "en",
-    "start_date": "2018-10-15T00:00:00.000Z",
-    "end_date": "2021-03-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2044491"
+    "start_date": "2016-10-12T00:00:00.000Z",
+    "end_date": "2021-09-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2062453"
   },
   {
-    "cristin_project_id": "2044719",
+    "cristin_project_id": "2493924",
     "title": {
-      "en": "SEACRIFOG - Supporting EU-African Cooperation on Research Infrastructures for Food Security and Greenhouse Gas Observations"
+      "en": "Informal Caregivers and Psychosocial Support: \r\nAnalysis of European Dementia Policy Documents",
+      "nb": "Uformelle omsorgspersoner og psykososial støtte:\r\nAnalyse av europeiske demenspolitiske dokumenter"
     },
     "main_language": "en",
-    "start_date": "2017-03-01T00:00:00.000Z",
-    "end_date": "2020-02-28T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2044719"
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2021-08-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2493924"
   },
   {
-    "cristin_project_id": "2044884",
+    "cristin_project_id": "2497370",
     "title": {
-      "en": "proACT, NEWS and MIG  - significance for patient safety at a Norwegian hospital’"
+      "nb": "Fitness and blood factors in Generation 100 and risk of dementia"
     },
-    "main_language": "en",
-    "start_date": "2019-08-15T00:00:00.000Z",
-    "end_date": "2024-09-01T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2044884"
+    "main_language": "nb",
+    "start_date": "2020-11-01T12:00:00.000Z",
+    "end_date": "2026-12-31T12:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2497370"
   },
   {
-    "cristin_project_id": "2046508",
+    "cristin_project_id": "2505644",
     "title": {
-      "en": "AQUATIC LIFE: Developing Tools for Water Competency Education and Drowning Prevention for Children"
+      "en": "Cognate effects in multilingual dementia"
     },
     "main_language": "en",
-    "start_date": "2017-08-01T00:00:00.000Z",
-    "end_date": "2019-07-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2046508"
+    "start_date": "2018-01-01T00:00:00.000Z",
+    "end_date": "2022-01-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505644"
   },
   {
-    "cristin_project_id": "2047609",
+    "cristin_project_id": "2505956",
     "title": {
-      "en": "A pilot study on safety, feasibility and insulin-promotion by intra-inguinal lymph node injections of glutamic acid decarboxylase (GAD) in patients with LADA type of diabetes."
+      "en": "Constructions of user participation in home-based dementia care [PhD project]"
     },
     "main_language": "en",
-    "start_date": "2020-02-20T00:00:00.000Z",
-    "end_date": "2023-12-31T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2047609"
+    "start_date": "2018-02-01T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2505956"
   },
   {
-    "cristin_project_id": "2049840",
+    "cristin_project_id": "2506970",
     "title": {
-      "en": "Nonlinear dependence and time dynamics in financial markets"
+      "en": "Caring for the caregiver - how to support the informal caregiver to provide care to a home-dwelling older family member suffering from dementia (CARE4ME)"
     },
     "main_language": "en",
-    "start_date": "2017-01-01T00:00:00.000Z",
-    "end_date": "2019-06-30T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2049840"
+    "start_date": "2019-10-18T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2506970"
   },
   {
-    "cristin_project_id": "2050995",
+    "cristin_project_id": "2507159",
     "title": {
-      "en": "A hybrid curriculum in patient safety"
+      "en": "Oral nutrition supplements for patients with dementia: a systematic review"
     },
     "main_language": "en",
-    "start_date": "2020-02-01T00:00:00.000Z",
-    "end_date": "2022-06-30T00:00:00.000Z",
-    "url": "https://api.cristin-test.uio.no/v2/projects/2050995"
+    "start_date": "2017-12-18T00:00:00.000Z",
+    "end_date": "2021-02-01T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2507159"
   }
 ]
