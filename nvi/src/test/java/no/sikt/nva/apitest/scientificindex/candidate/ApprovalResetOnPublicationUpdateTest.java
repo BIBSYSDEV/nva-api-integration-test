@@ -78,6 +78,7 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
     var response = CANDIDATE_FACTORY.awaitAllApprovalsWithStatus(candidate, NEW).jsonPath();
     softly.assertThat(response.getList(APPROVALS_FIELD)).hasSize(2);
     softly.assertThat(response.getList(FINALIZED_BY_FIELD)).containsOnlyNulls();
+    softly.assertThat(response.getList(FINALIZED_DATE_FIELD)).containsOnlyNulls();
     softly.assertThat(response.getList(REASON_FIELD)).containsOnlyNulls();
   }
 
