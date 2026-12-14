@@ -1,0 +1,121 @@
+{
+	"title": {
+		"nb": "<dummy_title_nb>",
+    "en": "<dummy_title_en>"
+	},
+	"coordinating_institution": {
+		"institution": {
+			"cristin_institution_id": "42800095"
+		}
+	},
+	"institutions_responsible_for_research": [
+		{
+			"institution": {
+				"cristin_institution_id": "192"
+			}
+		},
+		{
+			"unit": {
+				"cristin_unit_id": "192.0.0.0"
+			}
+		},
+		{
+			"institution": {
+				"cristin_institution_id": "9200"
+			}
+		}
+	],
+	"main_language": "nb",
+	"start_date": "2015-10-21T12:00:00.000Z",
+	"end_date": "2015-12-23T12:00:00.000Z",
+	"participants": [
+		{
+			"cristin_person_id": "250",
+			"email": "kari@nordmann.no",
+			"roles": [
+				{
+					"role_code": "PRO_PARTICIPANT",
+					"institution": {
+						"cristin_institution_id": "203"
+					}
+				},
+				{
+					"role_code": "PRO_MANAGER",
+					"institution": {
+						"cristin_institution_id": "203"
+					}
+				}
+			]
+		},
+		{
+			"first_name": "Espen",
+			"surname": "Askeladd",
+			"phone": "99887766",
+			"roles": [
+				{
+					"role_code": "PRO_PARTICIPANT",
+					"institution": {
+						"cristin_institution_id": "7480"
+					}
+				}
+			]
+		},
+		{
+			"cristin_person_id": "738",
+			"roles": [
+				{
+					"role_code": "PRO_PARTICIPANT",
+					"unit": {
+						"cristin_unit_id": "192.0.0.0"
+					}
+				}
+			]
+		}
+	],
+	"popular_scientific_summary": {
+		"nb": "Detaljer om pop. vit. sammendrag."
+	},
+	"method": {
+		"nb": "<p>Eksempel på tekst med flere avsnitt.</p><p>Formatert med enkel Html.</p>"
+	},
+	"health_project_type": "DRUGSTUDY",
+	"clinical_trial_phase": "2",
+  "contact_info": {
+      "contact_person": "John Smith",
+      "institution": "NTNU",
+      "email": "John@ntnu.no",
+      "phone": "44332211"
+  },
+  "project_categories": [
+    {
+      "code": "BASICRESEARCH"
+    },
+    {
+      "code": "APPLIEDRESEARCH"
+    }
+  ],
+  "keywords": [
+    {
+      "code": "1200"
+    },
+    {
+      "code": "1204"
+    }
+  ],
+  "project_funding_sources": [
+		{
+			"funding_source_code": "NFR",
+			"project_code": "162783-051"
+		}
+	],
+  "creator": {
+      "cristin_person_id": "12345",
+      "roles": [
+          {
+              "unit": {
+                  "cristin_unit_id": "185.90.0.0"
+              }
+          }
+      ]
+  }
+}
