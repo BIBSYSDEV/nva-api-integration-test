@@ -1,0 +1,170 @@
+[
+  {
+    "code": "EC/FP7",
+    "name": {
+      "en": "EC/FP7"
+    }
+  },
+  {
+    "code": "EC/H2020",
+    "name": {
+      "en": "EC/H2020"
+    }
+  },
+  {
+    "code": "EC/HEU",
+    "name": {
+      "en": "EU – Horizon Europe (EC/HEU)"
+    }
+  },
+  {
+    "code": "EU",
+    "name": {
+      "en": "EU"
+    }
+  },
+  {
+    "code": "NFR",
+    "name": {
+      "en": "Research Council of Norway (RCN)"
+    }
+  },
+  {
+    "code": "TMF",
+    "name": {
+      "en": "Trond Mohn Research Foundation"
+    }
+  },
+  {
+    "code": "AAKRE",
+    "name": {
+      "en": "Erna og Olav Aakres stiftelse"
+    }
+  },
+  {
+    "code": "AAUKF",
+    "name": {
+      "en": "Aust-Agder utviklings- og kompetansefond"
+    }
+  },
+  {
+    "code": "ABELIA",
+    "name": {
+      "en": "Abelia"
+    }
+  },
+  {
+    "code": "ACP",
+    "name": {
+      "en": "Alma Clean Power AS"
+    }
+  },
+  {
+    "code": "AFI",
+    "name": {
+      "en": "Work Research Institute"
+    }
+  },
+  {
+    "code": "AGDERFORSK",
+    "name": {
+      "en": "Agder Research Foundation"
+    }
+  },
+  {
+    "code": "AGRICULTUREANDFOOD",
+    "name": {
+      "en": "Ministry of Agriculture and Food"
+    }
+  },
+  {
+    "code": "AHO",
+    "name": {
+      "en": "The Oslo School of Architecture and Design"
+    }
+  },
+  {
+    "code": "AHUS",
+    "name": {
+      "en": "Akershus University Hospital Trust"
+    }
+  },
+  {
+    "code": "AIRAMBULANCE",
+    "name": {
+      "en": "Norwegian Air Ambulance Foundation"
+    }
+  },
+  {
+    "code": "AKADEMIKERNE",
+    "name": {
+      "en": "The Federation of Norwegian Professional Associations"
+    }
+  },
+  {
+    "code": "AKERBP",
+    "name": {
+      "en": "Aker BP"
+    }
+  },
+  {
+    "code": "ALSNORGE",
+    "name": {
+      "en": "ALS Norge"
+    }
+  },
+  {
+    "code": "AMAP",
+    "name": {
+      "en": "Arctic Monitoring and Assessment Programme"
+    }
+  },
+  {
+    "code": "AMS",
+    "name": {
+      "en": "AMS Aluminium"
+    }
+  },
+  {
+    "code": "ANIMALPROCTECT",
+    "name": {
+      "en": "The Norwegian Animal Protection Alliance's Research Fund"
+    }
+  },
+  {
+    "code": "APO",
+    "name": {
+      "en": "Central Norway Hospital Pharmacies Trust"
+    }
+  },
+  {
+    "code": "APOTEKSØ",
+    "name": {
+      "en": "South Eastern Norway Hospital Pharmacies Regional Health Authority"
+    }
+  },
+  {
+    "code": "APPLY",
+    "name": {
+      "en": "Apply AS"
+    }
+  },
+  {
+    "code": "ARCTICAVENUE",
+    "name": {
+      "en": "Arctic Avenue"
+    }
+  },
+  {
+    "code": "ARCTICCOUNCIL",
+    "name": {
+      "en": "Arctic Council"
+    }
+  },
+  {
+    "code": "ARCUS",
+    "name": {
+      "en": "Arcus ASA"
+    }
+  }
+]
