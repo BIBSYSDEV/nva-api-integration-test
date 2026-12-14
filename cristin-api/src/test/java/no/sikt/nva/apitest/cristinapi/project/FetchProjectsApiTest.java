@@ -2,23 +2,22 @@ package no.sikt.nva.apitest.cristinapi.project;
 
 import static java.net.HttpURLConnection.HTTP_BAD_REQUEST;
 import static java.net.HttpURLConnection.HTTP_OK;
-import java.util.Map;
-import java.util.stream.Stream;
-
-import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.params.ParameterizedTest;
-import org.junit.jupiter.params.provider.Arguments;
-import static org.junit.jupiter.params.provider.Arguments.argumentSet;
-import org.junit.jupiter.params.provider.MethodSource;
-
-import io.qameta.allure.Description;
 import static net.javacrumbs.jsonunit.assertj.JsonAssertions.assertThatJson;
 import static net.javacrumbs.jsonunit.core.Option.IGNORING_ARRAY_ORDER;
 import static net.javacrumbs.jsonunit.core.Option.IGNORING_EXTRA_ARRAY_ITEMS;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.PROJECTS_BASE_PATH;
+import static org.junit.jupiter.params.provider.Arguments.argumentSet;
+
+import io.qameta.allure.Description;
+import java.util.Map;
+import java.util.stream.Stream;
+import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.Arguments;
+import org.junit.jupiter.params.provider.MethodSource;
 
 @DisplayName("GET " + PROJECTS_BASE_PATH + "?{parameters}")
 class FetchProjectsApiTest extends CristinApiTestBase {
@@ -89,7 +88,8 @@ class FetchProjectsApiTest extends CristinApiTestBase {
   }
 
   private static Stream<Arguments> fetchProjectsParametersProvider() {
-    return Stream.of(argumentSet(ID, Map.of(ID, "539326"), "id_response.json"),
+    return Stream.of(
+        argumentSet(ID, Map.of(ID, "539326"), "id_response.json"),
         argumentSet(TITLE, Map.of(TITLE, DEMENTIA), "title_response.json"),
         argumentSet(INSTITUTION, Map.of(INSTITUTION, "7502"), "institution_response.json"),
         argumentSet(
@@ -106,7 +106,8 @@ class FetchProjectsApiTest extends CristinApiTestBase {
             "participant_name_response.json"),
         argumentSet(
             PARTICIPANT + "(id)", Map.of(PARTICIPANT, "3583"), "participant_id_response.json"),
-        argumentSet(PARTICIPATING_ORG_FACET,
+        argumentSet(
+            PARTICIPATING_ORG_FACET,
             Map.of(PARTICIPATING_ORG_FACET, NMBU_INSTITUTION_ID),
             "participating_facet_response.json"),
         argumentSet(
