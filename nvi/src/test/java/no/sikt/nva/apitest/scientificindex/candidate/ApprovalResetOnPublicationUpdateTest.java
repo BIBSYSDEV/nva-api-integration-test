@@ -171,11 +171,6 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
     softly.assertThat(response.getList(REASON_FIELD)).containsOnlyNulls();
   }
 
-  private static String approvalField(Affiliation institution, String field) {
-    return "approvals.find { it.institutionId == '%s' }.%s"
-        .formatted(institution.getValue(), field);
-  }
-
   /**
    * A change that does not affect creators, points, channel, type or year keeps every approval. The
    * title is changed together with each change, so the test can wait until the candidate is indexed
@@ -244,6 +239,11 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
         .statusCode(HTTP_OK);
     updateApprovalStatus(UIS_NVI_CURATOR, candidate, APPROVED).then().statusCode(HTTP_OK);
     return candidate;
+  }
+
+  private static String approvalField(Affiliation institution, String field) {
+    return "approvals.find { it.institutionId == '%s' }.%s"
+        .formatted(institution.getValue(), field);
   }
 
   private static void updateCreators(NviCandidate candidate, List<Contributor> creators) {
