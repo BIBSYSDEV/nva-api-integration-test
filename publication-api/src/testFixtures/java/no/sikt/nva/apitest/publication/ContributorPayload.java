@@ -19,7 +19,7 @@ public record ContributorPayload(
         "Contributor",
         sequence,
         new RoleType(contributor.role().getValue()),
-        Identity.verified(user),
+        contributor.verified() ? Identity.verified(user) : Identity.unverified(user),
         user.affiliations().stream().map(Organization::withId).toList(),
         false);
   }
@@ -30,6 +30,10 @@ public record ContributorPayload(
 
     public static Identity verified(User user) {
       return new Identity("Identity", user.cristinUri(), "Verified", user.name());
+    }
+
+    public static Identity unverified(User user) {
+      return new Identity("Identity", null, "NotVerified", user.name());
     }
   }
 
