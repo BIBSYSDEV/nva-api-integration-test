@@ -59,7 +59,7 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
   private static final String FIRST_DAY = "1";
   private static final String SECOND_DAY = "2";
   private static final String APPROVALS_FIELD = "approvals";
-  private static final String STATUS_FIELD = "approvals.status";
+  private static final String STATUS = "status";
   private static final String FINALIZED_BY_FIELD = "approvals.finalizedBy";
   private static final String FINALIZED_DATE_FIELD = "approvals.finalizedDate";
   private static final String REASON_FIELD = "approvals.reason";
@@ -201,9 +201,9 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
             .fetchCandidateByPublicationIdentifier(
                 UIB_NVI_CURATOR, candidate.publicationIdentifier())
             .jsonPath();
-    softly
-        .assertThat(response.getList(STATUS_FIELD, String.class))
-        .containsExactlyInAnyOrder(REJECTED, APPROVED);
+    softly.assertThat(response.getString(approvalField(UIB, STATUS))).isEqualTo(REJECTED);
+    softly.assertThat(response.getString(approvalField(UIB, REASON))).isEqualTo(REJECTION_REASON);
+    softly.assertThat(response.getString(approvalField(UIS, STATUS))).isEqualTo(APPROVED);
     softly.assertThat(response.getList(FINALIZED_BY_FIELD)).hasSize(2).doesNotContainNull();
   }
 

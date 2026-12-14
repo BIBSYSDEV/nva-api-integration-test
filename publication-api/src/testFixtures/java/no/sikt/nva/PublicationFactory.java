@@ -124,9 +124,10 @@ public class PublicationFactory {
 
   /** Replaces the contributors of the publication and keeps everything else. */
   public void updateContributors(User user, String identifier, List<Contributor> contributors) {
-    var publication = fetchPublication(user, identifier);
-    entityDescriptionOf(publication).put(CONTRIBUTORS, createContributors(contributors));
-    updatePublication(user, publication);
+    updateEntityDescription(
+        user,
+        identifier,
+        entityDescription -> entityDescription.put(CONTRIBUTORS, createContributors(contributors)));
   }
 
   /**
