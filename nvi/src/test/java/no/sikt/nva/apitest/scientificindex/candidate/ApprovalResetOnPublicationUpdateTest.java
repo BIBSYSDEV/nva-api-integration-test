@@ -172,6 +172,26 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
   }
 
   /**
+   * A creator who moves to another institution removes the approval of the old institution and
+   * gives the new institution a new one. The number of creator shares is the same, so the third
+   * institution has the same creators and the same points, and keeps its decision.
+   */
+  @Test
+  @DisplayName("Creator moved to another institution keeps the approval of the others")
+  @Description
+  void shouldKeepApprovalOfOtherInstitutionWhenCreatorMovesToNewInstitution(SoftAssertions softly) {
+    var candidate = createCandidateDecidedByBothInstitutions();
+    var creatorMovedToOsloMet = UIB_CREATOR.copy().withAffiliations(OSLO_MET).build();
+
+    updateCreators(candidate, List.of(asCreator(creatorMovedToOsloMet), asCreator(UIS_CREATOR)));
+
+    var expectedStatuses = Map.of(UIS.getValue(), APPROVED, OSLO_MET.getValue(), NEW);
+    var response = CANDIDATE_FACTORY.awaitApprovalStatuses(candidate, expectedStatuses).jsonPath();
+    softly.assertThat(response.getString(approvalField(UIS, FINALIZED_BY))).isNotNull();
+    softly.assertThat(response.getString(approvalField(OSLO_MET, FINALIZED_BY))).isNull();
+  }
+
+  /**
    * A change that does not affect creators, points, channel, type or year keeps every approval. The
    * title is changed together with each change, so the test can wait until the candidate is indexed
    * with the new title and know that the update has been evaluated.
