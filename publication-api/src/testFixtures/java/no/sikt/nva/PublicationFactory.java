@@ -39,6 +39,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.Callable;
+import java.util.function.Consumer;
 import java.util.stream.IntStream;
 import no.sikt.Category;
 import no.sikt.Contributor;
@@ -110,6 +111,14 @@ public class PublicationFactory {
   public void updatePublicationType(User user, String identifier, Category category) {
     var publication = fetchPublication(user, identifier);
     publicationInstanceOf(publication).put(TYPE, category.getValue());
+    updatePublication(user, publication);
+  }
+
+  /** Applies the change to the entity description of the publication and keeps everything else. */
+  public void updateEntityDescription(
+      User user, String identifier, Consumer<Map<String, Object>> change) {
+    var publication = fetchPublication(user, identifier);
+    change.accept(entityDescriptionOf(publication));
     updatePublication(user, publication);
   }
 
@@ -436,7 +445,7 @@ public class PublicationFactory {
     return (Map<String, Object>) publication.get(ENTITY_DESCRIPTION_FIELD);
   }
 
-  private List<ContributorPayload> createContributors(List<Contributor> contributors) {
+  public List<ContributorPayload> createContributors(List<Contributor> contributors) {
     return IntStream.range(0, contributors.size())
         .mapToObj(index -> ContributorPayload.from(contributors.get(index), index + 1))
         .toList();

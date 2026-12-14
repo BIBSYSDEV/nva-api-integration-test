@@ -10,6 +10,7 @@ import static no.sikt.Contributor.asUnverifiedCreator;
 import static no.sikt.nva.apitest.base.Affiliation.OSLO_MET;
 import static no.sikt.nva.apitest.base.Affiliation.UIB;
 import static no.sikt.nva.apitest.base.Affiliation.UIS;
+import static no.sikt.nva.apitest.base.CurrentTimeConstants.CURRENT_DAY;
 import static no.sikt.nva.apitest.base.UserFixtures.OSLO_MET_CREATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CONTRIBUTOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
@@ -17,6 +18,7 @@ import static no.sikt.nva.apitest.base.UserFixtures.UIB_NVI_CURATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_PUBLISHING_CURATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIS_CREATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIS_NVI_CURATOR;
+import static no.sikt.nva.apitest.publication.PublicationFields.CONTRIBUTORS;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.APPROVED;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.NEW;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.PENDING;
@@ -27,6 +29,7 @@ import static org.junit.jupiter.params.provider.Arguments.argumentSet;
 import io.qameta.allure.Description;
 import java.util.List;
 import java.util.Map;
+import java.util.function.Consumer;
 import java.util.stream.Stream;
 import no.sikt.Category;
 import no.sikt.Contributor;
@@ -50,7 +53,13 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
   private static final String FINALIZED_BY = "finalizedBy";
   private static final String FINALIZED_DATE = "finalizedDate";
   private static final String REASON = "reason";
+  private static final String MAIN_TITLE = "mainTitle";
+  private static final String PUBLICATION_DATE = "publicationDate";
+  private static final String DAY = "day";
+  private static final String FIRST_DAY = "1";
+  private static final String SECOND_DAY = "2";
   private static final String APPROVALS_FIELD = "approvals";
+  private static final String STATUS_FIELD = "approvals.status";
   private static final String FINALIZED_BY_FIELD = "approvals.finalizedBy";
   private static final String FINALIZED_DATE_FIELD = "approvals.finalizedDate";
   private static final String REASON_FIELD = "approvals.reason";
@@ -165,6 +174,61 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
   private static String approvalField(Affiliation institution, String field) {
     return "approvals.find { it.institutionId == '%s' }.%s"
         .formatted(institution.getValue(), field);
+  }
+
+  /**
+   * A change that does not affect creators, points, channel, type or year keeps every approval. The
+   * title is changed together with each change, so the test can wait until the candidate is indexed
+   * with the new title and know that the update has been evaluated.
+   */
+  @ParameterizedTest
+  @MethodSource("unrelatedChangeProvider")
+  @DisplayName("Change that does not affect NVI keeps all approvals")
+  @Description
+  void shouldKeepApprovalsWhenChangeDoesNotAffectNvi(
+      Consumer<Map<String, Object>> change, SoftAssertions softly) {
+    var candidate = createCandidateDecidedByBothInstitutions();
+    var updatedTitle = title();
+
+    PUBLICATION_FACTORY.updateEntityDescription(
+        UIB_PUBLISHING_CURATOR,
+        candidate.publicationIdentifier(),
+        change.andThen(entityDescription -> entityDescription.put(MAIN_TITLE, updatedTitle)));
+    CANDIDATE_FACTORY.awaitIndexedTitle(UIB_NVI_CURATOR, candidate, updatedTitle);
+
+    var response =
+        CANDIDATE_FACTORY
+            .fetchCandidateByPublicationIdentifier(
+                UIB_NVI_CURATOR, candidate.publicationIdentifier())
+            .jsonPath();
+    softly
+        .assertThat(response.getList(STATUS_FIELD, String.class))
+        .containsExactlyInAnyOrder(REJECTED, APPROVED);
+    softly.assertThat(response.getList(FINALIZED_BY_FIELD)).hasSize(2).doesNotContainNull();
+  }
+
+  private static Stream<Arguments> unrelatedChangeProvider() {
+    return Stream.of(
+        unrelatedChange("Only the title", entityDescription -> {}),
+        unrelatedChange(
+            "Publication day within the same year",
+            ApprovalResetOnPublicationUpdateTest::changePublicationDay),
+        unrelatedChange(
+            "Order of the creators", ApprovalResetOnPublicationUpdateTest::swapCreators));
+  }
+
+  private static Arguments unrelatedChange(String name, Consumer<Map<String, Object>> change) {
+    return argumentSet(name, change);
+  }
+
+  private static void changePublicationDay(Map<String, Object> entityDescription) {
+    var publicationDate = (Map<String, Object>) entityDescription.get(PUBLICATION_DATE);
+    publicationDate.put(DAY, FIRST_DAY.equals(CURRENT_DAY) ? SECOND_DAY : FIRST_DAY);
+  }
+
+  private static void swapCreators(Map<String, Object> entityDescription) {
+    var swappedCreators = List.of(asCreator(UIS_CREATOR), asCreator(UIB_CREATOR));
+    entityDescription.put(CONTRIBUTORS, PUBLICATION_FACTORY.createContributors(swappedCreators));
   }
 
   private static NviCandidate createCandidateDecidedByBothInstitutions() {
