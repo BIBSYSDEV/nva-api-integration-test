@@ -8,6 +8,8 @@ public final class CristinServicePaths {
   public static final String PERSON_LOOKUP_PATH = PERSON_BASE_PATH + "/identityNumber";
   public static final String PERSON_EMPLOYMENTS_PATH =
       PERSON_BASE_PATH + "/{identifier}/employment";
+  public static final String PERSON_EMPLOYMENT_PATH =
+      PERSON_EMPLOYMENTS_PATH + "/{employmentIdentifier}";
 
   private CristinServicePaths() {}
 }
