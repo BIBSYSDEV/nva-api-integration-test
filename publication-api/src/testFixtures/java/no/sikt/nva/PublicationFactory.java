@@ -93,20 +93,6 @@ public class PublicationFactory {
         .response();
   }
 
-  /** Fetches the publication as a payload that can be changed and sent back as an update. */
-  public Map<String, Object> fetchPublication(User user, String identifier) {
-    Map<String, Object> publication =
-        givenAuthenticatedJsonRequestAsUser(user)
-            .get(publicationPath(identifier))
-            .then()
-            .statusCode(HTTP_OK)
-            .extract()
-            .jsonPath()
-            .getMap("");
-    publication.remove(CONTEXT_FIELD);
-    return publication;
-  }
-
   /** Changes the publication type and keeps everything else, including the channel. */
   public void updatePublicationType(User user, String identifier, Category category) {
     var publication = fetchPublication(user, identifier);
@@ -435,6 +421,20 @@ public class PublicationFactory {
     return response.getStatusCode() == HTTP_OK
         ? response.jsonPath().getString(STATUS_FIELD)
         : "HTTP " + response.getStatusCode();
+  }
+
+  /** Fetches the publication as a payload that can be changed and sent back as an update. */
+  private Map<String, Object> fetchPublication(User user, String identifier) {
+    Map<String, Object> publication =
+        givenAuthenticatedJsonRequestAsUser(user)
+            .get(publicationPath(identifier))
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .jsonPath()
+            .getMap("");
+    publication.remove(CONTEXT_FIELD);
+    return publication;
   }
 
   private static Map<String, Object> publicationInstanceOf(Map<String, Object> publication) {
