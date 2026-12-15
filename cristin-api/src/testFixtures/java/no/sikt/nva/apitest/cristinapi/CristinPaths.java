@@ -26,7 +26,7 @@ public final class CristinPaths {
   public static final String KEYWORDS_PATH = "/keywords";
   public static final String KEYWORD_PATH = KEYWORDS_PATH + ID_PARAM;
 
-  public static final String FUNDINGS_SOURCES_PATH = "fundings/sources";
+  public static final String FUNDINGS_SOURCES_PATH = "/fundings/sources";
 
   private CristinPaths() {}
 }

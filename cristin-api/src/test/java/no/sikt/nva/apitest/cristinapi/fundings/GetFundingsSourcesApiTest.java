@@ -2,6 +2,7 @@ package no.sikt.nva.apitest.cristinapi.fundings;
 
 import static java.net.HttpURLConnection.HTTP_OK;
 import static net.javacrumbs.jsonunit.assertj.JsonAssertions.assertThatJson;
+import static net.javacrumbs.jsonunit.core.Option.IGNORING_ARRAY_ORDER;
 import static net.javacrumbs.jsonunit.core.Option.IGNORING_EXTRA_ARRAY_ITEMS;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.FUNDINGS_SOURCES_PATH;
@@ -22,6 +23,7 @@ class GetFundingsSourcesApiTest extends CristinApiTestBase {
 
     var fundingSourcesResponse =
         givenUnauthenticatedJsonRequest()
+            .queryParam("lang", "nb")
             .when()
             .get(FUNDINGS_SOURCES_PATH)
             .then()
@@ -29,9 +31,9 @@ class GetFundingsSourcesApiTest extends CristinApiTestBase {
             .extract()
             .asString();
 
-    var expectedFundingSources = readResourceFileAsString("fundings_sources.json");
+    var expectedFundingSources = readResourceFileAsString("fundings/sources.json");
     assertThatJson(fundingSourcesResponse)
-        .when(IGNORING_EXTRA_ARRAY_ITEMS)
+        .when(IGNORING_EXTRA_ARRAY_ITEMS, IGNORING_ARRAY_ORDER)
         .isEqualTo(expectedFundingSources);
   }
 }
