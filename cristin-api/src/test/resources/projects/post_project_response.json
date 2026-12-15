@@ -1,0 +1,234 @@
+{
+  "warnings": [
+      "Validation warning: Duplicate institution_responsible_for_research: 192 = 192.0.0.0. Saving only one."
+  ],
+  "publishable": true,
+  "published": true,
+  "title": {
+      "nb": "<dummy_title_nb>",
+      "en": "<dummy_title_en>"
+  },
+  "main_language": "nb",
+  "start_date": "2015-10-21T12:00:00.000Z",
+  "end_date": "2015-12-23T12:00:00.000Z",
+  "status": "CONCLUDED",
+  "coordinating_institution": {
+      "institution": {
+          "cristin_institution_id": "42800095",
+          "institution_name": {
+              "nb": "Baguio Arts Theological College"
+          },
+          "url": "https://api.cristin-test.uio.no/v2/institutions/42800095"
+      },
+      "unit": {
+          "cristin_unit_id": "42800095.0.0.0",
+          "unit_name": {
+              "nb": "Baguio Arts Theological College"
+          },
+          "url": "https://api.cristin-test.uio.no/v2/units/42800095.0.0.0"
+      }
+  },
+  "languages": [
+      {
+          "code": "en",
+          "name": {
+              "en": "English"
+          }
+      },
+      {
+          "code": "nb",
+          "name": {
+              "en": "Norwegian, bokmål"
+          }
+      }
+  ],
+  "institutions_responsible_for_research": [
+      {
+          "institution": {
+              "cristin_institution_id": "192",
+              "institution_name": {
+                  "en": "Norwegian University of Life Sciences"
+              },
+              "url": "https://api.cristin-test.uio.no/v2/institutions/192"
+          },
+          "unit": {
+              "cristin_unit_id": "192.0.0.0",
+              "unit_name": {
+                  "en": "Norwegian University of Life Sciences"
+              },
+              "url": "https://api.cristin-test.uio.no/v2/units/192.0.0.0"
+          }
+      },
+      {
+          "institution": {
+              "cristin_institution_id": "9200",
+              "institution_name": {
+                  "en": "Cristin"
+              },
+              "url": "https://api.cristin-test.uio.no/v2/institutions/9200"
+          },
+          "unit": {
+              "cristin_unit_id": "9200.0.0.0",
+              "unit_name": {
+                  "en": "Cristin"
+              },
+              "url": "https://api.cristin-test.uio.no/v2/units/9200.0.0.0"
+          }
+      }
+  ],
+  "project_funding_sources": [
+      {
+          "funding_source_code": "NFR",
+          "project_code": "162783-051",
+          "funding_source_name": {
+              "en": "Research Council of Norway (RCN)"
+          }
+      }
+  ],
+  "contact_info": {
+      "contact_person": "John Smith",
+      "institution": "NTNU",
+      "email": "John@ntnu.no",
+      "phone": "44332211"
+  },
+  "participants": [
+      {
+          "cristin_person_id": "250",
+          "first_name": "Patrick",
+          "surname": "Diemling",
+          "email": "kari@nordmann.no",
+          "url": "https://api.cristin-test.uio.no/v2/persons/250",
+          "roles": [
+              {
+                  "role_code": "PRO_MANAGER",
+                  "institution": {
+                      "cristin_institution_id": "203",
+                      "institution_name": {
+                          "en": "Western Norway University of Applied Sciences"
+                      }
+                  },
+                  "unit": {
+                      "cristin_unit_id": "203.0.0.0",
+                      "unit_name": {
+                          "en": "Western Norway University of Applied Sciences"
+                      }
+                  }
+              },
+              {
+                  "role_code": "PRO_PARTICIPANT",
+                  "institution": {
+                      "cristin_institution_id": "203",
+                      "institution_name": {
+                          "en": "Western Norway University of Applied Sciences"
+                      }
+                  },
+                  "unit": {
+                      "cristin_unit_id": "203.0.0.0",
+                      "unit_name": {
+                          "en": "Western Norway University of Applied Sciences"
+                      }
+                  }
+              }
+          ],
+          "identified_cristin_person": true
+      },
+      {
+          "first_name": "Espen",
+          "surname": "Askeladd",
+          "roles": [
+              {
+                  "role_code": "PRO_PARTICIPANT",
+                  "institution": {
+                      "cristin_institution_id": "7480",
+                      "institution_name": {
+                          "en": "Telemark Research Institute"
+                      }
+                  },
+                  "unit": {
+                      "cristin_unit_id": "7480.0.0.0",
+                      "unit_name": {
+                          "en": "Telemark Research Institute"
+                      }
+                  }
+              }
+          ],
+          "identified_cristin_person": false
+      },
+      {
+          "cristin_person_id": "738",
+          "first_name": "Daniel",
+          "surname": "Sachse",
+          "url": "https://api.cristin-test.uio.no/v2/persons/738",
+          "roles": [
+              {
+                  "role_code": "PRO_PARTICIPANT",
+                  "institution": {
+                      "cristin_institution_id": "192",
+                      "institution_name": {
+                          "en": "Norwegian University of Life Sciences"
+                      }
+                  },
+                  "unit": {
+                      "cristin_unit_id": "192.0.0.0",
+                      "unit_name": {
+                          "en": "Norwegian University of Life Sciences"
+                      }
+                  }
+              }
+          ],
+          "identified_cristin_person": true
+      }
+  ],
+  "popular_scientific_summary": {
+      "nb": "Detaljer om pop. vit. sammendrag."
+  },
+  "method": {
+      "nb": "<p>Eksempel på tekst med flere avsnitt.</p><p>Formatert med enkel Html.</p>"
+  },
+  "project_categories": [
+      {
+          "code": "APPLIEDRESEARCH",
+          "name": {
+              "en": "Applied Research"
+          }
+      },
+      {
+          "code": "BASICRESEARCH",
+          "name": {
+              "en": "Basic Research"
+          }
+      }
+  ],
+  "keywords": [
+      {
+          "code": "1200",
+          "name": {
+              "en": "Astrophysics"
+          }
+      },
+      {
+          "code": "1204",
+          "name": {
+              "en": "Biblical studies Old Testament"
+          }
+      }
+  ],
+  "health_project_type": "DRUGSTUDY",
+  "health_project_type_name": {
+      "en": "Drug study"
+  },
+  "clinical_trial_phase": "2",
+  "creator": {
+      "cristin_person_id": "12345",
+      "first_name": "Tor Inge",
+      "surname": "Kristianslund",
+      "roles": [
+          {
+              "unit": {
+                  "cristin_unit_id": "185.90.0.0"
+              }
+          }
+      ],
+      "identified_cristin_person": true
+  }
+}
