@@ -39,6 +39,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.Callable;
+import java.util.function.Consumer;
 import java.util.stream.IntStream;
 import no.sikt.Category;
 import no.sikt.Contributor;
@@ -92,20 +93,6 @@ public class PublicationFactory {
         .response();
   }
 
-  /** Fetches the publication as a payload that can be changed and sent back as an update. */
-  public Map<String, Object> fetchPublication(User user, String identifier) {
-    Map<String, Object> publication =
-        givenAuthenticatedJsonRequestAsUser(user)
-            .get(publicationPath(identifier))
-            .then()
-            .statusCode(HTTP_OK)
-            .extract()
-            .jsonPath()
-            .getMap("");
-    publication.remove(CONTEXT_FIELD);
-    return publication;
-  }
-
   /** Changes the publication type and keeps everything else, including the channel. */
   public void updatePublicationType(User user, String identifier, Category category) {
     var publication = fetchPublication(user, identifier);
@@ -113,11 +100,20 @@ public class PublicationFactory {
     updatePublication(user, publication);
   }
 
+  /** Applies the change to the entity description of the publication and keeps everything else. */
+  public void updateEntityDescription(
+      User user, String identifier, Consumer<Map<String, Object>> change) {
+    var publication = fetchPublication(user, identifier);
+    change.accept(entityDescriptionOf(publication));
+    updatePublication(user, publication);
+  }
+
   /** Replaces the contributors of the publication and keeps everything else. */
   public void updateContributors(User user, String identifier, List<Contributor> contributors) {
-    var publication = fetchPublication(user, identifier);
-    entityDescriptionOf(publication).put(CONTRIBUTORS, createContributors(contributors));
-    updatePublication(user, publication);
+    updateEntityDescription(
+        user,
+        identifier,
+        entityDescription -> entityDescription.put(CONTRIBUTORS, createContributors(contributors)));
   }
 
   /**
@@ -427,6 +423,20 @@ public class PublicationFactory {
         : "HTTP " + response.getStatusCode();
   }
 
+  /** Fetches the publication as a payload that can be changed and sent back as an update. */
+  private Map<String, Object> fetchPublication(User user, String identifier) {
+    Map<String, Object> publication =
+        givenAuthenticatedJsonRequestAsUser(user)
+            .get(publicationPath(identifier))
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .jsonPath()
+            .getMap("");
+    publication.remove(CONTEXT_FIELD);
+    return publication;
+  }
+
   private static Map<String, Object> publicationInstanceOf(Map<String, Object> publication) {
     var reference = (Map<String, Object>) entityDescriptionOf(publication).get(REFERENCE);
     return (Map<String, Object>) reference.get(PUBLICATION_INSTANCE);
@@ -436,7 +446,7 @@ public class PublicationFactory {
     return (Map<String, Object>) publication.get(ENTITY_DESCRIPTION_FIELD);
   }
 
-  private List<ContributorPayload> createContributors(List<Contributor> contributors) {
+  public List<ContributorPayload> createContributors(List<Contributor> contributors) {
     return IntStream.range(0, contributors.size())
         .mapToObj(index -> ContributorPayload.from(contributors.get(index), index + 1))
         .toList();

@@ -114,6 +114,23 @@ public class NviCandidateFactory {
   }
 
   /**
+   * Polls the candidate search until the candidate is indexed with the given title. The index is
+   * updated after the candidate is re-evaluated, so this shows that a publication update which set
+   * that title has been evaluated.
+   *
+   * @return the settled search response
+   */
+  public Response awaitIndexedTitle(User curator, NviCandidate candidate, String title) {
+    return pollUntil(
+        CANDIDATE_INDEXING_TIMEOUT,
+        searchCandidatesRequest(curator, title),
+        settledWhen(
+            "indexed title",
+            title,
+            response -> indexedTitleOf(response, candidate.publicationId())));
+  }
+
+  /**
    * Polls until every approval on the candidate has the expected status, since the candidate is
    * re-evaluated asynchronously after the publication is updated.
    *
@@ -211,6 +228,13 @@ public class NviCandidateFactory {
   private static Object approvalStatusesOf(Response response) {
     return response.statusCode() == HttpURLConnection.HTTP_OK
         ? Set.copyOf(response.jsonPath().getList("approvals.status", String.class))
+        : "HTTP " + response.statusCode();
+  }
+
+  private static Object indexedTitleOf(Response response, String publicationId) {
+    var titlePath = indexedCandidateByPublicationId(publicationId) + "?.publicationDetails?.title";
+    return response.statusCode() == HttpURLConnection.HTTP_OK
+        ? response.jsonPath().getString(titlePath)
         : "HTTP " + response.statusCode();
   }
 
