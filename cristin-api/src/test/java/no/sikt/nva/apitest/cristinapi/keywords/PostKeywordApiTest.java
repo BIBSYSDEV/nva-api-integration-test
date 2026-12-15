@@ -14,6 +14,7 @@ import java.util.Map;
 import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
 import org.assertj.core.api.SoftAssertions;
 import org.assertj.core.api.junit.jupiter.SoftAssertionsExtension;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -22,9 +23,9 @@ import org.junit.jupiter.api.extension.ExtendWith;
 @ExtendWith(SoftAssertionsExtension.class)
 class PostKeywordApiTest extends CristinApiTestBase {
 
-  /** Creates keyword and returns status {@code 200 Ok} */
+  /** Creates keyword and returns status {@code 201 Created} */
   @Test
-  // @Disabled("Disabled to avoid creating too many keywords in Cristin test")
+  @Disabled("Disabled to avoid creating too many keywords in Cristin test")
   @DisplayName("Creates keyword")
   @Description
   void shouldCreateKeyword(SoftAssertions softly) {
