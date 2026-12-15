@@ -133,10 +133,8 @@
           "identified_cristin_person": true
       },
       {
-          "cristin_person_id": "1862523",
           "first_name": "Espen",
           "surname": "Askeladd",
-          "url": "https://api.cristin-test.uio.no/v2/persons/1862523",
           "roles": [
               {
                   "role_code": "PRO_PARTICIPANT",

@@ -17,6 +17,7 @@ import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
+@DisplayName("POST " + PROJECTS_BASE_PATH)
 class PostProjectApiTest extends CristinApiTestBase {
 
   private static final String DUMMY_TITLE_EN = "<dummy_title_en>";
@@ -25,7 +26,7 @@ class PostProjectApiTest extends CristinApiTestBase {
 
   /** Creates a new project and returns status {@code 201 Created} */
   @Test
-  @Disabled("Disabled to avoid creating too many projecs in cristin test.")
+  @Disabled("Disabled to avoid creating too many projects in cristin test.")
   @DisplayName("Creates a new project")
   @Description
   void shouldCreateProject() {
