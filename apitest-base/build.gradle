@@ -30,7 +30,7 @@ dependencies {
     testFixturesImplementation(nvaCatalog.junit.jupiter.api)
     testFixturesImplementation(nvaCatalog.slf4j.api)
     testFixturesRuntimeOnly(libs.allure.java.commons)
-    testFixturesRuntimeOnly(libs.allure.junit5)
+    testFixturesRuntimeOnly(libs.allure.jupiter)
     testFixturesRuntimeOnly(nvaCatalog.junit.jupiter.engine)
     testFixturesRuntimeOnly(nvaCatalog.junit.platform.launcher)
     testFixturesRuntimeOnly(nvaCatalog.log4j.core)

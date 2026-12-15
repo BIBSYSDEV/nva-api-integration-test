@@ -14,7 +14,7 @@ dependencies {
     testImplementation(nvaCatalog.assertj.core)
     testImplementation(nvaCatalog.junit.jupiter.api)
     testImplementation(nvaCatalog.junit.jupiter.params)
-    testRuntimeOnly(libs.allure.junit5)
+    testRuntimeOnly(libs.allure.jupiter)
     testRuntimeOnly(nvaCatalog.junit.jupiter.engine)
     testRuntimeOnly(nvaCatalog.junit.platform.launcher)
 }
