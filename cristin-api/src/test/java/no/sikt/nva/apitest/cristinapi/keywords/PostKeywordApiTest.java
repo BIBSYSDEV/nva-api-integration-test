@@ -23,6 +23,8 @@ import org.junit.jupiter.api.extension.ExtendWith;
 @ExtendWith(SoftAssertionsExtension.class)
 class PostKeywordApiTest extends CristinApiTestBase {
 
+  private static final String CURRENT_TIME = Long.toString(System.currentTimeMillis());
+
   /** Creates keyword and returns status {@code 201 Created} */
   @Test
   @Disabled("Disabled to avoid creating too many keywords in Cristin test")
@@ -30,14 +32,9 @@ class PostKeywordApiTest extends CristinApiTestBase {
   @Description
   void shouldCreateKeyword(SoftAssertions softly) {
 
-    var payload =
-        Map.of(
-            NAME,
-            Map.of(
-                "en",
-                "Api test english " + System.currentTimeMillis(),
-                "nb",
-                "Api test norsk bokmål " + System.currentTimeMillis()));
+    var keywordEn = "Api test english " + CURRENT_TIME;
+    var keywordNb = "Api test norsk bokmål " + CURRENT_TIME;
+    var payload = Map.of(NAME, Map.of("en", keywordEn, "nb", keywordNb));
 
     var createKeywordResponse =
         givenAuthenticatedCristinJsonRequest()
@@ -62,8 +59,8 @@ class PostKeywordApiTest extends CristinApiTestBase {
             .extract()
             .jsonPath();
 
-    softly.assertThat(keywordResponse.getString("name.en")).startsWith("Api test english");
-    softly.assertThat(keywordResponse.getString("name.nb")).startsWith("Api test norsk bokmål");
+    softly.assertThat(keywordResponse.getString("name.en")).isEqualTo(keywordEn);
+    softly.assertThat(keywordResponse.getString("name.nb")).isEqualTo(keywordNb);
   }
 
   /** Invalid payload returns status {@code 400 Bad Request} */

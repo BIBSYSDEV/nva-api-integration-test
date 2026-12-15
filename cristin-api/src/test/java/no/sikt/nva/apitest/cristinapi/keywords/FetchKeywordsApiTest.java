@@ -50,11 +50,11 @@ class FetchKeywordsApiTest extends CristinApiTestBase {
         argumentSet(NAME, Map.of(NAME, FOO), "keywords_response.json"),
         argumentSet(
             NAME + LABEL_SEPARATOR + PER_PAGE,
-            Map.of(NAME, FOO, PER_PAGE, 10),
+            Map.of(NAME, FOO, PER_PAGE, "10"),
             "keywords_per_page_response.json"),
         argumentSet(
             NAME + LABEL_SEPARATOR + PER_PAGE + LABEL_SEPARATOR + PAGE + " = 2",
-            Map.of(NAME, FOO, PER_PAGE, 10, PAGE, 2),
+            Map.of(NAME, FOO, PER_PAGE, "10", PAGE, "2"),
             "keywords_per_page_page_2_response.json"),
         argumentSet(
             NAME + LABEL_SEPARATOR + LANG + " = 'nb'",
