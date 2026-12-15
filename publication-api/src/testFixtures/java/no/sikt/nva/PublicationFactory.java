@@ -113,6 +113,13 @@ public class PublicationFactory {
     updatePublication(user, publication);
   }
 
+  /** Replaces the contributors of the publication and keeps everything else. */
+  public void updateContributors(User user, String identifier, List<Contributor> contributors) {
+    var publication = fetchPublication(user, identifier);
+    entityDescriptionOf(publication).put(CONTRIBUTORS, createContributors(contributors));
+    updatePublication(user, publication);
+  }
+
   /**
    * Creates a published publication of the given category with default UIB users, handling
    * category-specific requirements: chapters get a containing anthology and degrees are created and
@@ -421,9 +428,12 @@ public class PublicationFactory {
   }
 
   private static Map<String, Object> publicationInstanceOf(Map<String, Object> publication) {
-    var entityDescription = (Map<String, Object>) publication.get(ENTITY_DESCRIPTION_FIELD);
-    var reference = (Map<String, Object>) entityDescription.get(REFERENCE);
+    var reference = (Map<String, Object>) entityDescriptionOf(publication).get(REFERENCE);
     return (Map<String, Object>) reference.get(PUBLICATION_INSTANCE);
+  }
+
+  private static Map<String, Object> entityDescriptionOf(Map<String, Object> publication) {
+    return (Map<String, Object>) publication.get(ENTITY_DESCRIPTION_FIELD);
   }
 
   private List<ContributorPayload> createContributors(List<Contributor> contributors) {

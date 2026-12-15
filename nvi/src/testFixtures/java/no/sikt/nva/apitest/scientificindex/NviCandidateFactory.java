@@ -20,6 +20,7 @@ import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.Callable;
 import java.util.function.Predicate;
+import java.util.stream.Collectors;
 import no.sikt.Category;
 import no.sikt.Contributor;
 import no.sikt.nva.PublicationFactory;
@@ -126,6 +127,22 @@ public class NviCandidateFactory {
             "approval statuses", Set.of(expectedStatus), NviCandidateFactory::approvalStatusesOf));
   }
 
+  /**
+   * Polls until the candidate has exactly the expected approval status per institution id.
+   *
+   * @return the settled candidate response
+   */
+  public Response awaitApprovalStatuses(
+      NviCandidate candidate, Map<String, String> expectedStatusByInstitution) {
+    return pollUntil(
+        CANDIDATE_EVALUATION_TIMEOUT,
+        fetchCandidateRequest(candidate.publicationIdentifier()),
+        settledWhen(
+            "approval status by institution",
+            expectedStatusByInstitution,
+            NviCandidateFactory::approvalStatusByInstitution));
+  }
+
   /** Polls until the publication is no longer served as a candidate. */
   public void awaitNotCandidate(NviCandidate candidate) {
     pollUntil(
@@ -194,6 +211,16 @@ public class NviCandidateFactory {
   private static Object approvalStatusesOf(Response response) {
     return response.statusCode() == HttpURLConnection.HTTP_OK
         ? Set.copyOf(response.jsonPath().getList("approvals.status", String.class))
+        : "HTTP " + response.statusCode();
+  }
+
+  private static Object approvalStatusByInstitution(Response response) {
+    return response.statusCode() == HttpURLConnection.HTTP_OK
+        ? response.jsonPath().<Map<String, Object>>getList("approvals").stream()
+            .collect(
+                Collectors.toMap(
+                    approval -> String.valueOf(approval.get("institutionId")),
+                    approval -> String.valueOf(approval.get("status"))))
         : "HTTP " + response.statusCode();
   }
 

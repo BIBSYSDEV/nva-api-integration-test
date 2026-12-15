@@ -5,6 +5,13 @@ import static java.util.UUID.randomUUID;
 import static no.sikt.Category.ACADEMIC_ARTICLE;
 import static no.sikt.Category.ACADEMIC_REVIEW_ARTICLE;
 import static no.sikt.Category.PROFESSIONAL_ARTICLE;
+import static no.sikt.Contributor.asCreator;
+import static no.sikt.Contributor.asUnverifiedCreator;
+import static no.sikt.nva.apitest.base.Affiliation.OSLO_MET;
+import static no.sikt.nva.apitest.base.Affiliation.UIB;
+import static no.sikt.nva.apitest.base.Affiliation.UIS;
+import static no.sikt.nva.apitest.base.UserFixtures.OSLO_MET_CREATOR;
+import static no.sikt.nva.apitest.base.UserFixtures.UIB_CONTRIBUTOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_NVI_CURATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_PUBLISHING_CURATOR;
@@ -15,11 +22,15 @@ import static no.sikt.nva.apitest.scientificindex.NviApprovals.NEW;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.PENDING;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.REJECTED;
 import static no.sikt.nva.apitest.scientificindex.NviApprovals.updateApprovalStatus;
+import static org.junit.jupiter.params.provider.Arguments.argumentSet;
 
 import io.qameta.allure.Description;
 import java.util.List;
+import java.util.Map;
+import java.util.stream.Stream;
 import no.sikt.Category;
 import no.sikt.Contributor;
+import no.sikt.nva.apitest.base.Affiliation;
 import no.sikt.nva.apitest.scientificindex.NviCandidate;
 import no.sikt.nva.apitest.scientificindex.ScientificIndexTestBase;
 import org.assertj.core.api.SoftAssertions;
@@ -27,12 +38,18 @@ import org.assertj.core.api.junit.jupiter.SoftAssertionsExtension;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.Arguments;
+import org.junit.jupiter.params.provider.MethodSource;
 
 @ExtendWith(SoftAssertionsExtension.class)
 @DisplayName("NVI approvals after a published publication is updated")
 class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
 
   private static final String REJECTION_REASON = "Rejected by API integration test";
+  private static final String FINALIZED_BY = "finalizedBy";
+  private static final String FINALIZED_DATE = "finalizedDate";
+  private static final String REASON = "reason";
   private static final String APPROVALS_FIELD = "approvals";
   private static final String FINALIZED_BY_FIELD = "approvals.finalizedBy";
   private static final String FINALIZED_DATE_FIELD = "approvals.finalizedDate";
@@ -82,9 +99,80 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
     softly.assertThat(response.getList(REASON_FIELD)).containsOnlyNulls();
   }
 
+  /**
+   * A change in the creators of one institution resets the approval of that institution only. The
+   * other institution has the same creators and the same points, and keeps its decision.
+   */
+  @ParameterizedTest
+  @MethodSource("creatorChangeProvider")
+  @DisplayName("Changed creator resets only the approval of the creator's institution")
+  @Description
+  void shouldOnlyResetInstitutionWhereCreatorChanges(
+      Contributor creator, Contributor updatedCreator, SoftAssertions softly) {
+    var candidate = createCandidateDecidedByBothInstitutions(creator);
+
+    updateCreators(candidate, List.of(updatedCreator, asCreator(UIS_CREATOR)));
+
+    var expectedStatuses = Map.of(UIB.getValue(), PENDING, UIS.getValue(), APPROVED);
+    var response = CANDIDATE_FACTORY.awaitApprovalStatuses(candidate, expectedStatuses).jsonPath();
+    softly.assertThat(response.getString(approvalField(UIB, FINALIZED_BY))).isNull();
+    softly.assertThat(response.getString(approvalField(UIB, FINALIZED_DATE))).isNull();
+    softly.assertThat(response.getString(approvalField(UIB, REASON))).isNull();
+    softly.assertThat(response.getString(approvalField(UIS, FINALIZED_BY))).isNotNull();
+  }
+
+  private static Stream<Arguments> creatorChangeProvider() {
+    var renamedCreator = UIB_CREATOR.copy().withName("Renamed UiB ApiTestUser").build();
+    return Stream.of(
+        argumentSet(
+            "Creator replaced by another", asCreator(UIB_CREATOR), asCreator(UIB_CONTRIBUTOR)),
+        argumentSet(
+            "Verified creator becomes unverified",
+            asCreator(UIB_CREATOR),
+            asUnverifiedCreator(UIB_CREATOR)),
+        argumentSet(
+            "Unverified creator becomes verified",
+            asUnverifiedCreator(UIB_CREATOR),
+            asCreator(UIB_CREATOR)),
+        argumentSet(
+            "Unverified creator is renamed",
+            asUnverifiedCreator(UIB_CREATOR),
+            asUnverifiedCreator(renamedCreator)));
+  }
+
+  /**
+   * A creator from a new institution changes the number of creator shares, so the points of every
+   * institution change. All existing approvals are reset and the new institution gets a new one.
+   */
+  @Test
+  @DisplayName("Creator from new institution resets all approvals")
+  @Description
+  void shouldResetAllApprovalsWhenCreatorFromNewInstitutionIsAdded(SoftAssertions softly) {
+    var candidate = createCandidateDecidedByBothInstitutions();
+
+    updateCreators(
+        candidate,
+        List.of(asCreator(UIB_CREATOR), asCreator(UIS_CREATOR), asCreator(OSLO_MET_CREATOR)));
+
+    var expectedStatuses =
+        Map.of(UIB.getValue(), PENDING, UIS.getValue(), PENDING, OSLO_MET.getValue(), NEW);
+    var response = CANDIDATE_FACTORY.awaitApprovalStatuses(candidate, expectedStatuses).jsonPath();
+    softly.assertThat(response.getList(FINALIZED_BY_FIELD)).containsOnlyNulls();
+    softly.assertThat(response.getList(FINALIZED_DATE_FIELD)).containsOnlyNulls();
+    softly.assertThat(response.getList(REASON_FIELD)).containsOnlyNulls();
+  }
+
+  private static String approvalField(Affiliation institution, String field) {
+    return "approvals.find { it.institutionId == '%s' }.%s"
+        .formatted(institution.getValue(), field);
+  }
+
   private static NviCandidate createCandidateDecidedByBothInstitutions() {
-    var contributors =
-        List.of(Contributor.asCreator(UIB_CREATOR), Contributor.asCreator(UIS_CREATOR));
+    return createCandidateDecidedByBothInstitutions(asCreator(UIB_CREATOR));
+  }
+
+  private static NviCandidate createCandidateDecidedByBothInstitutions(Contributor uibCreator) {
+    var contributors = List.of(uibCreator, asCreator(UIS_CREATOR));
     var candidate =
         CANDIDATE_FACTORY.createCandidate(title(), UIB_PUBLISHING_CURATOR, contributors);
     updateApprovalStatus(UIB_NVI_CURATOR, candidate, REJECTED, REJECTION_REASON)
@@ -92,6 +180,11 @@ class ApprovalResetOnPublicationUpdateTest extends ScientificIndexTestBase {
         .statusCode(HTTP_OK);
     updateApprovalStatus(UIS_NVI_CURATOR, candidate, APPROVED).then().statusCode(HTTP_OK);
     return candidate;
+  }
+
+  private static void updateCreators(NviCandidate candidate, List<Contributor> creators) {
+    PUBLICATION_FACTORY.updateContributors(
+        UIB_PUBLISHING_CURATOR, candidate.publicationIdentifier(), creators);
   }
 
   private static void updatePublicationType(NviCandidate candidate, Category category) {
