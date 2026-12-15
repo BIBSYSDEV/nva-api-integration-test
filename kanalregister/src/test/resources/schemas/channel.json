@@ -50,7 +50,10 @@
         "level": { "type": ["string", "null"] },
         "levelDisplay": { "type": ["string", "null"] },
         "vedtak": { "type": ["string", "null"] },
-        "decision": { "type": ["string", "null"] }
+        "decision": { "type": ["string", "null"] },
+        "underDiscussion": { "type": ["boolean", "null"] },
+        "underDiscussionDecisionNo": { "type": ["string", "null"] },
+        "underDiscussionDecisionEn": { "type": ["string", "null"] }
       }
     },
     "levelHistory": {
