@@ -23,7 +23,7 @@ import static no.sikt.nva.apitest.cristinapi.CristinPaths.UNIT_PATH;
 @ExtendWith(SoftAssertionsExtension.class)
 class GetOrganizationApiTest extends CristinApiTestBase {
 
-  private static final String UNKNOWN_INSTITUTION_FILE = "organizations/unknown_institution.json";
+  private static final String UNKNOWN_INSTITUTION_FILE =  "organizations/unknown_institution.json";
   private static final String EXPECTED_UNITS_FILE = "organizations/units.json";
   private static final String UNIT_ID = "185.53.18.14";
   private static final String TOP_LEVEL_INSTITUTION_FILE =
@@ -180,7 +180,7 @@ class GetOrganizationApiTest extends CristinApiTestBase {
     assertThat(unitResponse.getValue("Location")).isEqualTo(replacedUnitId);
   }
 
-  /** Fetch an inactive unit returns unit marked as active = false and status {@code 200} */
+  /** Fetch an inactive unit returns unit marked as active = false and status {@code 200 Ok} */
   @Test
   @DisplayName("Fetch an inactive unit returns unit marked as active = false")
   @Description
