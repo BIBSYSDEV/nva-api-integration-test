@@ -1,0 +1,14 @@
+{
+  "cristin_institution_id": "7502",
+  "institution_name": {
+    "nb": "Folkehelseinstituttet",
+    "en": "Norwegian Institute of Public Health"
+  },
+  "acronym": "FHI",
+  "country": "NO",
+  "cristin_user_institution": true,
+  "corresponding_unit": {
+    "cristin_unit_id": "7502.0.0.0",
+    "url": "https://api.cristin-test.uio.no/v2/units/7502.0.0.0"
+  }
+}
