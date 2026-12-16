@@ -1,0 +1,93 @@
+[
+  {
+    "code": "EC/FP7",
+    "name": {
+      "nb": "EC/FP7",
+      "en": "EC/FP7"
+    }
+  },
+  {
+    "code": "EC/H2020",
+    "name": {
+      "nb": "EC/H2020",
+      "en": "EC/H2020"
+    }
+  },
+  {
+    "code": "EC/HEU",
+    "name": {
+      "nb": "EU – Horisont Europa (EC/HEU)",
+      "en": "EU – Horizon Europe (EC/HEU)"
+    }
+  },
+  {
+    "code": "EU",
+    "name": {
+      "nb": "EU",
+      "en": "EU"
+    }
+  },
+  {
+    "code": "NFR",
+    "name": {
+      "nb": "Norges forskningsråd",
+      "en": "Research Council of Norway (RCN)"
+    }
+  },
+  {
+    "code": "TMF",
+    "name": {
+      "nb": "Trond Mohn forskningsstiftelse",
+      "en": "Trond Mohn Research Foundation"
+    }
+  },
+  {
+    "code": "AAKRE",
+    "name": {
+      "nb": "Erna og Olav Aakres stiftelse",
+      "en": "Erna og Olav Aakres stiftelse"
+    }
+  },
+  {
+    "code": "AAUKF",
+    "name": {
+      "nb": "Aust-Agder utviklings- og kompetansefond",
+      "en": "Aust-Agder utviklings- og kompetansefond"
+    }
+  },
+  {
+    "code": "ABELIA",
+    "name": {
+      "nb": "Abelia",
+      "en": "Abelia"
+    }
+  },
+  {
+    "code": "ACP",
+    "name": {
+      "nb": "Alma Clean Power AS",
+      "en": "Alma Clean Power AS"
+    }
+  },
+  {
+    "code": "AFI",
+    "name": {
+      "nb": "Arbeidsforskningsinstituttet",
+      "en": "Work Research Institute"
+    }
+  },
+  {
+    "code": "AGDERFORSK",
+    "name": {
+      "nb": "Agderforskning",
+      "en": "Agder Research Foundation"
+    }
+  },
+  {
+    "code": "AGRICULTUREANDFOOD",
+    "name": {
+      "nb": "Landbruks- og matdepartementet",
+      "en": "Ministry of Agriculture and Food"
+    }
+  }
+]
