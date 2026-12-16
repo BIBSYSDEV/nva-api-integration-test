@@ -56,6 +56,17 @@ public final class ChannelAssertions {
         .isEqualTo(channel.level());
   }
 
+  /** A ceased channel is returned itself, pointing to its successor instead of becoming it. */
+  public static void assertCeasedChannelListsSuccessor(
+      SoftAssertions softly, JsonPath json, Channel ceasedChannel, String successorPid) {
+    softly.assertThat(json.getString("pid")).as("pid").isEqualTo(ceasedChannel.pid());
+    softly.assertThat(json.getString("ceased")).as("ceased").isNotNull();
+    softly
+        .assertThat(json.getList("successors.pid", String.class))
+        .as("successors")
+        .containsExactly(successorPid);
+  }
+
   /** Without a year segment, the level is for the current year or absent, never a future year. */
   public static void assertLevelIsForCurrentYearOrAbsent(SoftAssertions softly, JsonPath json) {
     var currentYear = String.valueOf(LocalDate.now(ZoneId.systemDefault()).getYear());

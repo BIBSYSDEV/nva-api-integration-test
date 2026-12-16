@@ -1,7 +1,15 @@
 package no.sikt.nva.apitest.kanalregister.findjournalserie;
 
+import static java.net.HttpURLConnection.HTTP_BAD_REQUEST;
+import static java.net.HttpURLConnection.HTTP_MOVED_PERM;
+import static java.net.HttpURLConnection.HTTP_NOT_FOUND;
 import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertLevelIsForCurrentYearOrAbsent;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.ACP;
+import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCM;
+import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCM_SUPERSEDED_PID;
+import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.MALFORMED_PID;
+import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.UNKNOWN_PID;
+import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.lookUpWithoutFollowingRedirects;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.lookUpWithoutYear;
 import static no.sikt.nva.apitest.kanalregister.ChannelSchemas.assertMatchesChannelSchema;
 
@@ -26,6 +34,32 @@ class FindJournalserieByPidTest extends ChannelRegistryTestBase {
   @Description
   void shouldNotReturnHighestYearLevel(SoftAssertions softly) {
     assertLevelIsForCurrentYearOrAbsent(softly, ACP_LOOKUP.jsonPathForEnvironment(environment));
+  }
+
+  /** A superseded PID answers 301 with a Location header pointing to the current PID. */
+  @Test
+  @DisplayName("Superseded PID redirects to the current PID")
+  @Description
+  void shouldRedirectSupersededPidToCurrentPid(SoftAssertions softly) {
+    var response = lookUpWithoutFollowingRedirects(environment, RESOURCE, JCM_SUPERSEDED_PID);
+
+    softly.assertThat(response.statusCode()).as("status code").isEqualTo(HTTP_MOVED_PERM);
+    softly
+        .assertThat(response.getHeader("Location"))
+        .as("Location")
+        .isEqualTo("%s/%s/%s".formatted(environment.getApiHost(), RESOURCE, JCM.pid()));
+  }
+
+  /** A well-formed PID that does not exist answers 404, and a malformed PID answers 400. */
+  @Test
+  @DisplayName("Unknown PID is not found and malformed PID is a bad request")
+  @Description
+  void shouldRejectUnknownAndMalformedPid(SoftAssertions softly) {
+    var unknownPid = lookUpWithoutFollowingRedirects(environment, RESOURCE, UNKNOWN_PID);
+    var malformedPid = lookUpWithoutFollowingRedirects(environment, RESOURCE, MALFORMED_PID);
+
+    softly.assertThat(unknownPid.statusCode()).as("unknown PID").isEqualTo(HTTP_NOT_FOUND);
+    softly.assertThat(malformedPid.statusCode()).as("malformed PID").isEqualTo(HTTP_BAD_REQUEST);
   }
 
   /** The response body matches the shared channel JSON Schema. */

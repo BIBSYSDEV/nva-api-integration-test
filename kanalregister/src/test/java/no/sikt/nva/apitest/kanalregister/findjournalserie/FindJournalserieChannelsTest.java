@@ -58,8 +58,8 @@ class FindJournalserieChannelsTest extends ChannelRegistryTestBase {
   @Description
   void shouldExposeCountingLevelAndXMarkSeparately(SoftAssertions softly) {
     assumeTrue(
-        environment.hasXChannelLevelData(),
-        "The X-channel fixture (Journal of Clinical Medicine) has no level data in kar-test");
+        environment.hasXMarkInSearchHits(),
+        "Search hits in kar-test carry the counting level in levelDisplay instead of the X mark");
 
     var hit =
         searchChannels(environment, RESOURCE, "name", JCM.name(), JCM.year())
