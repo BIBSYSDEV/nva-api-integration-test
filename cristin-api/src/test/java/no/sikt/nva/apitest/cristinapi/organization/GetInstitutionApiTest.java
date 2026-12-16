@@ -3,18 +3,17 @@ package no.sikt.nva.apitest.cristinapi.organization;
 import static java.net.HttpURLConnection.HTTP_BAD_REQUEST;
 import static java.net.HttpURLConnection.HTTP_NOT_FOUND;
 import static java.net.HttpURLConnection.HTTP_OK;
+import static net.javacrumbs.jsonunit.assertj.JsonAssertions.assertThatJson;
+import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
+import static no.sikt.nva.apitest.cristinapi.CristinPaths.INSTITUTION_PATH;
 
+import io.qameta.allure.Description;
+import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-import io.qameta.allure.Description;
-import static net.javacrumbs.jsonunit.assertj.JsonAssertions.assertThatJson;
-import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
-import static no.sikt.nva.apitest.cristinapi.CristinPaths.INSTITUTION_PATH;
-
 @DisplayName("GET " + INSTITUTION_PATH)
-class GetInstitutionApiTest extends CristinApiTestBase{
+class GetInstitutionApiTest extends CristinApiTestBase {
 
   /** Get institution returns institution and status {@code 200 Ok} */
   @Test
@@ -42,10 +41,10 @@ class GetInstitutionApiTest extends CristinApiTestBase{
   @Description
   void shouldReturnNotFoundWithNonExistingInstitutionId() {
     givenUnauthenticatedJsonRequest()
-    .when()
-    .get(INSTITUTION_PATH, "1234567890")
-    .then()
-    .statusCode(HTTP_NOT_FOUND);
+        .when()
+        .get(INSTITUTION_PATH, "1234567890")
+        .then()
+        .statusCode(HTTP_NOT_FOUND);
   }
 
   /** Get Institution with invalid institution id returns {@code 400 Bad Request} */
@@ -54,9 +53,9 @@ class GetInstitutionApiTest extends CristinApiTestBase{
   @Description
   void shouldReturnBadRequestWithInvalidInstitutionId() {
     givenUnauthenticatedJsonRequest()
-    .when()
-    .get(INSTITUTION_PATH, "invalid")
-    .then()
-    .statusCode(HTTP_BAD_REQUEST);
+        .when()
+        .get(INSTITUTION_PATH, "invalid")
+        .then()
+        .statusCode(HTTP_BAD_REQUEST);
   }
 }
