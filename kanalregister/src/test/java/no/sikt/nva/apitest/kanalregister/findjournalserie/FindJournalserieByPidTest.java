@@ -9,7 +9,7 @@ import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCM;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCM_SUPERSEDED_PID;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.MALFORMED_PID;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.UNKNOWN_PID;
-import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.lookUpWithoutStatusCheck;
+import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.lookUpWithoutStatusCheckOrRedirect;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.lookUpWithoutYear;
 import static no.sikt.nva.apitest.kanalregister.ChannelSchemas.assertMatchesChannelSchema;
 
@@ -43,7 +43,7 @@ class FindJournalserieByPidTest extends ChannelRegistryTestBase {
   @Description
   @Issue("NP-52646")
   void shouldRedirectSupersededPidToCurrentPid(SoftAssertions softly) {
-    var response = lookUpWithoutStatusCheck(environment, RESOURCE, JCM_SUPERSEDED_PID);
+    var response = lookUpWithoutStatusCheckOrRedirect(environment, RESOURCE, JCM_SUPERSEDED_PID);
 
     softly.assertThat(response.statusCode()).as("status code").isEqualTo(HTTP_MOVED_PERM);
     softly
@@ -58,8 +58,8 @@ class FindJournalserieByPidTest extends ChannelRegistryTestBase {
   @Description
   @Issue("NP-52646")
   void shouldRejectUnknownAndMalformedPid(SoftAssertions softly) {
-    var unknownPid = lookUpWithoutStatusCheck(environment, RESOURCE, UNKNOWN_PID);
-    var malformedPid = lookUpWithoutStatusCheck(environment, RESOURCE, MALFORMED_PID);
+    var unknownPid = lookUpWithoutStatusCheckOrRedirect(environment, RESOURCE, UNKNOWN_PID);
+    var malformedPid = lookUpWithoutStatusCheckOrRedirect(environment, RESOURCE, MALFORMED_PID);
 
     softly.assertThat(unknownPid.statusCode()).as("unknown PID").isEqualTo(HTTP_NOT_FOUND);
     softly.assertThat(malformedPid.statusCode()).as("malformed PID").isEqualTo(HTTP_BAD_REQUEST);
