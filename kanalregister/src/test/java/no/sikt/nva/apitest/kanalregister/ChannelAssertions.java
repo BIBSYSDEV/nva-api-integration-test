@@ -1,5 +1,6 @@
 package no.sikt.nva.apitest.kanalregister;
 
+import static java.util.Objects.nonNull;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.LEVEL_DISPLAY_PATH;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.LEVEL_PATH;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.LEVEL_YEAR_PATH;
@@ -41,16 +42,17 @@ public final class ChannelAssertions {
   }
 
   /**
-   * An X-channel carries the counting level in level, and is marked as under discussion by either
-   * the deprecated levelDisplay "X" or underDiscussion true.
+   * An X-channel carries the counting level in level, and is marked as under discussion by
+   * underDiscussion true. Only when underDiscussion is absent does the deprecated levelDisplay "X"
+   * count as the mark.
    */
   public static void assertCountingLevelAndXMark(
       SoftAssertions softly, JsonPath json, Channel channel) {
     softly.assertThat(json.getString(LEVEL_PATH)).as("counting level").isEqualTo(channel.level());
     softly
-        .assertThat(hasXMarkInLevelDisplay(json) || isFlaggedAsUnderDiscussion(json))
+        .assertThat(isMarkedAsUnderDiscussion(json))
         .as(
-            "levelDisplay is X or underDiscussion is true, but levelDisplay was %s and"
+            "underDiscussion is true, or absent with levelDisplay X, but levelDisplay was %s and"
                 + " underDiscussion was %s",
             json.getString(LEVEL_DISPLAY_PATH), json.getString(UNDER_DISCUSSION_PATH))
         .isTrue();
@@ -108,7 +110,10 @@ public final class ChannelAssertions {
     return X_MARK.equals(json.getString(LEVEL_DISPLAY_PATH));
   }
 
-  private static boolean isFlaggedAsUnderDiscussion(JsonPath json) {
-    return Boolean.TRUE.equals(json.get(UNDER_DISCUSSION_PATH));
+  private static boolean isMarkedAsUnderDiscussion(JsonPath json) {
+    var underDiscussion = json.get(UNDER_DISCUSSION_PATH);
+    return nonNull(underDiscussion)
+        ? Boolean.TRUE.equals(underDiscussion)
+        : hasXMarkInLevelDisplay(json);
   }
 }
