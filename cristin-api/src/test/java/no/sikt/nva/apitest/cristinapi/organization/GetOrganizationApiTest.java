@@ -3,20 +3,23 @@ package no.sikt.nva.apitest.cristinapi.organization;
 import static java.net.HttpURLConnection.HTTP_BAD_REQUEST;
 import static java.net.HttpURLConnection.HTTP_NOT_FOUND;
 import static java.net.HttpURLConnection.HTTP_OK;
-
-import static org.assertj.core.api.Assertions.assertThat;
-import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.Test;
-
-import io.qameta.allure.Description;
 import static net.javacrumbs.jsonunit.assertj.JsonAssertions.assertThatJson;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.BASE_UNITS_PATH;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.INSTITUTION_PATH;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.UNIT_PATH;
+import static org.assertj.core.api.Assertions.assertThat;
+
+import io.qameta.allure.Description;
+import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
+import org.assertj.core.api.SoftAssertions;
+import org.assertj.core.api.junit.jupiter.SoftAssertionsExtension;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 @DisplayName("GET " + BASE_UNITS_PATH)
+@ExtendWith(SoftAssertionsExtension.class)
 class GetOrganizationApiTest extends CristinApiTestBase {
 
   private static final String UNKNOWN_INSTITUTION_FILE = "organizations/unknown_institution.json";
@@ -143,6 +146,7 @@ class GetOrganizationApiTest extends CristinApiTestBase {
     var replacedUnitId = "1900.0.0.0";
     var unitResponse =
         givenUnauthenticatedJsonRequest()
+            .queryParam("redirect", "false")
             .when()
             .get(UNIT_PATH, unitId)
             .then()
@@ -151,7 +155,7 @@ class GetOrganizationApiTest extends CristinApiTestBase {
             .body()
             .jsonPath();
 
-    assertThat(unitResponse.getString("cristin_unit_id")).isEqualTo(replacedUnitId);
+    assertThat(unitResponse.getString("replaced_by.cristin_unit_id")).isEqualTo(replacedUnitId);
   }
 
   /** Fetch a replaced unit returns status {@code 307 Redirect} */
@@ -163,7 +167,8 @@ class GetOrganizationApiTest extends CristinApiTestBase {
     var replacedUnitId = "1900.0.0.0";
     var unitResponse =
         givenUnauthenticatedJsonRequest()
-            .redirects().follow(false)
+            .redirects()
+            .follow(false)
             .when()
             .get(UNIT_PATH, unitId)
             .then()
@@ -178,7 +183,7 @@ class GetOrganizationApiTest extends CristinApiTestBase {
   @Test
   @DisplayName("Fetch an inactive unit returns unit marked as active = false")
   @Description
-  void shouldReturnUnitMarkedAsInactive() {
+  void shouldReturnUnitMarkedAsInactive(SoftAssertions softly) {
     var unitId = "185.29.0.0";
     var unitResponse =
         givenUnauthenticatedJsonRequest()
@@ -190,6 +195,7 @@ class GetOrganizationApiTest extends CristinApiTestBase {
             .body()
             .jsonPath();
 
-    assertThat(unitResponse.getString("active")).isEqualTo("false");
+    softly.assertThat(unitResponse.getString("active")).isEqualTo("false");
+    softly.assertThat(unitResponse.getString("replacedBy")).isNull();
   }
 }
