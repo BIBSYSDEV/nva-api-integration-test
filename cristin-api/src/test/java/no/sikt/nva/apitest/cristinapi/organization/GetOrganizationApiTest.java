@@ -132,4 +132,43 @@ class GetOrganizationApiTest extends CristinApiTestBase {
     var expected = readResourceFileAsString(TOP_LEVEL_INSTITUTION_FILE);
     assertThatJson(topLevelResponse).isEqualTo(expected);
   }
+
+  /** Fetch a replaced unit returns the repaced unit and status {@code 200 Ok} */
+  @Test
+  @DisplayName("Fetch a replaced unit returns the repaced unit")
+  @Description
+  void shouldReturnTheReplacedByUnit() {
+    var unitId = "5836.0.0.0";
+    var replacedUnitId = "1900.0.0.0";
+    var unitResponse =
+        givenUnauthenticatedJsonRequest()
+            .when()
+            .get(UNIT_PATH, unitId)
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .body()
+            .jsonPath();
+
+    assertThat(unitResponse.getString("cristin_unit_id")).isEqualTo(replacedUnitId);
+  }
+
+  /** Fetch an inactive unit returns unit marked as active = false and status {@code 200} */
+  @Test
+  @DisplayName("Fetch an inactive unit returns unit marked as active = false")
+  @Description
+  void shouldReturnUnitMarkedAsInactive() {
+    var unitId = "185.29.0.0";
+    var unitResponse =
+        givenUnauthenticatedJsonRequest()
+            .when()
+            .get(UNIT_PATH, unitId)
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .body()
+            .jsonPath();
+
+    assertThat(unitResponse.getString("active")).isEqualTo("false");
+  }
 }
