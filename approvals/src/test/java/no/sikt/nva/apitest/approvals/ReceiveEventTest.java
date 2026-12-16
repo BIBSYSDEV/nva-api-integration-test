@@ -24,6 +24,7 @@ import static no.sikt.nva.apitest.approvals.Approvals.replacementSource;
 import static no.sikt.nva.apitest.approvals.Approvals.source;
 import static no.sikt.nva.apitest.approvals.Approvals.uniqueValue;
 import static no.sikt.nva.apitest.approvals.Approvals.updatePayload;
+import static no.sikt.nva.apitest.approvals.ClinicalTrialSource.publishClinicalTrialRevision;
 import static no.sikt.nva.apitest.base.Polling.pollUntil;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsClient;
 import static org.assertj.core.api.Assertions.assertThat;
@@ -33,6 +34,7 @@ import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 import java.time.Duration;
 import java.time.Instant;
+import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 import no.sikt.nva.apitest.base.IntegrationTestBase;
@@ -58,6 +60,7 @@ class ReceiveEventTest extends IntegrationTestBase {
   private static final String TIME_FIELD = "time";
   private static final String UNKNOWN_HANDLE_FORMAT = "%s/%s";
   private static final String HANDLE_FIELD = "handle";
+  private static final String TRIAL_REVISION_KEY_FORMAT = "clinical-trial-%s.json";
   private static final String SNAPSHOT_PATH = "changes.find { it.type == 'SourceSnapshot' }";
   private static final String SNAPSHOT_SOURCES_PATH =
       "changes.findAll { it.type == 'SourceSnapshot' }.specializationOf";
@@ -89,23 +92,31 @@ class ReceiveEventTest extends IntegrationTestBase {
   }
 
   /**
-   * A CloudEvent may be delivered more than once, and a redelivery produces no second snapshot.
-   * That no snapshot was taken can only be seen once a later one has been: snapshots of one handle
-   * are taken in the order their events arrived, so the test changes the source, notifies about
-   * that, and waits for its snapshot.
+   * A notification about a source whose content has changed since the latest snapshot records a new
+   * one, and a CloudEvent delivered more than once is handled once. The source changes again before
+   * the redelivery, so only the event id keeps it from producing a third snapshot. That no snapshot
+   * was taken can only be seen once a later one has been, so the test ends with the snapshot of a
+   * replaced source.
    */
   @Test
-  @DisplayName("Notify twice with the same CloudEvent")
+  @DisplayName("Notify twice with the same CloudEvent about a source that has changed")
   @Description
-  void shouldSnapshotRedeliveredEventOnce() {
-    var approval = createApprovalWithHandle();
-    var event = sourceChanged(source(), approval.handle());
+  void shouldSnapshotChangedSourceOncePerEvent() {
+    var sourceKey = TRIAL_REVISION_KEY_FORMAT.formatted(uniqueValue());
+    var changingSource = publishClinicalTrialRevision(sourceKey, 0).toString();
+    var approval = createApprovalWithHandle(changingSource);
+    awaitSnapshotCount(approval.identifier(), changingSource, 1);
+    var event = sourceChanged(changingSource, approval.handle());
 
+    publishClinicalTrialRevision(sourceKey, 1);
     sendEvent(UIB_CLIENT_SECRET, event).then().statusCode(HTTP_ACCEPTED);
+    awaitSnapshotCount(approval.identifier(), changingSource, 2);
+
+    publishClinicalTrialRevision(sourceKey, 2);
     sendEvent(UIB_CLIENT_SECRET, event).then().statusCode(HTTP_ACCEPTED);
 
     assertThat(snapshotSourcesAfterSourceReplaced(approval))
-        .containsExactly(replacementSource(), source());
+        .containsExactly(replacementSource(), changingSource, changingSource);
   }
 
   /**
@@ -216,7 +227,13 @@ class ReceiveEventTest extends IntegrationTestBase {
   }
 
   private static CreatedApproval createApprovalWithHandle() {
-    var location = createApproval(UIB_CLIENT_SECRET, approvalPayload(UIB_IDENTIFIER_NAME));
+    return createApprovalWithHandle(source());
+  }
+
+  private static CreatedApproval createApprovalWithHandle(String source) {
+    var location =
+        createApproval(
+            UIB_CLIENT_SECRET, approvalPayload(UIB_IDENTIFIER_NAME, uniqueValue(), source));
     var identifier = identifierOf(location);
     var handle = fetchApproval(identifier, JSON_MEDIA_TYPE).jsonPath().getString(HANDLE_FIELD);
     return new CreatedApproval(identifier, handle);
@@ -267,6 +284,17 @@ class ReceiveEventTest extends IntegrationTestBase {
                     && response.jsonPath().getList(SNAPSHOT_SOURCES_PATH).contains(source))
         .jsonPath()
         .getList(SNAPSHOT_SOURCES_PATH, String.class);
+  }
+
+  private static void awaitSnapshotCount(
+      String approvalIdentifier, String source, int expectedCount) {
+    pollUntil(
+        SNAPSHOT_TIMEOUT,
+        () -> fetchChanges(approvalIdentifier),
+        response ->
+            response.statusCode() == HTTP_OK
+                && Collections.frequency(response.jsonPath().getList(SNAPSHOT_SOURCES_PATH), source)
+                    == expectedCount);
   }
 
   private record CreatedApproval(String identifier, String handle) {}
