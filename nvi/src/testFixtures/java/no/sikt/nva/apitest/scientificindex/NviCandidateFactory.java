@@ -3,6 +3,7 @@ package no.sikt.nva.apitest.scientificindex;
 import static java.util.Objects.nonNull;
 import static no.sikt.nva.apitest.base.Polling.pollUntil;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsUser;
+import static no.sikt.nva.apitest.base.SettledCondition.settledWhen;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_NVI_CURATOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_PUBLISHING_CURATOR;
@@ -15,9 +16,11 @@ import java.net.HttpURLConnection;
 import java.time.Duration;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.Callable;
 import java.util.function.Predicate;
+import java.util.stream.Collectors;
 import no.sikt.Category;
 import no.sikt.Contributor;
 import no.sikt.nva.PublicationFactory;
@@ -111,6 +114,61 @@ public class NviCandidateFactory {
   }
 
   /**
+   * Polls the candidate search until the candidate is indexed with the given title. The index is
+   * updated after the candidate is re-evaluated, so this shows that a publication update which set
+   * that title has been evaluated.
+   *
+   * @return the settled search response
+   */
+  public Response awaitIndexedTitle(User curator, NviCandidate candidate, String title) {
+    return pollUntil(
+        CANDIDATE_INDEXING_TIMEOUT,
+        searchCandidatesRequest(curator, title),
+        settledWhen(
+            "indexed title",
+            title,
+            response -> indexedTitleOf(response, candidate.publicationId())));
+  }
+
+  /**
+   * Polls until every approval on the candidate has the expected status, since the candidate is
+   * re-evaluated asynchronously after the publication is updated.
+   *
+   * @return the settled candidate response
+   */
+  public Response awaitAllApprovalsWithStatus(NviCandidate candidate, String expectedStatus) {
+    return pollUntil(
+        CANDIDATE_EVALUATION_TIMEOUT,
+        fetchCandidateRequest(candidate.publicationIdentifier()),
+        settledWhen(
+            "approval statuses", Set.of(expectedStatus), NviCandidateFactory::approvalStatusesOf));
+  }
+
+  /**
+   * Polls until the candidate has exactly the expected approval status per institution id.
+   *
+   * @return the settled candidate response
+   */
+  public Response awaitApprovalStatuses(
+      NviCandidate candidate, Map<String, String> expectedStatusByInstitution) {
+    return pollUntil(
+        CANDIDATE_EVALUATION_TIMEOUT,
+        fetchCandidateRequest(candidate.publicationIdentifier()),
+        settledWhen(
+            "approval status by institution",
+            expectedStatusByInstitution,
+            NviCandidateFactory::approvalStatusByInstitution));
+  }
+
+  /** Polls until the publication is no longer served as a candidate. */
+  public void awaitNotCandidate(NviCandidate candidate) {
+    pollUntil(
+        CANDIDATE_EVALUATION_TIMEOUT,
+        fetchCandidateRequest(candidate.publicationIdentifier()),
+        settledWhen("status code", HttpURLConnection.HTTP_NOT_FOUND, Response::statusCode));
+  }
+
+  /**
    * Returns a GPath expression selecting the search hit for the given publication id, independent
    * of result ordering.
    */
@@ -165,6 +223,29 @@ public class NviCandidateFactory {
               && points.doubleValue() > 0;
     }
     return fullyEvaluated;
+  }
+
+  private static Object approvalStatusesOf(Response response) {
+    return response.statusCode() == HttpURLConnection.HTTP_OK
+        ? Set.copyOf(response.jsonPath().getList("approvals.status", String.class))
+        : "HTTP " + response.statusCode();
+  }
+
+  private static Object indexedTitleOf(Response response, String publicationId) {
+    var titlePath = indexedCandidateByPublicationId(publicationId) + "?.publicationDetails?.title";
+    return response.statusCode() == HttpURLConnection.HTTP_OK
+        ? response.jsonPath().getString(titlePath)
+        : "HTTP " + response.statusCode();
+  }
+
+  private static Object approvalStatusByInstitution(Response response) {
+    return response.statusCode() == HttpURLConnection.HTTP_OK
+        ? response.jsonPath().<Map<String, Object>>getList("approvals").stream()
+            .collect(
+                Collectors.toMap(
+                    approval -> String.valueOf(approval.get("institutionId")),
+                    approval -> String.valueOf(approval.get("status"))))
+        : "HTTP " + response.statusCode();
   }
 
   private static boolean isNotConflict(Response response) {
