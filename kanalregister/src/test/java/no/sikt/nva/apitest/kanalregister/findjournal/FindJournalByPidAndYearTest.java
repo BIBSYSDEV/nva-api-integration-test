@@ -1,6 +1,7 @@
 package no.sikt.nva.apitest.kanalregister.findjournal;
 
 import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertCeasedChannelListsSuccessor;
+import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertCountingLevelAndXMark;
 import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertLevelDisplayMatchesLevel;
 import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertLevelForYear;
 import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertLevelHistoryIncludesYear;
@@ -28,6 +29,9 @@ class FindJournalByPidAndYearTest extends ChannelRegistryTestBase {
 
   private static final SharedResponse ACP_LOOKUP =
       new SharedResponse(env -> lookUp(env, RESOURCE, ACP.pid(), ACP.year()));
+
+  private static final SharedResponse JCM_LOOKUP =
+      new SharedResponse(env -> lookUp(env, RESOURCE, JCM.pid(), JCM.year()));
 
   private static final SharedResponse JCICS_LOOKUP =
       new SharedResponse(env -> lookUp(env, RESOURCE, JCICS.pid(), JCICS.year()));
@@ -59,15 +63,22 @@ class FindJournalByPidAndYearTest extends ChannelRegistryTestBase {
     assertLevelHistoryIncludesYear(softly, ACP_LOOKUP.jsonPathForEnvironment(environment), ACP);
   }
 
+  /** A lookup on an X-channel has the counting level and the X mark separately. */
+  @Test
+  @DisplayName("X-channels carry counting level and X mark separately")
+  @Description
+  @Issue("NP-51486")
+  void shouldExposeCountingLevelAndXMarkSeparately(SoftAssertions softly) {
+    assertCountingLevelAndXMark(softly, JCM_LOOKUP.jsonPathForEnvironment(environment), JCM);
+  }
+
   /** The levelHistories entry of an X-channel carries the counting level, never the X mark. */
   @Test
   @DisplayName("Level history of an X-channel carries the counting level")
   @Description
   @Issue("NP-52646")
   void shouldCarryCountingLevelInLevelHistoryOfXChannel(SoftAssertions softly) {
-    var response = lookUp(environment, RESOURCE, JCM.pid(), JCM.year()).jsonPath();
-
-    assertLevelHistoryIncludesYear(softly, response, JCM);
+    assertLevelHistoryIncludesYear(softly, JCM_LOOKUP.jsonPathForEnvironment(environment), JCM);
   }
 
   /** A lookup on a ceased channel returns that channel and its level, not its successor. */
