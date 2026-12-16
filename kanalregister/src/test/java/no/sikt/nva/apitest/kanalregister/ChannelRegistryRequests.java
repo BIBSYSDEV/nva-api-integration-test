@@ -28,7 +28,7 @@ public final class ChannelRegistryRequests {
     return fetch("%s/%s/%s".formatted(environment.getApiHost(), resource, pid));
   }
 
-  public static Response lookUpWithoutFollowingRedirects(
+  public static Response lookUpWithoutStatusCheck(
       ChannelRegistryEnvironment environment, String resource, String pid) {
     return given()
         .redirects()
