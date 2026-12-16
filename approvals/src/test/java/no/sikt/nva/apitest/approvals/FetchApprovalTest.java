@@ -46,7 +46,8 @@ class FetchApprovalTest extends IntegrationTestBase {
 
   private static final String JSON_MEDIA_TYPE = "application/json";
   private static final String JSON_LD_MEDIA_TYPE = "application/ld+json";
-  private static final String HTML_MEDIA_TYPE = "text/html";
+  private static final String BROWSER_ACCEPT_HEADER =
+      "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8";
   private static final String UNSUPPORTED_MEDIA_TYPE = "image/png";
   private static final String ANY_MEDIA_TYPE = "*/*";
   private static final String FRONTEND_DOMAIN_PARAMETER = "/NVA/ApplicationDomain";
@@ -133,7 +134,7 @@ class FetchApprovalTest extends IntegrationTestBase {
     RestAssured.given()
         .redirects()
         .follow(false)
-        .accept(HTML_MEDIA_TYPE)
+        .accept(BROWSER_ACCEPT_HEADER)
         .get(APPROVAL_PATH, approvalIdentifier)
         .then()
         .statusCode(HTTP_SEE_OTHER)
