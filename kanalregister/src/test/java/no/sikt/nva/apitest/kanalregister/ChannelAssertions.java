@@ -17,6 +17,8 @@ import org.assertj.core.api.SoftAssertions;
 public final class ChannelAssertions {
 
   private static final String NULL_STRING = "null";
+  private static final String X_MARK = "X";
+  private static final String UNDER_DISCUSSION_PATH = "levelElementDto.underDiscussion";
 
   private ChannelAssertions() {}
 
@@ -38,11 +40,17 @@ public final class ChannelAssertions {
         .isEqualTo(channel.level());
   }
 
-  /** An X-channel carries the counting level in level and the X mark in levelDisplay. */
+  /**
+   * An X-channel carries the counting level in level, and is marked as under discussion by either
+   * the deprecated levelDisplay "X" or underDiscussion true.
+   */
   public static void assertCountingLevelAndXMark(
       SoftAssertions softly, JsonPath json, Channel channel) {
     softly.assertThat(json.getString(LEVEL_PATH)).as("counting level").isEqualTo(channel.level());
-    softly.assertThat(json.getString(LEVEL_DISPLAY_PATH)).as("X mark").isEqualTo("X");
+    softly
+        .assertThat(hasXMarkInLevelDisplay(json) || isFlaggedAsUnderDiscussion(json))
+        .as("levelDisplay is X or underDiscussion is true")
+        .isTrue();
   }
 
   /** The levelHistories list includes the requested year. */
@@ -91,5 +99,13 @@ public final class ChannelAssertions {
         .assertThat(json.getString("levelElementDto.decision"))
         .as("decision")
         .isNotEqualTo(NULL_STRING);
+  }
+
+  private static boolean hasXMarkInLevelDisplay(JsonPath json) {
+    return X_MARK.equals(json.getString(LEVEL_DISPLAY_PATH));
+  }
+
+  private static boolean isFlaggedAsUnderDiscussion(JsonPath json) {
+    return Boolean.TRUE.equals(json.get(UNDER_DISCUSSION_PATH));
   }
 }
