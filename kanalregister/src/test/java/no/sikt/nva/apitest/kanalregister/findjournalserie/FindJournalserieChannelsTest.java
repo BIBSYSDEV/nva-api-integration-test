@@ -59,7 +59,7 @@ class FindJournalserieChannelsTest extends ChannelRegistryTestBase {
   void shouldExposeCountingLevelAndXMarkSeparately(SoftAssertions softly) {
     assumeTrue(
         environment.hasXMarkInSearchHits(),
-        "Search hits in kar-test carry the counting level in levelDisplay instead of the X mark");
+        "Search hits in kar-test have neither levelDisplay X nor underDiscussion true");
 
     var hit =
         searchChannels(environment, RESOURCE, "name", JCM.name(), JCM.year())

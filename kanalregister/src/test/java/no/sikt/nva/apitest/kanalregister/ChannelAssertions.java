@@ -1,5 +1,6 @@
 package no.sikt.nva.apitest.kanalregister;
 
+import static java.util.Objects.nonNull;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.LEVEL_DISPLAY_PATH;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.LEVEL_PATH;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.LEVEL_YEAR_PATH;
@@ -17,6 +18,8 @@ import org.assertj.core.api.SoftAssertions;
 public final class ChannelAssertions {
 
   private static final String NULL_STRING = "null";
+  private static final String X_MARK = "X";
+  private static final String UNDER_DISCUSSION_PATH = "levelElementDto.underDiscussion";
 
   private ChannelAssertions() {}
 
@@ -38,11 +41,21 @@ public final class ChannelAssertions {
         .isEqualTo(channel.level());
   }
 
-  /** An X-channel carries the counting level in level and the X mark in levelDisplay. */
+  /**
+   * An X-channel carries the counting level in level, and is marked as under discussion by
+   * underDiscussion true. Only when underDiscussion is absent does the deprecated levelDisplay "X"
+   * count as the mark.
+   */
   public static void assertCountingLevelAndXMark(
       SoftAssertions softly, JsonPath json, Channel channel) {
     softly.assertThat(json.getString(LEVEL_PATH)).as("counting level").isEqualTo(channel.level());
-    softly.assertThat(json.getString(LEVEL_DISPLAY_PATH)).as("X mark").isEqualTo("X");
+    softly
+        .assertThat(isMarkedAsUnderDiscussion(json))
+        .as(
+            "underDiscussion is true, or absent with levelDisplay X, but levelDisplay was %s and"
+                + " underDiscussion was %s",
+            json.getString(LEVEL_DISPLAY_PATH), json.getString(UNDER_DISCUSSION_PATH))
+        .isTrue();
   }
 
   /** The levelHistories list includes the requested year. */
@@ -91,5 +104,16 @@ public final class ChannelAssertions {
         .assertThat(json.getString("levelElementDto.decision"))
         .as("decision")
         .isNotEqualTo(NULL_STRING);
+  }
+
+  private static boolean hasXMarkInLevelDisplay(JsonPath json) {
+    return X_MARK.equals(json.getString(LEVEL_DISPLAY_PATH));
+  }
+
+  private static boolean isMarkedAsUnderDiscussion(JsonPath json) {
+    var underDiscussion = json.get(UNDER_DISCUSSION_PATH);
+    return nonNull(underDiscussion)
+        ? Boolean.TRUE.equals(underDiscussion)
+        : hasXMarkInLevelDisplay(json);
   }
 }
