@@ -138,11 +138,11 @@ class GetOrganizationApiTest extends CristinApiTestBase {
     assertThatJson(topLevelResponse).isEqualTo(expected);
   }
 
-  /** Fetch a replaced unit returns the repaced unit and status {@code 200 Ok} */
+  /** Fetch a replaced unit without redirect names its replacement and status {@code 200 Ok} */
   @Test
-  @DisplayName("Fetch a replaced unit returns the repaced unit")
+  @DisplayName("Fetch a replaced unit without redirect names its replacement")
   @Description
-  void shouldReturnTheReplacedByUnit() {
+  void shouldNameTheUnitThatReplacesIt() {
     var unitId = "5836.0.0.0";
     var replacedUnitId = "1900.0.0.0";
     var unitResponse =
