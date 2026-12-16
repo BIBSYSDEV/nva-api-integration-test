@@ -49,7 +49,10 @@ public final class ChannelAssertions {
     softly.assertThat(json.getString(LEVEL_PATH)).as("counting level").isEqualTo(channel.level());
     softly
         .assertThat(hasXMarkInLevelDisplay(json) || isFlaggedAsUnderDiscussion(json))
-        .as("levelDisplay is X or underDiscussion is true")
+        .as(
+            "levelDisplay is X or underDiscussion is true, but levelDisplay was %s and"
+                + " underDiscussion was %s",
+            json.getString(LEVEL_DISPLAY_PATH), json.getString(UNDER_DISCUSSION_PATH))
         .isTrue();
   }
 

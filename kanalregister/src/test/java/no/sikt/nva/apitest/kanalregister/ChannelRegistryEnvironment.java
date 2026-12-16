@@ -18,9 +18,10 @@ public enum ChannelRegistryEnvironment {
   }
 
   /**
-   * As of 2026-12-15, search hits in the test environment carry the counting level in levelDisplay
-   * instead of the X mark, and levelDisplay is deprecated there in favour of underDiscussion. The X
-   * mark in search hits is therefore only tested in the production environment.
+   * As of 2026-12-16, search hits in the test environment do not mark X-channels at all:
+   * levelDisplay carries the counting level and underDiscussion is false, even though lookups there
+   * return X and true. The X mark in search hits is therefore only tested in the production
+   * environment.
    */
   public boolean hasXMarkInSearchHits() {
     return xMarkInSearchHits;
