@@ -14,6 +14,7 @@ import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.lookUpWi
 import static no.sikt.nva.apitest.kanalregister.ChannelSchemas.assertMatchesChannelSchema;
 
 import io.qameta.allure.Description;
+import io.qameta.allure.Issue;
 import no.sikt.nva.apitest.kanalregister.ChannelRegistryTestBase;
 import no.sikt.nva.apitest.kanalregister.SharedResponse;
 import org.assertj.core.api.SoftAssertions;
@@ -40,6 +41,7 @@ class FindJournalserieByPidTest extends ChannelRegistryTestBase {
   @Test
   @DisplayName("Superseded PID redirects to the current PID")
   @Description
+  @Issue("NP-52646")
   void shouldRedirectSupersededPidToCurrentPid(SoftAssertions softly) {
     var response = lookUpWithoutFollowingRedirects(environment, RESOURCE, JCM_SUPERSEDED_PID);
 
@@ -54,6 +56,7 @@ class FindJournalserieByPidTest extends ChannelRegistryTestBase {
   @Test
   @DisplayName("Unknown PID is not found and malformed PID is a bad request")
   @Description
+  @Issue("NP-52646")
   void shouldRejectUnknownAndMalformedPid(SoftAssertions softly) {
     var unknownPid = lookUpWithoutFollowingRedirects(environment, RESOURCE, UNKNOWN_PID);
     var malformedPid = lookUpWithoutFollowingRedirects(environment, RESOURCE, MALFORMED_PID);

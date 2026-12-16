@@ -39,6 +39,7 @@ public final class ChannelFixtures {
           "1",
           2010);
 
+  public static final String JCICS_CEASED_YEAR = "2004";
   public static final String JCICS_SUCCESSOR_PID = "81E7823A-E7C2-469D-A60E-F93750F80718";
 
   public static final String UNKNOWN_PID = "00000000-0000-0000-0000-000000000000";

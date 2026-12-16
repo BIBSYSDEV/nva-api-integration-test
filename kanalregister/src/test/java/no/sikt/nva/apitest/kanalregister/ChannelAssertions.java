@@ -58,9 +58,13 @@ public final class ChannelAssertions {
 
   /** A ceased channel is returned itself, pointing to its successor instead of becoming it. */
   public static void assertCeasedChannelListsSuccessor(
-      SoftAssertions softly, JsonPath json, Channel ceasedChannel, String successorPid) {
+      SoftAssertions softly,
+      JsonPath json,
+      Channel ceasedChannel,
+      String ceasedYear,
+      String successorPid) {
     softly.assertThat(json.getString("pid")).as("pid").isEqualTo(ceasedChannel.pid());
-    softly.assertThat(json.getString("ceased")).as("ceased").isNotNull();
+    softly.assertThat(json.getString("ceased")).as("ceased").isEqualTo(ceasedYear);
     softly
         .assertThat(json.getList("successors.pid", String.class))
         .as("successors")

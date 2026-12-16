@@ -7,6 +7,7 @@ import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertLevelFor
 import static no.sikt.nva.apitest.kanalregister.ChannelAssertions.assertLevelHistoryIncludesYear;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.ACP;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCICS;
+import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCICS_CEASED_YEAR;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCICS_SUCCESSOR_PID;
 import static no.sikt.nva.apitest.kanalregister.ChannelFixtures.JCM;
 import static no.sikt.nva.apitest.kanalregister.ChannelRegistryRequests.lookUp;
@@ -31,6 +32,9 @@ class FindJournalserieByPidAndYearTest extends ChannelRegistryTestBase {
 
   private static final SharedResponse JCM_LOOKUP =
       new SharedResponse(env -> lookUp(env, RESOURCE, JCM.pid(), JCM.year()));
+
+  private static final SharedResponse JCICS_LOOKUP =
+      new SharedResponse(env -> lookUp(env, RESOURCE, JCICS.pid(), JCICS.year()));
 
   /** A lookup returns the level for the requested year, like search does. */
   @Test
@@ -83,10 +87,20 @@ class FindJournalserieByPidAndYearTest extends ChannelRegistryTestBase {
   @Description
   @Issue("NP-52646")
   void shouldReturnCeasedChannelInsteadOfSuccessor(SoftAssertions softly) {
-    var response = lookUp(environment, RESOURCE, JCICS.pid(), JCICS.year()).jsonPath();
+    var response = JCICS_LOOKUP.jsonPathForEnvironment(environment);
 
-    assertCeasedChannelListsSuccessor(softly, response, JCICS, JCICS_SUCCESSOR_PID);
+    assertCeasedChannelListsSuccessor(
+        softly, response, JCICS, JCICS_CEASED_YEAR, JCICS_SUCCESSOR_PID);
     assertLevelForYear(softly, response, JCICS);
+  }
+
+  /** The response body for a ceased channel with a successor matches the channel JSON Schema. */
+  @Test
+  @DisplayName("Response for a ceased channel matches the channel contract")
+  @Description
+  @Issue("NP-52646")
+  void shouldMatchChannelContractForCeasedChannel(SoftAssertions softly) {
+    assertMatchesChannelSchema(softly, JCICS_LOOKUP.bodyForEnvironment(environment));
   }
 
   /** The response body matches the shared channel JSON Schema. */
