@@ -23,10 +23,27 @@ public final class ChannelFixtures {
   public static final Channel GYLDENDAL_UNDERVISNING =
       new Channel("69843B08-E4DC-4D51-AA13-CFB03107AA92", "Gyldendal Undervisning", "0", 2025);
 
-  // X-channel: levelDisplay "X" in 2026 with counting level 1; no level data in kar-test.
+  // X-channel: levelDisplay "X" in 2026 with counting level 1.
   public static final Channel JCM =
       new Channel(
           "30EAF3E3-A276-4E8E-86CC-9BCFFAFAA94E", "Journal of clinical medicine", "1", 2026);
+
+  // Superseded PID of JCM, verified 2026-12-15.
+  public static final String JCM_SUPERSEDED_PID = "00649CBE-8FFF-4B29-8A8F-18EB94CE1DE1";
+
+  // Journal ceased in 2004 with exactly one successor, verified 2026-12-15.
+  public static final Channel JCICS =
+      new Channel(
+          "DE282E37-FA5A-476A-9616-219EC6D987AB",
+          "Journal of Chemical Information and Computer Sciences",
+          "1",
+          2010);
+
+  public static final String JCICS_CEASED_YEAR = "2004";
+  public static final String JCICS_SUCCESSOR_PID = "81E7823A-E7C2-469D-A60E-F93750F80718";
+
+  public static final String UNKNOWN_PID = "00000000-0000-0000-0000-000000000000";
+  public static final String MALFORMED_PID = "not-a-pid";
 
   private ChannelFixtures() {}
 }
