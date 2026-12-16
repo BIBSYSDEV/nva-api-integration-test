@@ -23,7 +23,7 @@ class GetFundingsSourcesApiTest extends CristinApiTestBase {
 
     var fundingSourcesResponse =
         givenUnauthenticatedJsonRequest()
-            .queryParam("lang", "nb")
+            .queryParam("lang", "nb,en")
             .when()
             .get(FUNDINGS_SOURCES_PATH)
             .then()
