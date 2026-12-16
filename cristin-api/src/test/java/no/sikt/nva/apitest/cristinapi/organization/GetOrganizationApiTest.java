@@ -3,17 +3,18 @@ package no.sikt.nva.apitest.cristinapi.organization;
 import static java.net.HttpURLConnection.HTTP_BAD_REQUEST;
 import static java.net.HttpURLConnection.HTTP_NOT_FOUND;
 import static java.net.HttpURLConnection.HTTP_OK;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+
+import io.qameta.allure.Description;
 import static net.javacrumbs.jsonunit.assertj.JsonAssertions.assertThatJson;
 import static no.sikt.nva.apitest.base.Requests.givenUnauthenticatedJsonRequest;
+import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.BASE_UNITS_PATH;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.INSTITUTION_PATH;
 import static no.sikt.nva.apitest.cristinapi.CristinPaths.UNIT_PATH;
-import static org.assertj.core.api.Assertions.assertThat;
-
-import io.qameta.allure.Description;
-import no.sikt.nva.apitest.cristinapi.CristinApiTestBase;
-import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.Test;
 
 @DisplayName("GET " + BASE_UNITS_PATH)
 class GetOrganizationApiTest extends CristinApiTestBase {
@@ -131,5 +132,44 @@ class GetOrganizationApiTest extends CristinApiTestBase {
 
     var expected = readResourceFileAsString(TOP_LEVEL_INSTITUTION_FILE);
     assertThatJson(topLevelResponse).isEqualTo(expected);
+  }
+
+  /** Fetch a replaced unit returns the repaced unit and status {@code 200 Ok} */
+  @Test
+  @DisplayName("Fetch a replaced unit returns the repaced unit")
+  @Description
+  void shouldReturnTheReplacedByUnit() {
+    var unitId = "5836.0.0.0";
+    var replacedUnitId = "1900.0.0.0";
+    var unitResponse =
+        givenUnauthenticatedJsonRequest()
+            .when()
+            .get(UNIT_PATH, unitId)
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .body()
+            .jsonPath();
+
+    assertThat(unitResponse.getString("cristin_unit_id")).isEqualTo(replacedUnitId);
+  }
+
+  /** Fetch an inactive unit returns unit marked as active = false and status {@code 200} */
+  @Test
+  @DisplayName("Fetch an inactive unit returns unit marked as active = false")
+  @Description
+  void shouldReturnUnitMarkedAsInactive() {
+    var unitId = "185.29.0.0";
+    var unitResponse =
+        givenUnauthenticatedJsonRequest()
+            .when()
+            .get(UNIT_PATH, unitId)
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .body()
+            .jsonPath();
+
+    assertThat(unitResponse.getString("active")).isEqualTo("false");
   }
 }
