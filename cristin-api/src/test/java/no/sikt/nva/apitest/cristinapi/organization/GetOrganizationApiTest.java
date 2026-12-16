@@ -154,6 +154,26 @@ class GetOrganizationApiTest extends CristinApiTestBase {
     assertThat(unitResponse.getString("cristin_unit_id")).isEqualTo(replacedUnitId);
   }
 
+  /** Fetch a replaced unit returns status {@code 307 Redirect} */
+  @Test
+  @DisplayName("Fetch a replaced unit redirects to replacedBy unit")
+  @Description
+  void shouldRedirectToReplacedByUnit() {
+    var unitId = "5836.0.0.0";
+    var replacedUnitId = "1900.0.0.0";
+    var unitResponse =
+        givenUnauthenticatedJsonRequest()
+            .redirects().follow(false)
+            .when()
+            .get(UNIT_PATH, unitId)
+            .then()
+            .statusCode(307)
+            .extract()
+            .headers();
+
+    assertThat(unitResponse.getValue("Location")).isEqualTo(replacedUnitId);
+  }
+
   /** Fetch an inactive unit returns unit marked as active = false and status {@code 200} */
   @Test
   @DisplayName("Fetch an inactive unit returns unit marked as active = false")
