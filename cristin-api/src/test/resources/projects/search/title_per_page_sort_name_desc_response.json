@@ -1,0 +1,107 @@
+[
+  {
+    "cristin_project_id": "404532",
+    "title": {
+      "en": "Spiritual care in nursing homes. A theoretical and empirical study focusing on\r\nthe spiritual needs of people with dementia.",
+      "no": "Åndelig omsorg i sykehjem. En teoretisk og empirisk studie med fokus på\r\nåndelige behov hos personer med demens."
+    },
+    "main_language": "no",
+    "start_date": "2010-03-01T00:00:00.000Z",
+    "end_date": "2014-02-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/404532"
+  },
+  {
+    "cristin_project_id": "2508299",
+    "title": {
+      "en": "WP6: Dementia, Everyday Citizenship, and Religio-Culture in Rural Nigeria [PhD project]"
+    },
+    "main_language": "en",
+    "start_date": "2020-12-15T00:00:00.000Z",
+    "end_date": "2024-12-14T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508299"
+  },
+  {
+    "cristin_project_id": "2508298",
+    "title": {
+      "en": "WP5: Dementia and Welfare Technologies"
+    },
+    "main_language": "en",
+    "start_date": "2020-10-01T00:00:00.000Z",
+    "end_date": "2023-11-30T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2508298"
+  },
+  {
+    "cristin_project_id": "423284",
+    "title": {
+      "en": "Virtual Physiological Human Dementia Research Enabled by IT"
+    },
+    "main_language": "en",
+    "start_date": "2013-04-01T00:00:00.000Z",
+    "end_date": "2017-03-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/423284"
+  },
+  {
+    "cristin_project_id": "2710003",
+    "title": {
+      "nb": "Digital fenotyping og kunstig mørke i behandling av demens i spesialist og kommunehelsetjenesten: DARK.DEM studien",
+      "en": "Virtual darkness and digital phenotyping in specialized and municipal dementia care: The DARK.DEM randomized controlled trial"
+    },
+    "main_language": "en",
+    "start_date": "2023-07-01T00:00:00.000Z",
+    "end_date": "2027-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2710003"
+  },
+  {
+    "cristin_project_id": "626187",
+    "title": {
+      "nb": "Utviklingsprosjekt. Kvalitet i institusjonsomsorg for personer med demens",
+      "en": "ACT ON Dementia\r\nLearn about best practice"
+    },
+    "main_language": "nb",
+    "start_date": "2016-10-01T00:00:00.000Z",
+    "end_date": "2019-10-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/626187"
+  },
+  {
+    "cristin_project_id": "2550128",
+    "title": {
+      "en": "User Participation among persons with dementia in nursing homes",
+      "nb": "Medvirkning blant personer med demens på sykehjem"
+    },
+    "main_language": "en",
+    "start_date": "2018-08-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2550128"
+  },
+  {
+    "cristin_project_id": "2529941",
+    "title": {
+      "en": "Use of multidimensional item response theory methods for dementia prevalence prediction: an example using the Health and Retirement Survey and the Aging, Demographics, and Memory Study"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-15T00:00:00.000Z",
+    "end_date": "2021-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2529941"
+  },
+  {
+    "cristin_project_id": "528603",
+    "title": {
+      "nb": "Forløp og risikofaktorer for demens (TRAIL-DEM)",
+      "en": "Trajectories in Real Life and Risk Factors of Dementia (TRAIL-DEM)"
+    },
+    "main_language": "en",
+    "start_date": "2017-03-01T00:00:00.000Z",
+    "end_date": "2020-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/528603"
+  },
+  {
+    "cristin_project_id": "520024",
+    "title": {
+      "en": "The Incidence and Prognosis of Dementia related to Drug use in out-patients with cognitive impairments (the IPoD-D-Study)"
+    },
+    "main_language": "en",
+    "start_date": "2014-04-01T00:00:00.000Z",
+    "end_date": "2017-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/520024"
+  }
+]

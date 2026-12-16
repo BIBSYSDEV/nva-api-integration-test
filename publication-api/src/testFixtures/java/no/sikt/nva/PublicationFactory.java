@@ -39,6 +39,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.Callable;
+import java.util.function.Consumer;
 import java.util.stream.IntStream;
 import no.sikt.Category;
 import no.sikt.Contributor;
@@ -90,6 +91,29 @@ public class PublicationFactory {
         .statusCode(HTTP_OK)
         .extract()
         .response();
+  }
+
+  /** Changes the publication type and keeps everything else, including the channel. */
+  public void updatePublicationType(User user, String identifier, Category category) {
+    var publication = fetchPublication(user, identifier);
+    publicationInstanceOf(publication).put(TYPE, category.getValue());
+    updatePublication(user, publication);
+  }
+
+  /** Applies the change to the entity description of the publication and keeps everything else. */
+  public void updateEntityDescription(
+      User user, String identifier, Consumer<Map<String, Object>> change) {
+    var publication = fetchPublication(user, identifier);
+    change.accept(entityDescriptionOf(publication));
+    updatePublication(user, publication);
+  }
+
+  /** Replaces the contributors of the publication and keeps everything else. */
+  public void updateContributors(User user, String identifier, List<Contributor> contributors) {
+    updateEntityDescription(
+        user,
+        identifier,
+        entityDescription -> entityDescription.put(CONTRIBUTORS, createContributors(contributors)));
   }
 
   /**
@@ -218,21 +242,19 @@ public class PublicationFactory {
     var entityDescription = createEntityDescription(title, category, contributorList);
     if (reference.containsKey(PUBLICATION_CONTEXT)) {
       ((Map<String, Object>) reference.get(PUBLICATION_CONTEXT))
-          .forEach(
-              (key, value) ->
-                  ((Map<String, Object>)
-                          ((Map<String, Object>) entityDescription.get(REFERENCE))
-                              .get(PUBLICATION_CONTEXT))
-                      .put(key, value));
+          .forEach((key, value) ->
+              ((Map<String, Object>)
+                      ((Map<String, Object>) entityDescription.get(REFERENCE))
+                          .get(PUBLICATION_CONTEXT))
+                  .put(key, value));
     }
     if (reference.containsKey(PUBLICATION_INSTANCE)) {
       ((Map<String, Object>) reference.get(PUBLICATION_INSTANCE))
-          .forEach(
-              (key, value) ->
-                  ((Map<String, Object>)
-                          ((Map<String, Object>) entityDescription.get(REFERENCE))
-                              .get(PUBLICATION_INSTANCE))
-                      .put(key, value));
+          .forEach((key, value) ->
+              ((Map<String, Object>)
+                      ((Map<String, Object>) entityDescription.get(REFERENCE))
+                          .get(PUBLICATION_INSTANCE))
+                  .put(key, value));
     }
 
     responseBody.put(ENTITY_DESCRIPTION_FIELD, entityDescription);
@@ -401,7 +423,30 @@ public class PublicationFactory {
         : "HTTP " + response.getStatusCode();
   }
 
-  private List<ContributorPayload> createContributors(List<Contributor> contributors) {
+  /** Fetches the publication as a payload that can be changed and sent back as an update. */
+  private Map<String, Object> fetchPublication(User user, String identifier) {
+    Map<String, Object> publication =
+        givenAuthenticatedJsonRequestAsUser(user)
+            .get(publicationPath(identifier))
+            .then()
+            .statusCode(HTTP_OK)
+            .extract()
+            .jsonPath()
+            .getMap("");
+    publication.remove(CONTEXT_FIELD);
+    return publication;
+  }
+
+  private static Map<String, Object> publicationInstanceOf(Map<String, Object> publication) {
+    var reference = (Map<String, Object>) entityDescriptionOf(publication).get(REFERENCE);
+    return (Map<String, Object>) reference.get(PUBLICATION_INSTANCE);
+  }
+
+  private static Map<String, Object> entityDescriptionOf(Map<String, Object> publication) {
+    return (Map<String, Object>) publication.get(ENTITY_DESCRIPTION_FIELD);
+  }
+
+  public List<ContributorPayload> createContributors(List<Contributor> contributors) {
     return IntStream.range(0, contributors.size())
         .mapToObj(index -> ContributorPayload.from(contributors.get(index), index + 1))
         .toList();

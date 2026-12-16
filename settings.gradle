@@ -14,6 +14,9 @@ pluginManagement {
     }
 }
 
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version "${foojayResolverVersion}"
+}
 
 dependencyResolutionManagement {
     repositories {
@@ -45,4 +48,5 @@ include 'kanalregister'
 include 'project'
 include 'customer'
 include 'cristin-api'
+include 'cristin-service'
 include 'scopus-import'

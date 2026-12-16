@@ -1,0 +1,93 @@
+[
+  {
+    "cristin_project_id": "2041427",
+    "title": {
+      "en": "Improved monitoring and control of wireworms (Coleoptera: Elateridae) in Norwegian potato production",
+      "nb": "Bedre overvåking og kontroll av kjølmark i potet (KJØLMARK)"
+    },
+    "main_language": "en",
+    "start_date": "2019-03-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2041427"
+  },
+  {
+    "cristin_project_id": "2041832",
+    "title": {
+      "en": "Automation of field inspection in large scale solar farms"
+    },
+    "main_language": "en",
+    "start_date": "2019-02-01T00:00:00.000Z",
+    "end_date": "2022-01-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2041832"
+  },
+  {
+    "cristin_project_id": "2041907",
+    "title": {
+      "en": "A robust, scalable and flexible cognitive robotics platform (RoBUTCHER)"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-01T00:00:00.000Z",
+    "end_date": "2022-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2041907"
+  },
+  {
+    "cristin_project_id": "2043986",
+    "title": {
+      "en": "AC/DC-weeds: Applying and Combining Disturbance and Competition for an agro-ecological management of creeping perennial weeds"
+    },
+    "main_language": "en",
+    "start_date": "2019-03-01T00:00:00.000Z",
+    "end_date": "2022-02-28T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2043986"
+  },
+  {
+    "cristin_project_id": "2044393",
+    "title": {
+      "en": "Theoretical calculations of adsorption, reaction and desorption over metalic surfaces"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-22T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044393"
+  },
+  {
+    "cristin_project_id": "2044930",
+    "title": {
+      "en": "Prevalence and etiology of thyroid dysfunctions in pregnant women"
+    },
+    "main_language": "en",
+    "start_date": "2020-01-24T00:00:00.000Z",
+    "end_date": "2025-12-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2044930"
+  },
+  {
+    "cristin_project_id": "2045654",
+    "title": {
+      "nb": "Housing Affordability. \r\nForskningsoppdrag i samarbeid med NBBL.\r\nKartlegging av boliger typiske førstegangskjøpere har råd til/ikke råd til i 45 kommuner mellom 2003-2019. Formålet er å få et bilde av «affordability» regionalt over tid. Mikrodata på bolig/husholdnings-nivå."
+    },
+    "main_language": "nb",
+    "start_date": "2020-01-20T00:00:00.000Z",
+    "end_date": "2020-03-20T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2045654"
+  },
+  {
+    "cristin_project_id": "2049628",
+    "title": {
+      "nb": "Kunnskapsnotater om mattrygghet i primærproduksjonen og i næringsmiddelindustrien"
+    },
+    "main_language": "nb",
+    "start_date": "2019-06-17T00:00:00.000Z",
+    "end_date": "2019-11-15T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2049628"
+  },
+  {
+    "cristin_project_id": "2049812",
+    "title": {
+      "en": "PROTECTA - Pathogen-informed Resistance to Oomycete diseases in Ecosystems, Agriculture and Aquaculture"
+    },
+    "main_language": "en",
+    "start_date": "2018-08-01T00:00:00.000Z",
+    "end_date": "2022-07-31T00:00:00.000Z",
+    "url": "https://api.cristin-test.uio.no/v2/projects/2049812"
+  }
+]

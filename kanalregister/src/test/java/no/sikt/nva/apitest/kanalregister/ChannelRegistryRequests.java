@@ -28,6 +28,15 @@ public final class ChannelRegistryRequests {
     return fetch("%s/%s/%s".formatted(environment.getApiHost(), resource, pid));
   }
 
+  public static Response lookUpWithoutStatusCheckOrRedirect(
+      ChannelRegistryEnvironment environment, String resource, String pid) {
+    return given()
+        .redirects()
+        .follow(false)
+        .accept(ContentType.JSON)
+        .get("%s/%s/%s".formatted(environment.getApiHost(), resource, pid));
+  }
+
   public static Response searchChannels(
       ChannelRegistryEnvironment environment,
       String resource,

@@ -1,0 +1,602 @@
+[
+  {
+    "code": "1971",
+    "name": {
+      "nb": "Mat"
+    }
+  },
+  {
+    "code": "1972",
+    "name": {
+      "nb": "Matklassifikasjon"
+    }
+  },
+  {
+    "code": "2078",
+    "name": {
+      "nb": "Matforsyning"
+    }
+  },
+  {
+    "code": "2615",
+    "name": {
+      "nb": "Næringskjede"
+    }
+  },
+  {
+    "code": "3975",
+    "name": {
+      "nb": "Matproduksjon"
+    }
+  },
+  {
+    "code": "5112",
+    "name": {
+      "nb": "Marin foredling"
+    }
+  },
+  {
+    "code": "5113",
+    "name": {
+      "nb": "Næringsmiddelteknologi"
+    }
+  },
+  {
+    "code": "5575",
+    "name": {
+      "nb": "Næringsmiddelanalyse"
+    }
+  },
+  {
+    "code": "5582",
+    "name": {
+      "nb": "Munn- og klovsyke / Munn- og klauvsyke"
+    }
+  },
+  {
+    "code": "5603",
+    "name": {
+      "nb": "Fotsykdommer"
+    }
+  },
+  {
+    "code": "5625",
+    "name": {
+      "nb": "Klauvråte"
+    }
+  },
+  {
+    "code": "6842",
+    "name": {
+      "nb": "Matvarer"
+    }
+  },
+  {
+    "code": "6889",
+    "name": {
+      "nb": "Matvaresikkerhet"
+    }
+  },
+  {
+    "code": "6908",
+    "name": {
+      "nb": "Matveier"
+    }
+  },
+  {
+    "code": "6919",
+    "name": {
+      "nb": "Sjømat"
+    }
+  },
+  {
+    "code": "7090",
+    "name": {
+      "nb": "Matpolitikk"
+    }
+  },
+  {
+    "code": "7223",
+    "name": {
+      "nb": "Økologisk mat"
+    }
+  },
+  {
+    "code": "7224",
+    "name": {
+      "nb": "Mat og risiko"
+    }
+  },
+  {
+    "code": "7230",
+    "name": {
+      "nb": "Matemballasje"
+    }
+  },
+  {
+    "code": "7286",
+    "name": {
+      "nb": "Matsosiologi"
+    }
+  },
+  {
+    "code": "7581",
+    "name": {
+      "nb": "Matsikkerthet"
+    }
+  },
+  {
+    "code": "8041",
+    "name": {
+      "nb": "Matsikkerhet"
+    }
+  },
+  {
+    "code": "9283",
+    "name": {
+      "nb": "Matkontroll"
+    }
+  },
+  {
+    "code": "14637",
+    "name": {
+      "nb": "Matkontaktmaterialer"
+    }
+  },
+  {
+    "code": "21851",
+    "name": {
+      "nb": "Mat og helse"
+    }
+  },
+  {
+    "code": "25033",
+    "name": {
+      "nb": "Matallergi"
+    }
+  },
+  {
+    "code": "25051",
+    "name": {
+      "nb": "Sjømatkvalitet"
+    }
+  },
+  {
+    "code": "25612",
+    "name": {
+      "nb": "Kosttilskudd"
+    }
+  },
+  {
+    "code": "25613",
+    "name": {
+      "nb": "Beriket mat"
+    }
+  },
+  {
+    "code": "25771",
+    "name": {
+      "nb": "Mattrygghet"
+    }
+  },
+  {
+    "code": "25993",
+    "name": {
+      "nb": "Kvinnefotball"
+    }
+  },
+  {
+    "code": "27411",
+    "name": {
+      "nb": "Fotråte"
+    }
+  },
+  {
+    "code": "27651",
+    "name": {
+      "nb": "Matvitneskap"
+    }
+  },
+  {
+    "code": "27773",
+    "name": {
+      "nb": "Matkjemi"
+    }
+  },
+  {
+    "code": "28071",
+    "name": {
+      "nb": "Women s football"
+    }
+  },
+  {
+    "code": "28143",
+    "name": {
+      "nb": "Matkultur"
+    }
+  },
+  {
+    "code": "28167",
+    "name": {
+      "nb": "Forbruk mat"
+    }
+  },
+  {
+    "code": "29180",
+    "name": {
+      "nb": "Matvaretabell"
+    }
+  },
+  {
+    "code": "29182",
+    "name": {
+      "nb": "Ferskmat"
+    }
+  },
+  {
+    "code": "29898",
+    "name": {
+      "nb": "Sjømatinntak"
+    }
+  },
+  {
+    "code": "30223",
+    "name": {
+      "nb": "Matteknologi"
+    }
+  },
+  {
+    "code": "30224",
+    "name": {
+      "nb": "Næringsmiddelkvalitet"
+    }
+  },
+  {
+    "code": "30225",
+    "name": {
+      "nb": "Restaurant- og matfag"
+    }
+  },
+  {
+    "code": "30439",
+    "name": {
+      "nb": "Carbon footprint"
+    }
+  },
+  {
+    "code": "30731",
+    "name": {
+      "nb": "Næringsmiddelindustri"
+    }
+  },
+  {
+    "code": "30781",
+    "name": {
+      "nb": "Matvaner"
+    }
+  },
+  {
+    "code": "31237",
+    "name": {
+      "nb": "Avoidable food waste"
+    }
+  },
+  {
+    "code": "31726",
+    "name": {
+      "nb": "Kortreist mat"
+    }
+  },
+  {
+    "code": "32261",
+    "name": {
+      "nb": "Foodloss"
+    }
+  },
+  {
+    "code": "32262",
+    "name": {
+      "nb": "Food processing"
+    }
+  },
+  {
+    "code": "33103",
+    "name": {
+      "nb": "Matvitenskap"
+    }
+  },
+  {
+    "code": "33342",
+    "name": {
+      "nb": "Matkvalitet"
+    }
+  },
+  {
+    "code": "34148",
+    "name": {
+      "nb": "Norsk matkultur"
+    }
+  },
+  {
+    "code": "35524",
+    "name": {
+      "nb": "Fotball"
+    }
+  },
+  {
+    "code": "35786",
+    "name": {
+      "nb": "Seafood"
+    }
+  },
+  {
+    "code": "36790",
+    "name": {
+      "nb": "Næringsdyr"
+    }
+  },
+  {
+    "code": "37173",
+    "name": {
+      "nb": "Food Waste"
+    }
+  },
+  {
+    "code": "37174",
+    "name": {
+      "nb": "Food Supply Chain"
+    }
+  },
+  {
+    "code": "37177",
+    "name": {
+      "nb": "Amount of food waste"
+    }
+  },
+  {
+    "code": "37179",
+    "name": {
+      "nb": "Food"
+    }
+  },
+  {
+    "code": "38146",
+    "name": {
+      "nb": "Matfestival"
+    }
+  },
+  {
+    "code": "38377",
+    "name": {
+      "nb": "Næringsnett"
+    }
+  },
+  {
+    "code": "38512",
+    "name": {
+      "nb": "Næringskjeden"
+    }
+  },
+  {
+    "code": "40095",
+    "name": {
+      "nb": "Mathistorie"
+    }
+  },
+  {
+    "code": "40724",
+    "name": {
+      "nb": "Food pathogen"
+    }
+  },
+  {
+    "code": "41207",
+    "name": {
+      "nb": "Vitenskapskomiteen for mattrygghet"
+    }
+  },
+  {
+    "code": "41764",
+    "name": {
+      "nb": "Matsystemer"
+    }
+  },
+  {
+    "code": "42152",
+    "name": {
+      "nb": "Matindustri"
+    }
+  },
+  {
+    "code": "42900",
+    "name": {
+      "nb": "Matens verdiskjeder"
+    }
+  },
+  {
+    "code": "44178",
+    "name": {
+      "nb": "Matglede"
+    }
+  },
+  {
+    "code": "44179",
+    "name": {
+      "nb": "Food literacy"
+    }
+  },
+  {
+    "code": "44202",
+    "name": {
+      "nb": "Slow Food association"
+    }
+  },
+  {
+    "code": "44258",
+    "name": {
+      "nb": "Matmikrobiologi"
+    }
+  },
+  {
+    "code": "44444",
+    "name": {
+      "nb": "mat og helse"
+    }
+  },
+  {
+    "code": "44741",
+    "name": {
+      "nb": "Matforbruk"
+    }
+  },
+  {
+    "code": "44742",
+    "name": {
+      "nb": "Kjønn og mat"
+    }
+  },
+  {
+    "code": "44753",
+    "name": {
+      "nb": "Matmarkedet"
+    }
+  },
+  {
+    "code": "45200",
+    "name": {
+      "nb": "Kompliserte fotbrudd"
+    }
+  },
+  {
+    "code": "45392",
+    "name": {
+      "nb": "Food and feed applications"
+    }
+  },
+  {
+    "code": "45440",
+    "name": {
+      "nb": "Food standards"
+    }
+  },
+  {
+    "code": "45743",
+    "name": {
+      "nb": "Matvarehandel"
+    }
+  },
+  {
+    "code": "46052",
+    "name": {
+      "nb": "Matvarekunnskap"
+    }
+  },
+  {
+    "code": "46053",
+    "name": {
+      "nb": "Matvaretabellarbeid"
+    }
+  },
+  {
+    "code": "47156",
+    "name": {
+      "nb": "Food choice questionnaire"
+    }
+  },
+  {
+    "code": "47710",
+    "name": {
+      "nb": "Mat og måltider"
+    }
+  },
+  {
+    "code": "50239",
+    "name": {
+      "nb": "Produkters fotavtrykk"
+    }
+  },
+  {
+    "code": "51048",
+    "name": {
+      "nb": "Food loss"
+    }
+  },
+  {
+    "code": "51053",
+    "name": {
+      "nb": "Matmerking"
+    }
+  },
+  {
+    "code": "51113",
+    "name": {
+      "nb": "Food rest materials"
+    }
+  },
+  {
+    "code": "52397",
+    "name": {
+      "nb": "Genmodifisert matproduksjon"
+    }
+  },
+  {
+    "code": "53188",
+    "name": {
+      "nb": "Fredrikstad oppdrett"
+    }
+  },
+  {
+    "code": "54656",
+    "name": {
+      "nb": "Matomgivelser"
+    }
+  },
+  {
+    "code": "59848",
+    "name": {
+      "nb": "Protein food"
+    }
+  },
+  {
+    "code": "61742",
+    "name": {
+      "nb": "Food rejection"
+    }
+  },
+  {
+    "code": "62001",
+    "name": {
+      "nb": "Food behavior"
+    }
+  },
+  {
+    "code": "63480",
+    "name": {
+      "nb": "Agro food"
+    }
+  },
+  {
+    "code": "63639",
+    "name": {
+      "nb": "Food neophobia"
+    }
+  },
+  {
+    "code": "63666",
+    "name": {
+      "nb": "Suboptimal food"
+    }
+  },
+  {
+    "code": "64219",
+    "name": {
+      "nb": "Novel food"
+    }
+  },
+  {
+    "code": "64530",
+    "name": {
+      "nb": "Food liking"
+    }
+  }
+]
