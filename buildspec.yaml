@@ -26,7 +26,7 @@ phases:
           exit 1
         fi
       # Test failures must not stop the report from being generated and published below
-      - ./gradlew test || true
+      - ./gradlew test --continue || true
   post_build:
     commands:
       - aws s3 cp s3://$TESTREPORTS_BUCKET/allure-history.jsonl allure-history.jsonl || true
