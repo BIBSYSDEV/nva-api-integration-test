@@ -99,7 +99,8 @@ class CreateNoteTest extends ScientificIndexTestBase {
             .extract()
             .jsonPath();
 
-    softly.assertThat(response.getString("title")).isEqualTo("Invalid request body");
+    softly.assertThat(response.getString("title")).isEqualTo("Bad Request");
+    softly.assertThat(response.getString("detail")).startsWith("Invalid request body");
   }
 
   /** Creating a note with wrong candidateNote returns {@code 400 Bad Request} */

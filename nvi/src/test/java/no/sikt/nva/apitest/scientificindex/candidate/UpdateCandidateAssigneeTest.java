@@ -166,7 +166,10 @@ class UpdateCandidateAssigneeTest extends ScientificIndexTestBase {
             .extract()
             .response();
 
-    softly.assertThat(response.jsonPath().getString("title")).isEqualTo("Invalid request body");
+    softly.assertThat(response.jsonPath().getString("title")).isEqualTo("Bad Request");
+    softly
+        .assertThat(response.jsonPath().getString("detail"))
+        .startsWith("Invalid request body");
   }
 
   /** Assigning a curator to a candidate with no authentication returns {@code 401 Unauthorized} */
