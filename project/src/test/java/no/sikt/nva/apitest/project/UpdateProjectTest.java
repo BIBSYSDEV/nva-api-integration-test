@@ -110,8 +110,30 @@ class UpdateProjectTest extends ProjectTestBase {
         argumentSet("Nvi-curator", UIB_NVI_CURATOR),
         argumentSet("DOI-curator", UIB_DOI_CURATOR),
         argumentSet("Publishing-curator", UIB_PUBLISHING_CURATOR),
-        argumentSet("Support curator", UIB_SUPPORT_CURATOR),
-        argumentSet("Editor", UIB_EDITOR));
+        argumentSet("Support curator", UIB_SUPPORT_CURATOR));
+  }
+
+  /** Update project when editor but not owner or project manager returns {@code 204 No Content} */
+  @Test
+  @DisplayName("Update project when editor")
+  @Description
+  void shouldUpdateProjectWhenEditor(SoftAssertions softly) {
+    var projectTitle = "API test project " + UUID.randomUUID();
+    var project = PROJECT_FACTORY.createProject(UIB_CREATOR, projectTitle);
+    var payload = project.payload();
+    var updatedTitle = "Updated API test project " + UUID.randomUUID();
+    payload.put(TITLE, updatedTitle);
+
+    givenAuthenticatedRequestAsUser(UIB_EDITOR)
+        .body(payload)
+        .when()
+        .patch(PROJECT_PATH, project.projectIdentifier())
+        .then()
+        .statusCode(HTTP_NO_CONTENT);
+
+    var jsonPath = getProject(project.projectIdentifier());
+
+    softly.assertThat(jsonPath.getString(TITLE)).isEqualTo(updatedTitle);
   }
 
   /** Update project when not owner but project manager returns {@code 204 No Content} */
