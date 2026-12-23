@@ -3,6 +3,7 @@ package no.sikt.nva.apitest.project;
 import static java.net.HttpURLConnection.HTTP_CREATED;
 import static no.sikt.nva.apitest.base.Affiliation.UIB;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsUser;
+
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Map;
@@ -47,9 +48,7 @@ public class ProjectFactory {
     var endDateTime = CurrentTimeConstants.currentDateTime().plusYears(1).format(formatter);
 
     var contributorsPayload =
-        contributors.stream()
-            .map(ProjectFactory::createContributorPayload)
-            .toList();
+        contributors.stream().map(ProjectFactory::createContributorPayload).toList();
 
     return Map.of(
         "title",

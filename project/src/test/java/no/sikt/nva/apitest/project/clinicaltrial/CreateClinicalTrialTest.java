@@ -9,6 +9,7 @@ import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
 import static no.sikt.nva.apitest.project.ProjectFactory.CLINICAL_TRIAL_PATH;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.DETAIL_FIELD;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.REPORTABLE_FIELD;
+import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.REPORTABLE_YES;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.createClinicalTrial;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.createClinicalTrialEligibleProject;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.fetchClinicalTrial;
@@ -23,7 +24,6 @@ import org.junit.jupiter.api.Test;
 @DisplayName("POST " + CLINICAL_TRIAL_PATH)
 class CreateClinicalTrialTest extends ProjectTestBase {
 
-  private static final String REPORTABLE_YES = "Yes";
   private static final String ALREADY_EXISTS_DETAIL = "Project already has a clinical trial";
   private static final String NON_EXISTENT_PROJECT_ID = "000000";
 
