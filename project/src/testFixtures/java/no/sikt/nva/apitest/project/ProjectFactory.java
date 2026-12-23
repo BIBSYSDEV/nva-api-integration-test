@@ -3,13 +3,9 @@ package no.sikt.nva.apitest.project;
 import static java.net.HttpURLConnection.HTTP_CREATED;
 import static no.sikt.nva.apitest.base.Affiliation.UIB;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsUser;
-
-import io.restassured.path.json.JsonPath;
-import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Map;
-import java.util.stream.Collectors;
 import no.sikt.nva.apitest.base.Affiliation;
 import no.sikt.nva.apitest.base.CurrentTimeConstants;
 import no.sikt.nva.apitest.base.User;
@@ -18,16 +14,19 @@ public class ProjectFactory {
 
   public static final String BASE_PROJECT_PATH = "/cristin/project";
   public static final String PROJECT_PATH = BASE_PROJECT_PATH + "/{identifier}";
-  public static final ZoneId DEFAULT_TIME_ZONE = ZoneId.of("Europe/Oslo");
+  public static final String CLINICAL_TRIAL_PATH = PROJECT_PATH + "/clinical-trial";
 
   private static final String TYPE = "type";
 
   public Project createProject(User user, String projectTitle) {
+    return createProject(
+        user,
+        createProjectPayload(
+            projectTitle, UIB, List.of(ProjectContributor.asProjectManager(user))));
+  }
 
-    var payload =
-        createProjectPayload(projectTitle, UIB, List.of(ProjectContributor.asProjectManager(user)));
-
-    JsonPath jsonPath =
+  public Project createProject(User user, Map<String, Object> payload) {
+    var jsonPath =
         givenAuthenticatedJsonRequestAsUser(user)
             .body(payload)
             .when()
@@ -50,7 +49,7 @@ public class ProjectFactory {
     var contributorsPayload =
         contributors.stream()
             .map(ProjectFactory::createContributorPayload)
-            .collect(Collectors.toList());
+            .toList();
 
     return Map.of(
         "title",
