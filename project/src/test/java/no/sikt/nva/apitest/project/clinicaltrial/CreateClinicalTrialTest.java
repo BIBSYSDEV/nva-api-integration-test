@@ -6,7 +6,7 @@ import static java.net.HttpURLConnection.HTTP_CREATED;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsUser;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CONTRIBUTOR;
 import static no.sikt.nva.apitest.base.UserFixtures.UIB_CREATOR;
-import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrialPaths.CLINICAL_TRIAL_PATH;
+import static no.sikt.nva.apitest.project.ProjectFactory.CLINICAL_TRIAL_PATH;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.DETAIL_FIELD;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.REPORTABLE_FIELD;
 import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrials.createClinicalTrial;

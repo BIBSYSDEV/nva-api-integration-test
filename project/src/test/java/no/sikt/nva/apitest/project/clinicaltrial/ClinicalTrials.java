@@ -5,8 +5,8 @@ import static java.net.HttpURLConnection.HTTP_OK;
 import static no.sikt.nva.apitest.base.Affiliation.UIB;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsUser;
 import static no.sikt.nva.apitest.project.ProjectContributor.asProjectManager;
+import static no.sikt.nva.apitest.project.ProjectFactory.CLINICAL_TRIAL_PATH;
 import static no.sikt.nva.apitest.project.ProjectFactory.createProjectPayload;
-import static no.sikt.nva.apitest.project.clinicaltrial.ClinicalTrialPaths.CLINICAL_TRIAL_PATH;
 
 import io.restassured.RestAssured;
 import io.restassured.response.ExtractableResponse;
