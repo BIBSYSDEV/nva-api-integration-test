@@ -4,7 +4,6 @@ import static java.net.HttpURLConnection.HTTP_CREATED;
 import static no.sikt.nva.apitest.base.Affiliation.UIB;
 import static no.sikt.nva.apitest.base.Requests.givenAuthenticatedJsonRequestAsUser;
 
-import io.restassured.path.json.JsonPath;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
@@ -23,11 +22,14 @@ public class ProjectFactory {
   private static final String TYPE = "type";
 
   public Project createProject(User user, String projectTitle) {
+    return createProject(
+        user,
+        createProjectPayload(
+            projectTitle, UIB, List.of(ProjectContributor.asProjectManager(user))));
+  }
 
-    var payload =
-        createProjectPayload(projectTitle, UIB, List.of(ProjectContributor.asProjectManager(user)));
-
-    JsonPath jsonPath =
+  public Project createProject(User user, Map<String, Object> payload) {
+    var jsonPath =
         givenAuthenticatedJsonRequestAsUser(user)
             .body(payload)
             .when()
