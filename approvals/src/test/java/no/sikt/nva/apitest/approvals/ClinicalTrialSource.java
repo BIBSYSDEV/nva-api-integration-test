@@ -34,10 +34,23 @@ public final class ClinicalTrialSource {
 
   /** Publishes the trial document and returns the url an approval points at as its source. */
   public static URI publishClinicalTrial() {
+    return publish(TRIAL_DOCUMENT_FILE, trialDocument());
+  }
+
+  /**
+   * Publishes a revision of the trial document under a key of the caller's own, so a test can
+   * change its source without disturbing the tests sharing the fixed document. Revisions differ
+   * only in trailing whitespace: enough to change what a snapshot stores, while the document stays
+   * the same trial.
+   */
+  public static URI publishClinicalTrialRevision(String key, int revision) {
+    return publish(key, trialDocument() + System.lineSeparator().repeat(revision));
+  }
+
+  private static URI publish(String key, String document) {
     var bucketName = fixtureBucket();
-    S3Storage.putTextObject(bucketName, TRIAL_DOCUMENT_FILE, trialDocument(), JSON_LD_MEDIA_TYPE);
-    return URI.create(
-        PUBLIC_URL_FORMAT.formatted(bucketName, getRegion(new Environment()), TRIAL_DOCUMENT_FILE));
+    S3Storage.putTextObject(bucketName, key, document, JSON_LD_MEDIA_TYPE);
+    return URI.create(PUBLIC_URL_FORMAT.formatted(bucketName, getRegion(new Environment()), key));
   }
 
   private static String fixtureBucket() {
